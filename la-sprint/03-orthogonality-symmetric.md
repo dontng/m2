@@ -87,12 +87,10 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 <img src="../chapters/bank/2022/q22.png" alt="2022 第 22 题" width="554" style="display: block; width: 34.62em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
-
 - **触发条件**：含交叉项 $2x_1x_3$ 的二次型正交化 + 证明 $\min_{\mathbf{x}\neq\mathbf{0}} \frac{f(\mathbf{x})}{\mathbf{x}^{\mathrm{T}}\mathbf{x}} = 2$。
 - **第一笔**：写出实对称矩阵 $A = \begin{pmatrix}3&0&1\\0&4&0\\1&0&3\end{pmatrix}$。一眼看出 $y$ 轴（第 2 行第 2 列）与 $xz$ 平面完全解耦。
 
 #### 完整推演
-
 1. **第 (I) 问：求特征值与正交矩阵 $Q$**
    - **特征值**：$y$ 轴独立贡献特征值 $\lambda_1 = 4$；$xz$ 平面子块 $\begin{pmatrix}3&1\\1&3\end{pmatrix}$ 迹为 $6$、行列式为 $8$，特征值为 $4, 2$。故 $A$ 的特征值为 $\lambda_1=\lambda_2=4,\ \lambda_3=2$（验算：$\operatorname{tr}(A)=3+4+3=10=4+4+2$）。
    - **二重根 $\lambda_1=\lambda_2=4$**：
@@ -102,7 +100,6 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
    - **单位化拼出 $Q$**：
      $$Q = \begin{pmatrix}0 & \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} \\ 1 & 0 & 0 \\ 0 & \frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{2}}\end{pmatrix},$$
      在正交变换 $\mathbf{x}=Q\mathbf{y}$ 下，二次型化为标准形 $f = 4y_1^2 + 4y_2^2 + 2y_3^2$。
-
 2. **第 (II) 问：证明 $\min_{\mathbf{x}\neq\mathbf{0}} \frac{f(\mathbf{x})}{\mathbf{x}^{\mathrm{T}}\mathbf{x}} = 2$**
    - 令 $\mathbf{x}=Q\mathbf{y}$。因 $Q$ 为正交矩阵，$\mathbf{x}\neq\mathbf{0} \iff \mathbf{y}\neq\mathbf{0}$ 且 $\mathbf{x}^{\mathrm{T}}\mathbf{x} = \mathbf{y}^{\mathrm{T}}Q^{\mathrm{T}}Q\mathbf{y} = \mathbf{y}^{\mathrm{T}}\mathbf{y} = y_1^2+y_2^2+y_3^2$。
    - 因此对任意 $\mathbf{x}\neq\mathbf{0}$：
@@ -110,7 +107,6 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
    - **必须写明取等条件**：当 $\mathbf{y}=(0,0,1)^{\mathrm{T}}$，即 $\mathbf{x}=Q\mathbf{y}=\frac{1}{\sqrt{2}}(1,0,-1)^{\mathrm{T}}$（沿 $\lambda=2$ 的特征轴）时，等号成立。故 $\min_{\mathbf{x}\neq\mathbf{0}} \frac{f(\mathbf{x})}{\mathbf{x}^{\mathrm{T}}\mathbf{x}} = 2$。
 
 #### 条件变式检验
-
 - **变式**：如果第 (II) 问只证明了 $\frac{f(\mathbf{x})}{\mathbf{x}^{\mathrm{T}}\mathbf{x}} \ge 2$，没写“当 $\mathbf{y}=(0,0,1)^{\mathrm{T}}$ 时取等”，会扣分吗？
   **会扣分！** 证明“最小值等于 $2$”包含两层含义：① 下界是 $2$（$\ge 2$）；② 下界**可达**（给出一个具体的 $\mathbf{x}_0\neq\mathbf{0}$ 使比值等于 $2$）。
 
@@ -123,18 +119,15 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 <img src="../chapters/bank/2024/q22.png" alt="2024 第 22 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
-
 - **触发条件**：$A\mathbf{x}=\mathbf{0}$ 的解是 $B^{\mathrm{T}}\mathbf{x}=\mathbf{0}$ 的解，但两方程组不同解；随后对 $f=\mathbf{x}^{\mathrm{T}}BA\mathbf{x}$ 做正交变换。
 - **第一笔**：盯住维数关系——$A=\begin{pmatrix}0&1&a\\1&0&1\end{pmatrix}$ 显然有 $r(A)=2$，故 $\dim(\operatorname{Nul}A) = 3-2 = 1$。要使 $\operatorname{Nul}A \subsetneq \operatorname{Nul}B^{\mathrm{T}}$，必有 $\dim(\operatorname{Nul}B^{\mathrm{T}}) \ge 2 \iff r(B^{\mathrm{T}}) \le 1$！
 
 #### 完整推演
-
 1. **第 (1) 问：求 $a, b$**
    - $B = \begin{pmatrix}1&1\\1&1\\b&2\end{pmatrix}$ 非零且 $r(B)=r(B^{\mathrm{T}})\le 1 \implies r(B)=1 \implies$ 两列成比例 $\implies b = 2$。
    - 此时 $B^{\mathrm{T}} = \begin{pmatrix}1&1&2\\1&1&2\end{pmatrix}$，其零空间就是平面 $x_1+x_2+2x_3=0$。
    - 解 $A\mathbf{x}=\mathbf{0}$：由 $x_2+ax_3=0,\ x_1+x_3=0$ 得基础解系 $\boldsymbol{\eta} = (-1, -a, 1)^{\mathrm{T}}$。
    - 因 $\boldsymbol{\eta} \in \operatorname{Nul}B^{\mathrm{T}}$，代入 $x_1+x_2+2x_3=0$ 得 $(-1) + (-a) + 2 = 0 \implies a = 1$。
-
 2. **第 (2) 问：正交变换化标准形**
    - 代入 $a=1,\ b=2$，直接写出秩 1 矩阵：
      $$BA = \begin{pmatrix}1&1\\1&1\\2&2\end{pmatrix}\begin{pmatrix}0&1&1\\1&0&1\end{pmatrix} = \begin{pmatrix}1&1&2\\1&1&2\\2&2&4\end{pmatrix} = \begin{pmatrix}1\\1\\2\end{pmatrix}\begin{pmatrix}1&1&2\end{pmatrix}.$$
@@ -145,7 +138,6 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
      在正交变换 $\mathbf{x}=Q\mathbf{y}$ 下，$f(x_1,x_2,x_3) = 6y_1^2$。
 
 #### 条件变式检验
-
 - **变式**：如果第 (2) 问算出的 $BA$ 不是对称矩阵，还能直接把 $BA$ 当作二次型 $f=\mathbf{x}^{\mathrm{T}}BA\mathbf{x}$ 的矩阵去求正交阵 $Q$ 吗？
   **不能！** 二次型对应的矩阵必须是**实对称矩阵** $\frac{1}{2}(BA + (BA)^{\mathrm{T}})$。本题恰好算得 $BA$ 自身对称（这也是检验第 (1) 问 $a, b$ 算对的绝佳信号！）。
 
@@ -158,12 +150,10 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 <img src="../chapters/bank/2011/q23.png" alt="2011 第 23 题" width="578" style="display: block; width: 36.12em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
-
 - **触发条件**：3 阶实对称阵 $A$ 满足 $r(A)=2$，且给出 $A\begin{pmatrix}1&1\\0&0\\-1&1\end{pmatrix} = \begin{pmatrix}-1&1\\0&0\\1&1\end{pmatrix}$。
 - **第一笔**：**按列拆开**矩阵等式！立刻看见两根现成的特征轴。
 
 #### 完整推演
-
 1. **第 (I) 问：求特征值与特征向量**
    - 按列拆开条件：
      - 第 1 列：$A(1,0,-1)^{\mathrm{T}} = (-1,0,1)^{\mathrm{T}} = (-1)(1,0,-1)^{\mathrm{T}} \implies \lambda_1 = -1$，特征向量 $\boldsymbol{\xi}_1 = (1,0,-1)^{\mathrm{T}}$；
@@ -174,7 +164,6 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
      $$\begin{cases}x_1 - x_3 = 0,\\ x_1 + x_3 = 0,\end{cases} \implies x_1 = x_3 = 0,\ x_2 \text{ 任意}.$$
      取 $\boldsymbol{\xi}_3 = (0,1,0)^{\mathrm{T}}$。
    - 综上，$A$ 的特征值为 $\lambda_1=-1,\ \lambda_2=1,\ \lambda_3=0$；对应的全部特征向量分别为 $k_1(1,0,-1)^{\mathrm{T}},\ k_2(1,0,1)^{\mathrm{T}},\ k_3(0,1,0)^{\mathrm{T}}$（其中 $k_1,k_2,k_3$ 为非零常数）。
-
 2. **第 (II) 问：用谱分解反求矩阵 $A$**
    - 将 $\boldsymbol{\xi}_1,\boldsymbol{\xi}_2,\boldsymbol{\xi}_3$ 单位化得 $\mathbf{q}_1=\frac{1}{\sqrt{2}}(1,0,-1)^{\mathrm{T}},\ \mathbf{q}_2=\frac{1}{\sqrt{2}}(1,0,1)^{\mathrm{T}},\ \mathbf{q}_3=(0,1,0)^{\mathrm{T}}$。
    - 由 $A = Q\Lambda Q^{\mathrm{T}} = \lambda_1\mathbf{q}_1\mathbf{q}_1^{\mathrm{T}} + \lambda_2\mathbf{q}_2\mathbf{q}_2^{\mathrm{T}} + 0\cdot\mathbf{q}_3\mathbf{q}_3^{\mathrm{T}}$（用谱分解展开比三矩阵连乘更快更不易错！）：
@@ -182,7 +171,6 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
    - **终极验算**：$A\begin{pmatrix}1&1\\0&0\\-1&1\end{pmatrix} = \begin{pmatrix}-1&1\\0&0\\1&1\end{pmatrix}$ 且 $A^{\mathrm{T}}=A,\ r(A)=2$，全部吻合。
 
 #### 条件变式检验
-
 - **变式**：如果题干去掉“实对称”三个字，还能用 $\boldsymbol{\xi}_3 \perp \boldsymbol{\xi}_1, \boldsymbol{\xi}_2$ 推出 $\boldsymbol{\xi}_3=(0,1,0)^{\mathrm{T}}$ 吗？
   **绝不能！** 一般矩阵的不同特征值对应的特征向量只保证线性无关，**不保证正交**；唯有实对称矩阵（$A^{\mathrm{T}}=A$）才有“异根必正交”的刚性约束。
 
@@ -195,18 +183,13 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 <img src="../chapters/bank/2010/q23.png" alt="2010 第 23 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
-
 - **触发条件**：$Q^{\mathrm{T}}AQ=\Lambda$ 且已知 $Q$ 的第 1 列 $\mathbf{q}_1 = \frac{1}{\sqrt{6}}(1,2,1)^{\mathrm{T}}$。
 - **第一笔**：$Q^{\mathrm{T}}AQ=\Lambda \iff AQ=Q\Lambda$，说明 $\mathbf{q}_1$（去掉常数系数，即 $\boldsymbol{\alpha}_1=(1,2,1)^{\mathrm{T}}$）就是 $A$ 的一个特征向量！**直接代 $A\boldsymbol{\alpha}_1=\lambda_1\boldsymbol{\alpha}_1$，绝不先算 $|\lambda E-A|=0$**。
 
 #### 完整推演
-
 1. **秒求 $\lambda_1$ 与参数 $a$**
    $$A\boldsymbol{\alpha}_1 = \begin{pmatrix}0&-1&4\\-1&3&a\\4&a&0\end{pmatrix}\begin{pmatrix}1\\2\\1\end{pmatrix} = \begin{pmatrix}2\\5+a\\4+2a\end{pmatrix} = \lambda_1\begin{pmatrix}1\\2\\1\end{pmatrix}.$$
-   - 由第 1 分量一眼得 $\lambda_1 = 2$；
-   - 代入第 2 分量得 $5+a = 2\times 2 = 4 \implies a = -1$；
-   - 用第 3 分量验算：$4 + 2(-1) = 2 = 2\times 1$，完全吻合！
-
+   - 由第 1 分量一眼得 $\lambda_1 = 2$；代入第 2 分量得 $5+a = 4 \implies a = -1$；用第 3 分量验算：$4 + 2(-1) = 2 = 2\times 1$，完全吻合！
 2. **求其余两个特征值与特征向量**
    - 此时 $A = \begin{pmatrix}0&-1&4\\-1&3&-1\\4&-1&0\end{pmatrix}$，$\operatorname{tr}(A)=3$，$|A|=-40$。
    - 已知 $\lambda_1=2$，由 $\lambda_2+\lambda_3 = \operatorname{tr}(A)-2 = 1$ 且 $\lambda_2\lambda_3 = |A|/2 = -20$，**不展开特征多项式即可秒出 $\lambda_2 = 5,\ \lambda_3 = -4$**！（也可由 $|\lambda E-A|=(\lambda-2)(\lambda-5)(\lambda+4)=0$ 验证。）
@@ -214,13 +197,11 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
      - $\lambda_2=5$：$(5E-A)\mathbf{x}=\mathbf{0} \implies \begin{pmatrix}5&1&-4\\1&2&1\\-4&1&5\end{pmatrix}\to\begin{pmatrix}1&0&-1\\0&1&1\\0&0&0\end{pmatrix}$，得 $\boldsymbol{\alpha}_2=(1,-1,1)^{\mathrm{T}}$；
      - $\lambda_3=-4$：$(-4E-A)\mathbf{x}=\mathbf{0} \implies \begin{pmatrix}-4&1&-4\\1&-7&1\\-4&1&-4\end{pmatrix}\to\begin{pmatrix}1&0&1\\0&1&0\\0&0&0\end{pmatrix}$，得 $\boldsymbol{\alpha}_3=(1,0,-1)^{\mathrm{T}}$。
    - 验算正交性：$\boldsymbol{\alpha}_1^{\mathrm{T}}\boldsymbol{\alpha}_2 = 1-2+1=0$，$\boldsymbol{\alpha}_1^{\mathrm{T}}\boldsymbol{\alpha}_3 = 1+0-1=0$，$\boldsymbol{\alpha}_2^{\mathrm{T}}\boldsymbol{\alpha}_3 = 1+0-1=0$。
-
 3. **单位化拼出正交矩阵 $Q$（保持第 1 列不变）**
    $$Q = \begin{pmatrix}\frac{1}{\sqrt{6}} & \frac{1}{\sqrt{3}} & \frac{1}{\sqrt{2}} \\ \frac{2}{\sqrt{6}} & -\frac{1}{\sqrt{3}} & 0 \\ \frac{1}{\sqrt{6}} & \frac{1}{\sqrt{3}} & -\frac{1}{\sqrt{2}}\end{pmatrix},$$
    此时 $Q^{\mathrm{T}}AQ = \operatorname{diag}(2, 5, -4)$。（注：第 2、3 列各自可乘 $\pm 1$，亦可互换两列顺序。）
 
 #### 条件变式检验
-
 - **变式**：算出 $\lambda_1=2$ 与 $a=-1$ 后，为什么本题可以用 $\operatorname{tr}(A)$ 和 $|A|$ 直接口算 $\lambda_2, \lambda_3$？
   因为 3 阶阵已知一个特征值 $\lambda_1$ 后，剩下两个特征值的和与积由 $\lambda_2+\lambda_3=\operatorname{tr}(A)-\lambda_1$ 与 $\lambda_2\lambda_3=|A|/\lambda_1$（当 $\lambda_1\neq 0$）唯一确定，直接化为二次方程 $t^2 - (\lambda_2+\lambda_3)t + \lambda_2\lambda_3 = 0$，比硬展 3 阶含 $\lambda$ 行列式快得多且更少符号错误。
 
