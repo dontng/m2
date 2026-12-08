@@ -13,6 +13,7 @@
 | **第 2 关** | Ch.5（特征值与对角化） | 特征向量 = 变换的“不变骨架轴”；迹/行列式双验算；秩 1 矩阵秒出特征值；几何重数 = 代数重数 | `2025-8`、`2021-22` | [02-eigenvalues-diagonalization.md](02-eigenvalues-diagonalization.md) |
 | **第 3 关** | Ch.6 + 7.1（正交与实对称） | 正交阵 = 刚体旋转；实对称阵三大神仙定理；二重根**免施密特正交化**快流 | `2022-22`、`2024-22` | [03-orthogonality-symmetric.md](03-orthogonality-symmetric.md) |
 | **第 4 关** | Ch.7.2–7.3（二次型与惯性指数） | 主轴定理（旋转去交叉项）；合同 vs 相似；惯性定理；**线性相关降维秒杀正负惯性指数** | **第一验收：`2021-8`** + 孪生加试 `2023-9`、`2026-16` | [04-quadratic-forms-inertia.md](04-quadratic-forms-inertia.md) |
+| **第 5 关（专项外挂）** | 真题高频推导条件反射 | **$AB=O$ / $A^2=O$、$r=1/0$、线性表出、伴随秩阶梯、$A^TA$、同解、$f(A)=O$** 3 秒拿来就用 | `2019-7/8` `2020-7` `2024-9` `2025-10` `2026-10` + 15 条闪电自测表 | [05-exam-deduction-reflexes.md](05-exam-deduction-reflexes.md) |
 
 ---
 

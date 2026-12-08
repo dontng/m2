@@ -152,4 +152,4 @@ $$f = z_1^2 + \dots + z_p^2 - z_{p+1}^2 - \dots - z_{p+q}^2$$
 
 下一步直接去 [sprint6/README.md](../sprint6/README.md) 横扫 2021–2026 的全部线代真题（每年 Q8、Q9、Q10、Q16、Q22）刷熟手感即可。
 
-[« 上一关：正交与实对称](03-orthogonality-symmetric.md)　　[返回总览](README.md)
+[« 上一关：正交与实对称](03-orthogonality-symmetric.md)　　[返回总览](README.md)　　[第 5 关：真题高频推导条件反射 »](05-exam-deduction-reflexes.md)
