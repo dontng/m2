@@ -69,7 +69,7 @@ $$\mathbf{x} = \boldsymbol{\eta}^* + k_1\boldsymbol{\xi}_1 + k_2\boldsymbol{\xi}
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/04-linear-systems.md#q2022-9)）：
 
-<img src="../../chapters/bank/2022/q09.png" alt="03 (2022)" width="746" style="display: block; width: 46.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2022/q09.png" alt="03 (2022)" width="722" style="display: block; width: 45.14em; max-width: 100%; height: auto; margin: 14px 0;">
 
 **题干表述**：设矩阵
 $$A = \begin{pmatrix} 1 & 1 & 1 \\ 1 & a & a^2 \\ 1 & b & b^2 \end{pmatrix}, \qquad \mathbf{b} = \begin{pmatrix} 1 \\ 2 \\ 4 \end{pmatrix},$$
@@ -102,7 +102,7 @@ $$|A| = \begin{vmatrix} 1 & 1 & 1 \\ 1 & a & a^2 \\ 1 & b & b^2 \end{vmatrix} = 
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/04-linear-systems.md#q2010-22)）：
 
-<img src="../../chapters/bank/2010/q22.png" alt="11 (2010)" width="629" style="display: block; width: 39.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2010/q22.png" alt="11 (2010)" width="629" style="display: block; width: 39.32em; max-width: 100%; height: auto; margin: 14px 0;">
 
 **题干表述**：设
 $$A = \begin{pmatrix} \lambda & 1 & 1 \\ 0 & \lambda - 1 & 0 \\ 1 & 1 & \lambda \end{pmatrix}, \qquad \mathbf{b} = \begin{pmatrix} a \\ 1 \\ 1 \end{pmatrix},$$
@@ -158,7 +158,7 @@ $$A\mathbf{b}_1 = \mathbf{e}_1, \quad A\mathbf{b}_2 = \mathbf{e}_2, \quad \dots,
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/04-linear-systems.md#q2014-22)）：
 
-<img src="../../chapters/bank/2014/q22.png" alt="08 (2014)" width="410" style="display: block; width: 25.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2014/q22.png" alt="08 (2014)" width="411" style="display: block; width: 25.68em; max-width: 100%; height: auto; margin: 14px 0;">
 
 **题干表述**：设
 $$A = \begin{pmatrix} 1 & -2 & 3 & -4 \\ 0 & 1 & -1 & 1 \\ 1 & 2 & 0 & 3 \end{pmatrix},$$
@@ -204,7 +204,7 @@ $$A\mathbf{x} = x_1\boldsymbol{\alpha}_1 + x_2\boldsymbol{\alpha}_2 + \cdots + x
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/04-linear-systems.md#q2025-16)）：
 
-<img src="../../chapters/bank/2025/q16.png" alt="02 (2025)" width="738" style="display: block; width: 46.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2025/q16.png" alt="02 (2025)" width="738" style="display: block; width: 46.11em; max-width: 100%; height: auto; margin: 14px 0;">
 
 **题干表述**：设矩阵 $A=(\boldsymbol{\alpha}_1,\boldsymbol{\alpha}_2,\boldsymbol{\alpha}_3,\boldsymbol{\alpha}_4)$。若 $\boldsymbol{\alpha}_1,\boldsymbol{\alpha}_2,\boldsymbol{\alpha}_3$ 线性无关，且 $\boldsymbol{\alpha}_1+\boldsymbol{\alpha}_2=\boldsymbol{\alpha}_3+\boldsymbol{\alpha}_4$，则方程组 $A\mathbf{x}=\boldsymbol{\alpha}_1+4\boldsymbol{\alpha}_4$ 的通解为______。
 
@@ -284,7 +284,7 @@ $$A^{\mathrm{T}}(\mathbf{b}-A\mathbf{x}) = \mathbf{0} \iff A^{\mathrm{T}}A\mathb
 
 ### 1. 真题回练一：[2020 年第 7 题](../../chapters/linear-algebra/04-linear-systems.md#q2020-7)（选择题）
 
-<img src="../../chapters/bank/2020/q07.png" alt="04 (2020)" width="776" style="display: block; width: 48.48em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2020/q07.png" alt="04 (2020)" width="722" style="display: block; width: 45.11em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
@@ -298,7 +298,7 @@ $$A^{\mathrm{T}}(\mathbf{b}-A\mathbf{x}) = \mathbf{0} \iff A^{\mathrm{T}}A\mathb
 
 ### 2. 真题回练二：[2016 年第 22 题](../../chapters/linear-algebra/04-linear-systems.md#q2016-22)（解答题，满分 11 分）
 
-<img src="../../chapters/bank/2016/q22.png" alt="06 (2016)" width="615" style="display: block; width: 38.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2016/q22.png" alt="06 (2016)" width="615" style="display: block; width: 38.46em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>

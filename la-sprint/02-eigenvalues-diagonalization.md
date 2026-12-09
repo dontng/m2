@@ -44,7 +44,7 @@ $$A\mathbf{x} = \lambda\mathbf{x}\ (\mathbf{x}\neq\mathbf{0}) \iff (\lambda E - 
 
 ### 例 1：2017 年第 14 题（填空题，4 分）
 
-<img src="../chapters/bank/2017/q14.png" alt="2017 第 14 题" width="538" style="display: block; width: 33.62em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2017/q14.png" alt="2017 第 14 题" width="496" style="display: block; width: 30.97em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 完整推演
 
@@ -89,7 +89,7 @@ $$A(\mathbf{p}_1,\dots,\mathbf{p}_n) = (\lambda_1\mathbf{p}_1,\dots,\lambda_n\ma
 
 ### 例 2：2020 年第 8 题（选择题，4 分）
 
-<img src="../chapters/bank/2020/q08.png" alt="2020 第 8 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2020/q08.png" alt="2020 第 8 题" width="647" style="display: block; width: 40.44em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 完整推演
 
@@ -116,7 +116,7 @@ $$A(\mathbf{p}_1,\dots,\mathbf{p}_n) = (\lambda_1\mathbf{p}_1,\dots,\lambda_n\ma
 
 ### 例 3：2023 年第 22 题（解答题，12 分）
 
-<img src="../chapters/bank/2023/q22.png" alt="2023 第 22 题" width="709" style="display: block; width: 44.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2023/q22.png" alt="2023 第 22 题" width="649" style="display: block; width: 40.56em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 完整推演
 
@@ -165,7 +165,7 @@ $$A \text{ 可相似对角化} \iff \text{对每个 } k \text{ 重特征值 } \l
 
 ### 例 4：2021 年第 22 题（解答题，12 分）
 
-<img src="../chapters/bank/2021/q22.png" alt="2021 第 22 题" width="708" style="display: block; width: 44.25em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2021/q22.png" alt="2021 第 22 题" width="641" style="display: block; width: 40.06em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 完整推演
 
@@ -194,7 +194,7 @@ $$A \text{ 可相似对角化} \iff \text{对每个 } k \text{ 重特征值 } \l
 
 ### 例 5：2020 年第 23 题（解答题，11 分）
 
-<img src="../chapters/bank/2020/q23.png" alt="2020 第 23 题" width="688" style="display: block; width: 42.97em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2020/q23.png" alt="2020 第 23 题" width="628" style="display: block; width: 39.22em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 完整推演
 
@@ -226,7 +226,7 @@ $$A \text{ 可相似对角化} \iff \text{对每个 } k \text{ 重特征值 } \l
 
 ### 1. 真题回练一：2025 年第 8 题（选择题，5 分）
 
-<img src="../chapters/bank/2025/q08.png" alt="2025 第 8 题" width="660" style="display: block; width: 41.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2025/q08.png" alt="2025 第 8 题" width="616" style="display: block; width: 38.50em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
@@ -242,7 +242,7 @@ $$A \text{ 可相似对角化} \iff \text{对每个 } k \text{ 重特征值 } \l
 
 ### 2. 真题回练二：2018 年第 7 题（选择题，4 分）
 
-<img src="../chapters/bank/2018/q07.png" alt="2018 第 7 题" width="339" style="display: block; width: 21.19em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2018/q07.png" alt="2018 第 7 题" width="318" style="display: block; width: 19.91em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>

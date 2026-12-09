@@ -43,7 +43,7 @@ def required():
         css_text += ''.join(p.styles)
     text += ''.join(re.findall(r'(?:content|--footer-text)\s*:\s*([^;}]+)', css_text))
     codes = set(range(32, 127))
-    codes.update(ord(c) for c in text if 0x3000 <= ord(c) <= 0x9FFF or 0xFF00 <= ord(c) <= 0xFFEF or unicodedata.name(c, '').startswith(('CJK UNIFIED IDEOGRAPH', 'CJK COMPATIBILITY IDEOGRAPH')))
+    codes.update(ord(c) for c in text if 0x3001 <= ord(c) <= 0x9FFF or 0xFF00 <= ord(c) <= 0xFFEF or unicodedata.name(c, '').startswith(('CJK UNIFIED IDEOGRAPH', 'CJK COMPATIBILITY IDEOGRAPH')))
     return codes
 
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -58,7 +58,7 @@ def check():
             raise ValueError(f'{name}: missing ' + ', '.join(f'U+{c:04X} {chr(c)}' for c in missing))
         result[kind] = dict(file=name, sha256=digest(path), mappedCharacters=len(cmap), missing=[])
     css = (ASSETS / 'exam.css').read_text()
-    for token in ['--font-serif: "ExamSong"', '--font-hei: "ExamHei"', 'font-family: var(--font-serif);']:
+    for token in ['"Noto Serif Exam"', '"ExamSong"', '"ExamHei"', 'font-family: var(--font-serif);']:
         if token not in css: raise ValueError('Local font routing missing: ' + token)
     footer = re.search(r'@bottom-center\s*\{([^}]+)', css)
     if not footer or not re.search(r'font-family\s*:\s*var\(--font-serif\)', footer[1]):

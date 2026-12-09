@@ -84,7 +84,7 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 
 > **目标**：分块口算特征值 + 二重根平面直选垂直向量 + 瑞利商最值证明。
 
-<img src="../chapters/bank/2022/q22.png" alt="2022 第 22 题" width="554" style="display: block; width: 34.62em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2022/q22.png" alt="2022 第 22 题" width="522" style="display: block; width: 32.59em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 - **触发条件**：含交叉项 $2x_1x_3$ 的二次型正交化 + 证明 $\min_{\mathbf{x}\neq\mathbf{0}} \frac{f(\mathbf{x})}{\mathbf{x}^{\mathrm{T}}\mathbf{x}} = 2$。
@@ -116,7 +116,7 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 
 > **目标**：用正交补视角解“包含解但不同解”定参数 + 秩 1 实对称阵 $BA$ 的几何正交对角化。
 
-<img src="../chapters/bank/2024/q22.png" alt="2024 第 22 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2024/q22.png" alt="2024 第 22 题" width="653" style="display: block; width: 40.81em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 - **触发条件**：$A\mathbf{x}=\mathbf{0}$ 的解是 $B^{\mathrm{T}}\mathbf{x}=\mathbf{0}$ 的解，但两方程组不同解；随后对 $f=\mathbf{x}^{\mathrm{T}}BA\mathbf{x}$ 做正交变换。
@@ -147,7 +147,7 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 
 > **目标**：由 $r(A)=2$ 与作用效果读出特征值，用“实对称阵异根必正交”锁死 $\lambda=0$ 的特征轴，再用 $A=Q\Lambda Q^{\mathrm{T}}$ 反求 $A$。
 
-<img src="../chapters/bank/2011/q23.png" alt="2011 第 23 题" width="578" style="display: block; width: 36.12em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2011/q23.png" alt="2011 第 23 题" width="548" style="display: block; width: 34.22em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 - **触发条件**：3 阶实对称阵 $A$ 满足 $r(A)=2$，且给出 $A\begin{pmatrix}1&1\\0&0\\-1&1\end{pmatrix} = \begin{pmatrix}-1&1\\0&0\\1&1\end{pmatrix}$。
@@ -180,7 +180,7 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 
 > **目标**：已知正交矩阵 $Q$ 的第 1 列，直代定义 $A\mathbf{q}_1=\lambda_1\mathbf{q}_1$ 秒定参数 $a$ 与 $\lambda_1$，再求其余正交轴拼出 $Q$。
 
-<img src="../chapters/bank/2010/q23.png" alt="2010 第 23 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2010/q23.png" alt="2010 第 23 题" width="630" style="display: block; width: 39.41em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 - **触发条件**：$Q^{\mathrm{T}}AQ=\Lambda$ 且已知 $Q$ 的第 1 列 $\mathbf{q}_1 = \frac{1}{\sqrt{6}}(1,2,1)^{\mathrm{T}}$。
@@ -211,7 +211,7 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 
 ### 回练 1：2026 年第 8 题（选择题，5 分 · 置换矩阵的正交性）
 
-<img src="../chapters/bank/2026/q08.png" alt="2026 第 8 题" width="708" style="display: block; width: 44.25em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2026/q08.png" alt="2026 第 8 题" width="634" style="display: block; width: 39.62em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
@@ -229,7 +229,7 @@ $$R(\mathbf{x}) = \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\mathbf{x}^{\mathrm{
 
 ### 回练 2：2016 年第 22 题（解答题，11 分 · 最小二乘正规方程 $A^{\mathrm{T}}A\mathbf{x}=A^{\mathrm{T}}\boldsymbol{\beta}$）
 
-<img src="../chapters/bank/2016/q22.png" alt="2016 第 22 题" width="564" style="display: block; width: 35.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2016/q22.png" alt="2016 第 22 题" width="538" style="display: block; width: 33.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>

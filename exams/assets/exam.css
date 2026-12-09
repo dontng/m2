@@ -1,13 +1,20 @@
 @import url("print-math/fonts.css") print;
 
-/* A real semibold face for regular body text, also used in print. */
+/* Noto Serif SC SemiBold subset (same typeface & weight as 44's "Noto Serif Exam"). */
+@font-face {
+  font-family: "Noto Serif Exam";
+  src: url("exam-song.otf") format("opentype");
+  font-weight: 500;
+  font-display: swap;
+}
+
 @font-face {
   font-family: ExamSong;
   src: url("exam-song.otf") format("opentype");
   font-display: swap;
 }
 
-/* Local heading font: same complete page corpus as the body font. */
+/* Local heading font fallback covering the full exam corpus. */
 @font-face {
   font-family: ExamHei;
   src: url("exam-hei.otf") format("opentype");
@@ -15,32 +22,44 @@
 }
 
 :root {
-  --bg-desk: #f0f2f5;
+  --bg-desk: #eef0f3;
   --paper: #ffffff;
   --ink: #000000;
-  --font-serif: "ExamSong", "SimSun", "Songti SC", "STSong", "NSimSun", "Source Han Serif CN", serif;
-  --font-hei: "ExamHei", "SimHei", "Heiti SC", "STHeiti", "Source Han Sans CN", sans-serif;
+  --font-serif: "Times New Roman", "Liberation Serif", "Noto Serif Exam", "ExamSong", "Songti SC", "SimSun", "Noto Serif CJK SC", serif;
+  --font-hei: "Heiti SC", "SimHei", "STHeiti", "Noto Sans CJK SC", "ExamHei", sans-serif;
   --footer-text: "数学(二)试题";
   --answer-space: 40mm;
+}
+
+@page {
+  size: A4;
+  margin: 18mm 20mm 21mm 20mm;
+  @bottom-center {
+    content: var(--footer-text) "　第 " counter(page) " 页（共 " counter(pages) " 页）";
+    font-family: var(--font-serif);
+    font-size: 9.5pt;
+    font-weight: 500;
+    color: #000;
+  }
 }
 
 * {
   box-sizing: border-box;
 }
 
-html {
+html, body {
+  margin: 0;
+  padding: 0;
   color-scheme: light;
   background: var(--bg-desk);
-}
-
-body {
-  margin: 0;
   color: var(--ink);
-  background: var(--bg-desk);
-  font: 14.5px/1.65 var(--font-serif);
+  font-family: var(--font-serif);
+  font-size: 10.5pt;
+  font-weight: 500;
+  line-height: 1.65;
 }
 
-/* 顶部轻量工具栏（仅屏幕可见） */
+/* 顶部轻量工具栏（仅屏幕可见，对齐 44 风格） */
 .screen-only {
   font-family: var(--font-hei);
 }
@@ -48,15 +67,15 @@ body {
 .toolbar {
   position: sticky;
   top: 0;
-  z-index: 1000;
+  z-index: 100;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #1f2328;
-  color: #f0f6fc;
-  padding: 8px 30px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
-  font-size: 13.5px;
+  padding: 8px 20px;
+  background: #1f2937;
+  color: #f9fafb;
+  font-family: var(--font-hei);
+  font-size: 13px;
 }
 
 .toolbar-brand {
@@ -66,7 +85,7 @@ body {
 }
 
 .toolbar-brand a {
-  color: #58a6ff;
+  color: #93c5fd;
   text-decoration: none;
 }
 
@@ -75,85 +94,92 @@ body {
 }
 
 .toolbar-divider {
-  color: #6e7681;
+  color: #6b7280;
 }
 
 .toolbar-title {
-  color: #c9d1d9;
-  font-family: var(--font-serif);
+  color: #f9fafb;
+  font-family: var(--font-hei);
 }
 
-.toolbar-btn {
-  background: #238636;
-  color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+.toolbar-btn,
+.toolbar button {
+  padding: 5px 14px;
+  border: 1px solid #9ca3af;
   border-radius: 4px;
-  padding: 4px 14px;
+  background: #fff;
+  color: #111827;
+  font-family: inherit;
   font-size: 13px;
-  font-weight: 500;
   cursor: pointer;
-  transition: background 0.15s ease;
 }
 
-.toolbar-btn:hover {
-  background: #2ea043;
+.toolbar-btn:hover,
+.toolbar button:hover {
+  background: #f3f4f6;
 }
 
-/* 屏幕阅读视图：试卷容器 */
+/* 屏幕阅读视图：与 A4 纸面等宽（210mm），所见即所得 */
 .exam-container {
-  max-width: 820px;
-  margin: 24px auto 48px auto;
-  padding: 44px 60px 48px 60px;
+  width: 210mm;
+  max-width: 100%;
+  margin: 16px auto 32px;
+  padding: 18mm 20mm 20mm 20mm;
   background: var(--paper);
-  box-shadow: 0 3px 16px rgba(0, 0, 0, 0.08);
-  border: 1px solid #d8dee4;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.12);
 }
 
-/* 卷头标准排版 */
+/* 卷头标准排版（对齐 44 标题层级与黑体/宋体搭配） */
 .exam-header {
   text-align: center;
-  margin-top: 6px;
-  margin-bottom: 24px;
+  margin-top: 0;
+  margin-bottom: 6mm;
 }
 
 .exam-header-title {
   font-family: var(--font-serif);
-  font-size: 21px;
-  font-weight: bold;
-  letter-spacing: 0.08em;
+  font-size: 16pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
   line-height: 1.4;
-  margin-bottom: 10px;
+  margin: 0 0 3.5mm 0;
   color: #000;
 }
 
 .exam-header-subject {
   font-family: var(--font-hei);
-  font-size: 23px;
-  font-weight: bold;
-  letter-spacing: 0.35em;
-  margin-bottom: 10px;
+  font-size: 22pt;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  line-height: 1.3;
+  margin: 0 0 3mm 0;
   color: #000;
 }
 
 .exam-header-code {
   font-family: var(--font-serif);
-  font-size: 13.5px;
+  font-size: 11.5pt;
+  font-weight: 500;
   letter-spacing: 0.05em;
+  margin: 0;
   color: #000;
 }
 
-/* 大题题头 */
+/* 大题题头（对齐 44 .section-title） */
 .section-title {
   font-family: var(--font-hei);
-  font-size: 14.5px;
-  font-weight: bold;
+  font-size: 11pt;
+  font-weight: 700;
   line-height: 1.6;
-  margin: 20px 0 12px 0;
+  margin: 10pt 0 8pt 0;
+  text-indent: 0;
   text-align: justify;
+  break-after: avoid;
+  page-break-after: avoid;
 }
 
 .exam-section:first-child .section-title {
-  margin-top: 4px;
+  margin-top: 0;
 }
 
 /* 题目容器：自然流排布 */
@@ -164,16 +190,18 @@ body {
 }
 
 .question {
-  margin-bottom: 14px;
+  margin: 0 0 7.5pt 0;
 }
 
-/* 客观题（选择题、填空题）题干：紧凑自然，题间无异常空白 */
+/* 客观题（选择题、填空题） */
 .question-objective {
-  margin-bottom: 12px;
+  margin: 0 0 7.5pt 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .question-objective .question-stem {
-  margin: 0 0 5px 0;
+  margin: 0 0 2.5pt 0;
   line-height: 1.65;
   text-align: left;
 }
@@ -183,27 +211,32 @@ body {
 }
 
 .question-num {
-  font-family: "Times New Roman", var(--font-serif);
+  font-family: var(--font-serif);
+  font-weight: 500;
   margin-right: 0.25em;
   user-select: none;
 }
 
-/* 解答题排版：只有解答题才需要做题留白！ */
+/* 解答题排版 */
 .question-subjective {
-  margin-bottom: 24px;
+  margin: 0 0 10pt 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .question-score-title {
-  font-family: "Times New Roman", var(--font-serif);
-  font-size: 14.5px;
-  font-weight: bold;
-  margin-bottom: 6px;
-  line-height: 1.4;
+  font-family: var(--font-serif);
+  font-size: 10.5pt;
+  font-weight: 700;
+  margin-bottom: 3pt;
+  line-height: 1.5;
+  break-after: avoid;
+  page-break-after: avoid;
 }
 
 .question-subjective-content p {
   text-indent: 2em;
-  margin: 0 0 6px 0;
+  margin: 3pt 0;
   text-align: left;
   line-height: 1.65;
 }
@@ -217,61 +250,61 @@ body {
   min-height: var(--answer-space, 40mm);
 }
 
-/* 选择题选项：紧凑排列，严密对齐 */
+/* 选择题选项（对齐 44 .options 网格与间距） */
 .options {
   list-style: none;
   padding: 0;
-  margin: 6px 0 6px 2em;
+  margin: 2pt 0 0 1.6em;
+  display: grid;
+  row-gap: 1.5pt;
+  column-gap: 12pt;
 }
 
 .options-4col {
-  display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 5px 12px;
 }
 
 .options-2col {
-  display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px 24px;
 }
 
 .options-1col {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+  grid-template-columns: 1fr;
 }
 
 .option {
   display: inline-flex;
   align-items: baseline;
-  gap: 4px;
+  gap: 0.25em;
+  min-width: 0;
   white-space: nowrap;
 }
 
 .option-label {
-  font-family: "Times New Roman", var(--font-serif);
-  flex-shrink: 0;
+  font-family: var(--font-serif);
+  flex: 0 0 auto;
 }
 
 .option-text {
+  flex: 1 1 auto;
   min-width: 0;
 }
 
-/* 填空题横线：长度与真题一致（约 6.5em），平滑贴合基线 */
+/* 填空题横线 */
 .answer-blank {
   display: inline-block;
-  min-width: 6.5em;
-  border-bottom: 1.2px solid #000;
+  min-width: 5.5em;
+  border-bottom: 0.75pt solid #000;
   height: 1em;
   vertical-align: -0.1em;
-  margin: 0 4px;
+  margin: 0 3pt;
 }
 
 /* 题目附图 */
 .question-figure {
-  margin: 0.6em auto;
+  margin: 6pt auto;
   text-align: center;
+  break-inside: avoid;
 }
 
 .question-figure img {
@@ -288,10 +321,9 @@ body {
   font-size: 1.05em;
 }
 
-.katex .cjk_fallback { font-family: "ExamSong", serif; }
-
-/* 积分上下限使用 KaTeX 原生排版：保留斜体修正，紧凑且避让符号。
-   不覆盖 op-symbol / msupsub / vlist 的间距，也不强制上下限竖直对齐。 */
+.katex .cjk_fallback {
+  font-family: "Noto Serif Exam", "ExamSong", "Songti SC", "SimSun", "Noto Serif CJK SC", serif;
+}
 
 .katex-display {
   margin: 0.35em 0;
@@ -304,120 +336,54 @@ body {
   white-space: nowrap;
 }
 
-/* ========================================================
-   打印与 PDF 导出标准：自然流动铺满整张纸，自动分页
-   ======================================================== */
-@page {
-  size: A4 portrait;
-  margin: 12mm 16mm 12mm 16mm;
-  @bottom-center {
-    content: var(--footer-text) "  第 " counter(page) " 页 (共 " counter(pages) " 页)";
-    font-family: var(--font-serif);
-    font-size: 9.5pt;
-    color: #111;
-  }
+/* 表格与行内辅助（复用 44 风格） */
+table.exam-table {
+  border-collapse: collapse;
+  margin: 6pt auto;
+  font-size: 9.5pt;
+  line-height: 1.45;
+  max-width: 100%;
+  break-inside: avoid;
 }
 
+table.exam-table th,
+table.exam-table td {
+  border: 0.8pt solid #000;
+  padding: 3pt 6pt;
+  text-align: center;
+  vertical-align: middle;
+}
+
+table.exam-table th {
+  font-weight: 700;
+}
+
+sub, sup {
+  font-size: 74%;
+  line-height: 0;
+}
+
+/* ========================================================
+   打印与 PDF 导出（对齐 44 所见即所得 A4 规范）
+   ======================================================== */
 @media print {
   html, body {
-    background: transparent;
-    font-size: 10.75pt;
-    line-height: 1.5;
+    background: #fff;
   }
 
-  .screen-only {
+  .screen-only,
+  .toolbar {
     display: none !important;
   }
 
   .exam-container {
+    width: auto;
     max-width: none;
     margin: 0;
     padding: 0;
     border: none;
     box-shadow: none;
     background: transparent;
-  }
-
-  /* 卷头规范 */
-  .exam-header {
-    margin-top: 0;
-    margin-bottom: 3.5mm;
-  }
-
-  .exam-header-title {
-    font-size: 15.5pt;
-    margin-bottom: 1.8mm;
-    font-weight: bold;
-  }
-
-  .exam-header-subject {
-    font-size: 17pt;
-    margin-bottom: 2mm;
-    letter-spacing: 0.4em;
-    font-weight: bold;
-  }
-
-  .exam-header-code {
-    font-size: 10pt;
-    margin-bottom: 2mm;
-  }
-
-  .section-title {
-    font-size: 11pt;
-    margin: 3mm 0 1.8mm 0;
-    break-after: avoid;
-    page-break-after: avoid;
-  }
-
-  /* 客观题（选择题、填空题）：紧凑排列，题间正常 2.5mm，单题内尽量避免跨页断开 */
-  .question-objective {
-    margin-bottom: 2.5mm;
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
-
-  /* 选项间距紧凑 */
-  .options {
-    margin: 1mm 0 1.5mm 1.8em;
-    gap: 1.2mm 6mm;
-  }
-
-  .options-1col {
-    gap: 1.2mm;
-  }
-
-  .answer-blank {
-    min-width: 6.5em;
-    border-bottom: 1.1px solid #000;
-  }
-
-  /* 解答题：单题避免不当断开，大题保留解题留白 */
-  .question-subjective {
-    margin-bottom: 3.5mm;
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
-
-  .question-score-title {
-    font-size: 11pt;
-    font-weight: bold;
-    margin-bottom: 1.2mm;
-    break-after: avoid;
-    page-break-after: avoid;
-  }
-
-  .question-subjective-content p {
-    text-indent: 2em;
-    margin: 0 0 1.2mm 0;
-  }
-
-  /* 大题解题做题留白空间（写解题过程） */
-  .answer-space {
-    min-height: var(--answer-space, 40mm);
-  }
-
-  .question-figure img {
-    max-height: 28mm;
   }
 
   .katex-display {

@@ -155,7 +155,7 @@ $$\text{I 与 II 等价} \iff r(A) = r(B) = r(A, B).$$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/03-vectors-rank.md#q2010-7)）：
 
-<img src="../../chapters/bank/2010/q07.png" alt="16 (2010)" width="694" style="display: block; width: 43.34em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2010/q07.png" alt="16 (2010)" width="690" style="display: block; width: 43.14em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 条件翻译
 
@@ -191,7 +191,7 @@ $$r = r(\text{I}) \le r(\text{II}) \le s \implies r \le s.$$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/03-vectors-rank.md#q2018-8)）：
 
-<img src="../../chapters/bank/2018/q08.png" alt="10 (2018)" width="610" style="display: block; width: 38.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2018/q08.png" alt="10 (2018)" width="589" style="display: block; width: 36.79em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 条件翻译
 
@@ -239,7 +239,7 @@ $$r(A, AB) = r(A, O) = r(A).$$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/03-vectors-rank.md#q2021-9)）：
 
-<img src="../../chapters/bank/2021/q09.png" alt="07 (2021)" width="769" style="display: block; width: 48.03em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2021/q09.png" alt="07 (2021)" width="737" style="display: block; width: 46.04em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 条件翻译
 
@@ -282,7 +282,7 @@ $$A^{\mathrm{T}}\mathbf{x} = C^{\mathrm{T}}(B^{\mathrm{T}}\mathbf{x}) = C^{\math
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/03-vectors-rank.md#q2024-16)）：
 
-<img src="../../chapters/bank/2024/q16.png" alt="04 (2024)" width="768" style="display: block; width: 48.0em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2024/q16.png" alt="04 (2024)" width="736" style="display: block; width: 46.00em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 条件翻译
 
@@ -336,7 +336,7 @@ $$ab = (-2) \times 2 = -4.$$
 
 ### 1. 真题回练一：[2023 年第 10 题](../../chapters/linear-algebra/03-vectors-rank.md#q2023-10)（选择题）
 
-<img src="../../chapters/bank/2023/q10.png" alt="05 (2023)" width="781" style="display: block; width: 48.83em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2023/q10.png" alt="05 (2023)" width="722" style="display: block; width: 45.14em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
@@ -359,7 +359,7 @@ $$ab = (-2) \times 2 = -4.$$
 
 ### 2. 真题回练二：[2019 年第 22 题](../../chapters/linear-algebra/03-vectors-rank.md#q2019-22)（解答题，满分 11 分）
 
-<img src="../../chapters/bank/2019/q22.png" alt="09 (2019)" width="777" style="display: block; width: 48.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2019/q22.png" alt="09 (2019)" width="738" style="display: block; width: 46.11em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>

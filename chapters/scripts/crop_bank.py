@@ -40,7 +40,7 @@ async def main():
     manifest = previous.get('images', {})
     sources = previous.get('sources', {})
     def checkpoint():
-        data = dict(canvas_width=1440, display_width=720, source_scale=2, viewport=[900,1200], sources=sources, images=manifest)
+        data = dict(source_scale=2, viewport=[900,1200], sources=sources, images=manifest)
         with open(manifest_path + '.tmp', 'w') as f:
             json.dump(data, f, ensure_ascii=False, indent=2); f.write('\n')
         os.replace(manifest_path + '.tmp', manifest_path)
@@ -97,6 +97,7 @@ async def main():
                                 return resp
 
                     await send_page('Emulation.setDeviceMetricsOverride', {'width': 900, 'height': 1200, 'deviceScaleFactor': 2, 'mobile': False})
+                    await send_page('Emulation.setEmulatedMedia', {'media': 'print'})
                     await send_page('Page.reload', {'ignoreCache': True})
 
                     # 等待 KaTeX 数学公式渲染和字体加载
@@ -107,15 +108,25 @@ async def main():
                             break
                     else:
                         raise RuntimeError(f'{year}: 字体或公式未就绪，停止截图')
-                    ready = await send_page('Runtime.evaluate', {'expression': "(async () => { await document.fonts.ready; const a=await document.fonts.load('16px ExamSong','答案字母括号'); const b=await document.fonts.load('bold 16px ExamHei','答案字母括号'); if(!a.length || !b.length || [...document.fonts].some(f=>f.status==='error')) return false; await Promise.all([...document.images].map(i => i.decode())); return !document.querySelector('.katex-error') })()", 'awaitPromise': True, 'returnByValue': True})
+                    ready = await send_page('Runtime.evaluate', {'expression': """(async () => {
+                        await document.fonts.ready;
+                        const sample = '请将答案字母括号数学试题科目第页共';
+                        const a = await document.fonts.load('500 16px "Noto Serif Exam"', sample);
+                        const b = await document.fonts.load('bold 16px ExamHei', sample);
+                        if (!a.length || !a.every(f => f.status === 'loaded') || !b.length || !b.every(f => f.status === 'loaded')) return false;
+                        if ([...document.fonts].some(f => f.status === 'error')) return false;
+                        if (!getComputedStyle(document.body).fontFamily.includes('Noto Serif Exam')) return false;
+                        await Promise.all([...document.images].map(i => i.decode()));
+                        return !document.querySelector('.katex-error');
+                    })()""", 'awaitPromise': True, 'returnByValue': True})
                     if ready.get('result', {}).get('result', {}).get('value') is not True:
-                        raise RuntimeError(f'{year}: 附图或公式加载失败')
+                        raise RuntimeError(f'{year}: 附图、字体或公式加载失败')
 
-                    # 隐藏屏幕操作栏与解答题答题空白区
+                    # 按 A4 打印正文宽度 (170mm) 单独展示每道题目，隐藏操作栏与解答留白区
                     await send_page('Runtime.evaluate', {
                         'expression': '''
                             const s = document.createElement("style");
-                            s.innerHTML = ".screen-only, .toolbar, .answer-space, .exam-header, .section-title, .exam-footer { display: none !important; } .question { display:none; } .question.capture-target { display:block; } body { margin: 0; background: white; }";
+                            s.innerHTML = ".screen-only, .toolbar, .answer-space, .exam-header, .section-title, .exam-footer { display: none !important; } .exam-container { width: 170mm !important; max-width: none !important; margin: 0 !important; padding: 0 !important; box-shadow: none !important; background: transparent !important; } .question { display:none; } .question.capture-target { display:block; } html, body { margin: 0; padding: 40px; background: white; }";
                             document.head.appendChild(s);
                         '''
                     })
@@ -185,17 +196,14 @@ async def main():
                             w, h = im.size
                             box = (max(0, bbox[0] - pad), max(0, bbox[1] - pad), min(w, bbox[2] + pad), min(h, bbox[3] + pad))
                             im = im.crop(box)
+                        im = im.convert('RGB')
                         out_path = os.path.join(year_bank, f"q{q['num']:02d}.png")
                         if im.width > 1440:
-                            raise RuntimeError(f'{year}-{q["num"]}: 超过统一画布 {im.size} / {q}，禁止缩小单题')
+                            raise RuntimeError(f'{year}-{q["num"]}: 超过最大宽度 {im.size} / {q}，禁止缩小单题')
                         original_size = list(im.size)
-                        original = io.BytesIO()
-                        im.save(original, format='PNG')
-                        canvas = Image.new('RGB', (1440, im.height), 'white')
-                        canvas.paste(im, (0, 0))
                         # 完整编码并验证后再原子替换，避免中断留下零字节题图。
                         encoded = io.BytesIO()
-                        canvas.save(encoded, format='PNG')
+                        im.save(encoded, format='PNG')
                         payload = encoded.getvalue()
                         with Image.open(io.BytesIO(payload)) as verified:
                             verified.verify()
@@ -207,7 +215,14 @@ async def main():
                         os.replace(temporary, out_path)
                         with open(out_path, 'rb') as saved:
                             digest = hashlib.sha256(saved.read()).hexdigest()
-                        manifest[f"{year}-{q['num']:02d}"] = dict(path=f"bank/{year}/q{q['num']:02d}.png", original_size=original_size, original_sha256=hashlib.sha256(original.getvalue()).hexdigest(), sha256=digest, canvas_width=1440, display_width=720)
+                        manifest[f"{year}-{q['num']:02d}"] = dict(
+                            path=f"bank/{year}/q{q['num']:02d}.png",
+                            original_size=original_size,
+                            original_sha256=digest,
+                            sha256=digest,
+                            canvas_width=im.width,
+                            display_width=round(im.width * 16 / 28),
+                        )
                         total_saved += 1
 
                     sources[str(year)] = dict(html=file_digest(os.path.join(ROOT, f'exams/years/{year}.html')), css=file_digest(os.path.join(ROOT, 'exams/assets/exam.css')), js=file_digest(os.path.join(ROOT, 'exams/assets/exam.js')), serif=file_digest(os.path.join(ROOT, 'exams/assets/exam-song.otf')), sans=file_digest(os.path.join(ROOT, 'exams/assets/exam-hei.otf')))

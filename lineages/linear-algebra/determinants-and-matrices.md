@@ -138,7 +138,7 @@ $$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/01-determinants.md#q2012-14)）：
 
-<img src="../../chapters/bank/2012/q14.png" alt="09 (2012)" width="727" style="display: block; width: 45.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2012/q14.png" alt="09 (2012)" width="727" style="display: block; width: 45.43em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 条件翻译
 
@@ -190,7 +190,7 @@ $$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/01-determinants.md#q2014-7)）：
 
-<img src="../../chapters/bank/2014/q07.png" alt="07 (2014)" width="545" style="display: block; width: 34.07em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2014/q07.png" alt="07 (2014)" width="520" style="display: block; width: 32.50em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 条件翻译
 
@@ -282,7 +282,7 @@ $$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/02-matrices.md#q2011-7)）：
 
-<img src="../../chapters/bank/2011/q07.png" alt="10 (2011)" width="755" style="display: block; width: 47.17em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2011/q07.png" alt="10 (2011)" width="726" style="display: block; width: 45.36em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 条件翻译
 
@@ -335,7 +335,7 @@ $$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/02-matrices.md#q2024-8)）：
 
-<img src="../../chapters/bank/2024/q08.png" alt="03 (2024)" width="667" style="display: block; width: 41.69em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2024/q08.png" alt="03 (2024)" width="667" style="display: block; width: 41.68em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 条件翻译
 
@@ -423,7 +423,7 @@ $$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/02-matrices.md#q2018-23)）：
 
-<img src="../../chapters/bank/2018/q23.png" alt="07 (2018)" width="758" style="display: block; width: 47.34em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2018/q23.png" alt="07 (2018)" width="740" style="display: block; width: 46.25em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第（1）问：条件翻译与完整推导
 
@@ -517,7 +517,7 @@ $$
 
 ### 2. 真题回练二：[2026 年第 8 题](../../chapters/linear-algebra/02-matrices.md#q2026-8)（选择题）
 
-<img src="../../chapters/bank/2026/q08.png" alt="01 (2026)" width="773" style="display: block; width: 48.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2026/q08.png" alt="01 (2026)" width="725" style="display: block; width: 45.29em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>

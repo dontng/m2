@@ -180,7 +180,7 @@ $$\min_{\mathbf{x} \neq \mathbf{0}} \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\m
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/06-quadratic-forms.md#q2021-8)）：
 
-<img src="../../chapters/bank/2021/q08.png" alt="06 (2021)" width="704" style="display: block; width: 44.0em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2021/q08.png" alt="06 (2021)" width="705" style="display: block; width: 44.07em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 思路切入
 
@@ -229,7 +229,7 @@ $$\begin{vmatrix}1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 0 & 1\end{vmatrix} = 2 \neq 0,$$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/06-quadratic-forms.md#q2019-8)）：
 
-<img src="../../chapters/bank/2019/q08.png" alt="08 (2019)" width="775" style="display: block; width: 48.41em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2019/q08.png" alt="08 (2019)" width="742" style="display: block; width: 46.39em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 思路切入
 
@@ -269,7 +269,7 @@ $$\begin{vmatrix}1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 0 & 1\end{vmatrix} = 2 \neq 0,$$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/06-quadratic-forms.md#q2022-22)）：
 
-<img src="../../chapters/bank/2022/q22.png" alt="05 (2022)" width="596" style="display: block; width: 37.24em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2022/q22.png" alt="05 (2022)" width="596" style="display: block; width: 37.25em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 思路切入
 
@@ -334,7 +334,7 @@ $$\begin{vmatrix}1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 0 & 1\end{vmatrix} = 2 \neq 0,$$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/06-quadratic-forms.md#q2026-16)）：
 
-<img src="../../chapters/bank/2026/q16.png" alt="01 (2026)" width="749" style="display: block; width: 46.83em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2026/q16.png" alt="01 (2026)" width="733" style="display: block; width: 45.79em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 思路切入
 
@@ -373,7 +373,7 @@ $$a + b = 1 + 1 = 2.$$
 
 ### 1. 真题回练一：[2024 年第 22 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2024-22)（解答题，满分 12 分）
 
-<img src="../../chapters/bank/2024/q22.png" alt="03 (2024)" width="782" style="display: block; width: 48.86em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2024/q22.png" alt="03 (2024)" width="746" style="display: block; width: 46.64em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
@@ -397,7 +397,7 @@ $$a + b = 1 + 1 = 2.$$
 
 ### 2. 真题回练二：[2023 年第 9 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2023-9)（选择题）
 
-<img src="../../chapters/bank/2023/q09.png" alt="04 (2023)" width="586" style="display: block; width: 36.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2023/q09.png" alt="04 (2023)" width="587" style="display: block; width: 36.71em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>

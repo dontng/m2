@@ -1,8 +1,8 @@
 {
   "year": 2011,
-  "sourceCommit": "103a96a51479ed20a3e719016d8dafdec5c066af",
+  "sourceCommit": "324e59d25c2328b77e303311f5baf2dfc8f16ec8",
   "sourceHtmlSha256": "6451d40be35aa05ccbd838ecd293d5fe741fe8b4f6efcf6f23973dfed9f782a2",
-  "sourceCssSha256": "803f7ccdb7762e8dbb63d6b653d00d442d2f7181f5141967f4db1a5fee864cb6",
+  "sourceCssSha256": "7836ceed5cfc6b8d5ff37fb8880b9565ac345359f9a784f12aa90afe8dd48dfd",
   "sourceJsSha256": "45bc12485aca1a2f71b9da678df9d1099aac2b119546869dfbbda2db6aaa0b2b",
   "fontCoverage": {
     "requiredCharacters": 536,
@@ -29,7 +29,7 @@
   "pdfGlyphs": {
     "file": "math2_2011.pdf",
     "pages": 4,
-    "tracedCharacters": 2581,
+    "tracedCharacters": 2577,
     "missingGlyphs": []
   },
   "residualMath": [],

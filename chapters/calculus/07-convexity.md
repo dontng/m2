@@ -21,7 +21,7 @@
 
 > *当年压轴证明题。充分性直接利用拉格朗日中值定理把割线斜率换成导数，递增性立显；必要性取极限让点逼近，用导数定义把不等式还原回导函数递增。*
 
-<img src="../bank/2025/q21.png" alt="01 (2025)" width="769" style="display: block; width: 48.07em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q21.png" alt="01 (2025)" width="721" style="display: block; width: 45.07em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -69,7 +69,7 @@
 
 > *当年大题难点。必要性直接在中点做一阶泰勒展开后两边积分（切线放缩）；充分性抓住极值点附近的局部凸性，用反证法排除反例。*
 
-<img src="../bank/2022/q21.png" alt="02 (2022)" width="681" style="display: block; width: 42.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q21.png" alt="02 (2022)" width="681" style="display: block; width: 42.57em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -113,7 +113,7 @@
 
 > *绝对值分段讨论。去绝对值后分 $x>0$ 和 $x<0$ 分别求一阶、二阶导数定凹凸区间；渐近线别漏掉斜渐近线在正负无穷可能重合。*
 
-<img src="../bank/2021/q18.png" alt="03 (2021)" width="377" style="display: block; width: 23.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2021/q18.png" alt="03 (2021)" width="378" style="display: block; width: 23.61em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -157,7 +157,7 @@
 
 ### 04 · 2019年
 
-<img src="../bank/2019/q02.png" alt="04 (2019)" width="521" style="display: block; width: 32.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q02.png" alt="04 (2019)" width="497" style="display: block; width: 31.04em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -189,7 +189,7 @@
 
 ### 05 · 2018年
 
-<img src="../bank/2018/q04.png" alt="05 (2018)" width="661" style="display: block; width: 41.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q04.png" alt="05 (2018)" width="636" style="display: block; width: 39.75em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -215,7 +215,7 @@
 
 ### 06 · 2017年
 
-<img src="../bank/2017/q02.png" alt="06 (2017)" width="637" style="display: block; width: 39.79em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q02.png" alt="06 (2017)" width="637" style="display: block; width: 39.82em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -240,7 +240,7 @@
 
 ### 07 · 2015年
 
-<img src="../bank/2015/q04.png" alt="07 (2015)" width="777" style="display: block; width: 48.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2015/q04.png" alt="07 (2015)" width="745" style="display: block; width: 46.54em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -268,7 +268,7 @@
 
 ### 08 · 2014年
 
-<img src="../bank/2014/q03.png" alt="08 (2014)" width="674" style="display: block; width: 42.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q03.png" alt="08 (2014)" width="649" style="display: block; width: 40.57em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

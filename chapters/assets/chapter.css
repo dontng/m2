@@ -1,12 +1,12 @@
 @font-face { font-family:ChapterSong; src:url("chapter-song.otf") format("opentype"); font-display:swap; }
 :root {
-  --font-serif:"SimSun","Songti SC","ChapterSong",serif;
-  --font-hei:"SimHei","Heiti SC","ChapterSong",serif;
+  --font-serif:"Times New Roman","Liberation Serif","Noto Serif Exam","ExamSong","ChapterSong","Songti SC","SimSun","Noto Serif CJK SC",serif;
+  --font-hei:"Heiti SC","SimHei","STHeiti","Noto Sans CJK SC","ExamHei","ChapterSong",sans-serif;
 }
 /* 仅覆盖章节题单，不改年度试卷样式。 */
 html { scroll-behavior:smooth; }
-html, body { background:#fff; color:#111; }
-.chapter-paper { max-width:900px; margin:0 auto; padding:32px 40px; box-shadow:none; border:0; }
+html, body { background:#eef0f3; color:#000; }
+.chapter-paper { width:210mm; max-width:100%; margin:16px auto 32px; padding:18mm 20mm 20mm 20mm; background:#fff; box-shadow:0 2px 14px rgba(0,0,0,0.12); border:0; }
 .chapter-header { text-align:center; margin-bottom:24px; }
 .chapter-header h1 { font-size:24px; margin:10px 0; line-height:1.5; }
 .chapter-header p { margin:7px 0; }
@@ -132,9 +132,10 @@ html, body { background:#fff; color:#111; }
   .back-to-top { bottom:16px; right:16px; width:32px; height:32px; line-height:32px; font-size:14px; }
 }
 
-@page { size:A4; margin:15mm 16mm; }
+@page { size:A4; margin:18mm 20mm 21mm 20mm; }
 @media print {
-  .chapter-paper { max-width:none; margin:0; padding:0; }
+  html, body { background:#fff; }
+  .chapter-paper { width:auto; max-width:none; margin:0; padding:0; box-shadow:none; }
   .chapter-header { margin:0 0 5mm; }
   .chapter-header h1 { font-size:15pt; }
   .chapter-header p { font-size:9pt; }

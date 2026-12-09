@@ -22,7 +22,7 @@
 
 > *含参反常积分收敛性。区间拆成 $[0,1]$ 和 $[1,+\infty)$ 两段：0 处看瑕点（等价无穷小为 $x^{1-p}$），无穷远看衰减阶数（为 $1/x^{p+1}$），两端同时收敛交出 $p$ 范围。*
 
-<img src="../bank/2026/q11.png" alt="01 (2026)" width="664" style="display: block; width: 41.48em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q11.png" alt="01 (2026)" width="647" style="display: block; width: 40.43em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -40,7 +40,7 @@
 
 ### 02 · 2025年
 
-<img src="../bank/2025/q11.png" alt="02 (2025)" width="405" style="display: block; width: 25.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q11.png" alt="02 (2025)" width="389" style="display: block; width: 24.29em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -73,7 +73,7 @@
 
 > *反常积分真假命题。注意无穷区间上反常积分收敛不代表被积函数趋向 0（可能有窄高尖峰）；被积函数非负且单调时才成立。用尖峰反例迅速判断。*
 
-<img src="../bank/2024/q07.png" alt="03 (2024)" width="773" style="display: block; width: 48.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2024/q07.png" alt="03 (2024)" width="738" style="display: block; width: 46.14em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -103,7 +103,7 @@
 
 ### 04 · 2023年
 
-<img src="../bank/2023/q06.png" alt="04 (2023)" width="659" style="display: block; width: 41.21em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2023/q06.png" alt="04 (2023)" width="635" style="display: block; width: 39.68em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -140,7 +140,7 @@
 
 > *双瑕点反常积分。0 和 1 两个端点都是瑕点，必须两端都收敛。0 点处 $\ln x$ 不影响 $p$ 判别法则，1 点处利用 $\ln x \sim x-1$ 转化为 $p$ 积分判别。*
 
-<img src="../bank/2022/q05.png" alt="05 (2022)" width="692" style="display: block; width: 43.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q05.png" alt="05 (2022)" width="668" style="display: block; width: 41.75em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -186,7 +186,7 @@
 
 ### 06 · 2021年
 
-<img src="../bank/2021/q11.png" alt="06 (2021)" width="297" style="display: block; width: 18.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2021/q11.png" alt="06 (2021)" width="282" style="display: block; width: 17.61em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -215,7 +215,7 @@
 
 ### 07 · 2019年
 
-<img src="../bank/2019/q03.png" alt="07 (2019)" width="546" style="display: block; width: 34.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q03.png" alt="07 (2019)" width="521" style="display: block; width: 32.57em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -240,7 +240,7 @@
 
 ### 08 · 2018年
 
-<img src="../bank/2018/q11.png" alt="08 (2018)" width="336" style="display: block; width: 21.0em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q11.png" alt="08 (2018)" width="321" style="display: block; width: 20.04em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -270,7 +270,7 @@
 
 ### 09 · 2017年
 
-<img src="../bank/2017/q11.png" alt="09 (2017)" width="315" style="display: block; width: 19.69em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q11.png" alt="09 (2017)" width="299" style="display: block; width: 18.71em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -296,7 +296,7 @@
 
 ### 10 · 2016年
 
-<img src="../bank/2016/q03.png" alt="10 (2016)" width="587" style="display: block; width: 36.69em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q03.png" alt="10 (2016)" width="559" style="display: block; width: 34.96em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -329,7 +329,7 @@
 
 ### 11 · 2015年
 
-<img src="../bank/2015/q01.png" alt="11 (2015)" width="534" style="display: block; width: 33.38em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2015/q01.png" alt="11 (2015)" width="509" style="display: block; width: 31.82em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -359,7 +359,7 @@
 
 ### 12 · 2014年
 
-<img src="../bank/2014/q09.png" alt="12 (2014)" width="284" style="display: block; width: 17.72em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q09.png" alt="12 (2014)" width="269" style="display: block; width: 16.79em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -386,7 +386,7 @@
 
 ### 13 · 2013年
 
-<img src="../bank/2013/q04.png" alt="13 (2013)" width="707" style="display: block; width: 44.17em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2013/q04.png" alt="13 (2013)" width="682" style="display: block; width: 42.64em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -413,7 +413,7 @@
 
 ### 14 · 2011年
 
-<img src="../bank/2011/q12.png" alt="14 (2011)" width="649" style="display: block; width: 40.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2011/q12.png" alt="14 (2011)" width="633" style="display: block; width: 39.57em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -439,7 +439,7 @@
 
 ### 15 · 2010年
 
-<img src="../bank/2010/q04.png" alt="15 (2010)" width="594" style="display: block; width: 37.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q04.png" alt="15 (2010)" width="568" style="display: block; width: 35.50em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

@@ -123,7 +123,7 @@
 
 ### 专项 1：2016 年第 23 题（矩阵方程递推 + 列分块线性组合）
 
-<img src="../chapters/bank/2016/q23.png" alt="2016 第 23 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2016/q23.png" alt="2016 第 23 题" width="649" style="display: block; width: 40.56em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>第一步翻译清单与起手式（展开核对）</summary>
@@ -143,7 +143,7 @@
 
 ### 专项 2：2011 年第 22 题（向量组“不能”线性表示）
 
-<img src="../chapters/bank/2011/q22.png" alt="2011 第 22 题" width="704" style="display: block; width: 44.00em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2011/q22.png" alt="2011 第 22 题" width="642" style="display: block; width: 40.12em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>第一步翻译清单与起手式（展开核对）</summary>
@@ -163,7 +163,7 @@
 
 ### 专项 3：2016 年第 22 题（方程组无解 + 正规方程 $A^{\mathrm{T}}A\mathbf{x}=A^{\mathrm{T}}\boldsymbol{\beta}$）
 
-<img src="../chapters/bank/2016/q22.png" alt="2016 第 22 题" width="564" style="display: block; width: 35.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2016/q22.png" alt="2016 第 22 题" width="538" style="display: block; width: 33.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>第一步翻译清单与起手式（展开核对）</summary>
@@ -181,7 +181,7 @@
 
 ### 专项 4：2020 年第 23 题（“非特征向量” + 矩阵多项式拼相似）
 
-<img src="../chapters/bank/2020/q23.png" alt="2020 第 23 题" width="688" style="display: block; width: 42.97em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2020/q23.png" alt="2020 第 23 题" width="628" style="display: block; width: 39.22em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>第一步翻译清单与起手式（展开核对）</summary>
@@ -201,7 +201,7 @@
 
 ### 专项 5：2011 年第 23 题（实对称阵 + 秩 $2$ + 乘积藏特征对）
 
-<img src="../chapters/bank/2011/q23.png" alt="2011 第 23 题" width="578" style="display: block; width: 36.12em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2011/q23.png" alt="2011 第 23 题" width="548" style="display: block; width: 34.22em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>第一步翻译清单与起手式（展开核对）</summary>
@@ -222,7 +222,7 @@
 
 ### 专项 6：2025 年第 22 题（“合同”与“正交相似”双拼对比）
 
-<img src="../chapters/bank/2025/q22.png" alt="2025 第 22 题" width="594" style="display: block; width: 37.16em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2025/q22.png" alt="2025 第 22 题" width="556" style="display: block; width: 34.78em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>第一步翻译清单与起手式（展开核对）</summary>

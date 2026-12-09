@@ -107,7 +107,7 @@ $$f(A)\boldsymbol{x} = f(\lambda)\boldsymbol{x}.$$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2017-14)）：
 
-<img src="../../chapters/bank/2017/q14.png" alt="13 (2017)" width="582" style="display: block; width: 36.38em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2017/q14.png" alt="13 (2017)" width="566" style="display: block; width: 35.39em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 切入思路
 
@@ -173,7 +173,7 @@ $$A\boldsymbol{p}_1 = \lambda_1\boldsymbol{p}_1, \qquad A\boldsymbol{p}_2 = \lam
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2020-8)）：
 
-<img src="../../chapters/bank/2020/q08.png" alt="07 (2020)" width="773" style="display: block; width: 48.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2020/q08.png" alt="07 (2020)" width="739" style="display: block; width: 46.21em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 切入思路
 
@@ -215,7 +215,7 @@ $$A(\boldsymbol{p}_1,\ \boldsymbol{p}_2,\ \boldsymbol{p}_3) = (\boldsymbol{p}_1,
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2023-22)）：
 
-<img src="../../chapters/bank/2023/q22.png" alt="04 (2023)" width="781" style="display: block; width: 48.79em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2023/q22.png" alt="04 (2023)" width="742" style="display: block; width: 46.36em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 切入思路
 
@@ -342,7 +342,7 @@ $$1 \le n - r(\lambda_0 E - A) \le k.$$
 
 **原题**（[在章节题单中查看](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2021-22)）：
 
-<img src="../../chapters/bank/2021/q22.png" alt="06 (2021)" width="765" style="display: block; width: 47.83em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2021/q22.png" alt="06 (2021)" width="733" style="display: block; width: 45.79em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 切入思路
 
@@ -443,7 +443,7 @@ $$P_2 = \begin{pmatrix} 1 & 0 & 1 \\ 1 & 0 & -1 \\ 0 & 1 & -1 \end{pmatrix},$$
 
 ### 1. 真题回练一：[2025 年第 8 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2025-8)（选择题）
 
-<img src="../../chapters/bank/2025/q08.png" alt="02 (2025)" width="728" style="display: block; width: 45.52em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2025/q08.png" alt="02 (2025)" width="704" style="display: block; width: 44.00em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
@@ -462,7 +462,7 @@ $$P_2 = \begin{pmatrix} 1 & 0 & 1 \\ 1 & 0 & -1 \\ 0 & 1 & -1 \end{pmatrix},$$
 
 ### 2. 真题回练二：[2018 年第 7 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2018-7)（选择题）
 
-<img src="../../chapters/bank/2018/q07.png" alt="10 (2018)" width="364" style="display: block; width: 22.72em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../../chapters/bank/2018/q07.png" alt="10 (2018)" width="364" style="display: block; width: 22.75em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
