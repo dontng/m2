@@ -98,14 +98,14 @@ $$
   - [2013-7](../../chapters/linear-algebra/03-vectors-rank.md#q2013-7)：$C = AB$ 下矩阵乘法与列/行向量组等价
   - [2014-8](../../chapters/linear-algebra/03-vectors-rank.md#q2014-8)：添加向量与线性无关充要条件辨析
   - [2019-22](../../chapters/linear-algebra/03-vectors-rank.md#q2019-22)：两向量组等价（三秩相等）与互相线性表出
-  - [2021-9](../../chapters/linear-algebra/03-vectors-rank.md#q2021-9)（[sprint6](../../sprint6/2021.md)）：$A = BC$ 转置为 $A^T = C^T B^T$ 与方程解包含关系
-  - [2022-10](../../chapters/linear-algebra/03-vectors-rank.md#q2022-10)（[sprint6](../../sprint6/2022.md)）：含参向量组线性表出与无解判定
-  - [2023-10](../../chapters/linear-algebra/03-vectors-rank.md#q2023-10)（[sprint6](../../sprint6/2023.md)）：三维空间向量的张成、相关与正交分解
-  - [2024-16](../../chapters/linear-algebra/03-vectors-rank.md#q2024-16)（[sprint6](../../sprint6/2024.md)）：4 维向量组秩为 2（任意两向量无关）的参数求解
+  - [2021-9](../../chapters/linear-algebra/03-vectors-rank.md#q2021-9)（[sprint10](../../sprint10/2021.md)）：$A = BC$ 转置为 $A^T = C^T B^T$ 与方程解包含关系
+  - [2022-10](../../chapters/linear-algebra/03-vectors-rank.md#q2022-10)（[sprint10](../../sprint10/2022.md)）：含参向量组线性表出与无解判定
+  - [2023-10](../../chapters/linear-algebra/03-vectors-rank.md#q2023-10)（[sprint10](../../sprint10/2023.md)）：三维空间向量的张成、相关与正交分解
+  - [2024-16](../../chapters/linear-algebra/03-vectors-rank.md#q2024-16)（[sprint10](../../sprint10/2024.md)）：4 维向量组秩为 2（任意两向量无关）的参数求解
 - **矩阵的秩、秩不等式与满秩分解**：
   - [2016-14](../../chapters/linear-algebra/03-vectors-rank.md#q2016-14)：同型矩阵等价 $\iff r(A) = r(B)$
   - [2018-8](../../chapters/linear-algebra/03-vectors-rank.md#q2018-8)：列拼装秩等式 $r(A, AB) = r(A)$ 与分块矩阵的秩
   - [2019-7](../../chapters/linear-algebra/03-vectors-rank.md#q2019-7)：由基础解系维数反推 $r(A)$ 与伴随矩阵的秩 $r(A^*)$
-  - [2024-9](../../chapters/linear-algebra/03-vectors-rank.md#q2024-9)（[sprint6](../../sprint6/2024.md)）：$A(A-A^*)=O \iff A^2 = |A|E$ 与 $A^2=O$ 的秩上限
-  - [2025-10](../../chapters/linear-algebra/03-vectors-rank.md#q2025-10)（[sprint6](../../sprint6/2025.md)）：矩阵乘积 $ABA, BAB$ 的秩与方程公共非零解
-  - [2026-22](../../chapters/linear-algebra/03-vectors-rank.md#q2026-22)（[sprint6](../../sprint6/2026.md)）：极大无关组求法与满秩分解 $A = GH$ 降维求 $A^{10}$
+  - [2024-9](../../chapters/linear-algebra/03-vectors-rank.md#q2024-9)（[sprint10](../../sprint10/2024.md)）：$A(A-A^*)=O \iff A^2 = |A|E$ 与 $A^2=O$ 的秩上限
+  - [2025-10](../../chapters/linear-algebra/03-vectors-rank.md#q2025-10)（[sprint10](../../sprint10/2025.md)）：矩阵乘积 $ABA, BAB$ 的秩与方程公共非零解
+  - [2026-22](../../chapters/linear-algebra/03-vectors-rank.md#q2026-22)（[sprint10](../../sprint10/2026.md)）：极大无关组求法与满秩分解 $A = GH$ 降维求 $A^{10}$

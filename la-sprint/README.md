@@ -21,4 +21,4 @@
 
 - **结构完整**：每篇主脉络均包含开篇几何-代数决策对照表、核心判断链、原卷高清截图精讲（含第一步落笔、完整推演、干扰项拆解与条件变式检验）、末尾折叠回练与过关标准。
 - **中文翻译直通车**：做大题卡在“看不懂中文条件该写什么方程”时，直接查 [06-chinese-to-math-translation.md](06-chinese-to-math-translation.md)。
-- **配套入口**：整套刷题见 [sprint6/README.md](../sprint6/README.md)，按章节补题见 [chapters/README.md](../chapters/README.md)。
+- **配套入口**：整套刷题见 [sprint10/README.md](../sprint10/README.md)，按章节补题见 [chapters/README.md](../chapters/README.md)。

@@ -107,11 +107,11 @@ $$r(\lambda E - A) = r(\lambda E - B), \qquad r\big((\lambda E - A)^m\big) = r\b
 
 ## 关联真题归拢
 
-- [2026 年第 10 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2026-10)（[冲刺快解](../../sprint6/2026.md)）：由 $N^2=O$ 定零特征值与秩不等式 $r(N)=1$，确定零特征空间维数。
-- [2025 年第 8 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2025-8)（[冲刺快解](../../sprint6/2025.md)）：分块对角化拆分特征值，结合迹与行列式确定特征值符号与参数范围。
-- [2024 年第 10 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2024-10)（[冲刺快解](../../sprint6/2024.md)）：$AB=BA$ 保持 $A$ 的特征子空间不变，区分一维特征子空间与重根情形。
-- [2023 年第 22 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2023-22)（[冲刺快解](../../sprint6/2023.md)）：求三阶矩阵特征值（含迹与行列式复核）、特征向量并构造 $P^{-1}AP=\Lambda$。
-- [2021 年第 22 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2021-22)（[冲刺快解](../../sprint6/2021.md)）：分块三角阵读特征值，“仅有 $2$ 个不同特征值”分支讨论并用 $r(\lambda_0 E - A)=n-k$ 定参。
+- [2026 年第 10 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2026-10)（[冲刺快解](../../sprint10/2026.md)）：由 $N^2=O$ 定零特征值与秩不等式 $r(N)=1$，确定零特征空间维数。
+- [2025 年第 8 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2025-8)（[冲刺快解](../../sprint10/2025.md)）：分块对角化拆分特征值，结合迹与行列式确定特征值符号与参数范围。
+- [2024 年第 10 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2024-10)（[冲刺快解](../../sprint10/2024.md)）：$AB=BA$ 保持 $A$ 的特征子空间不变，区分一维特征子空间与重根情形。
+- [2023 年第 22 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2023-22)（[冲刺快解](../../sprint10/2023.md)）：求三阶矩阵特征值（含迹与行列式复核）、特征向量并构造 $P^{-1}AP=\Lambda$。
+- [2021 年第 22 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2021-22)（[冲刺快解](../../sprint10/2021.md)）：分块三角阵读特征值，“仅有 $2$ 个不同特征值”分支讨论并用 $r(\lambda_0 E - A)=n-k$ 定参。
 - [2020 年第 8 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2020-8)：由 $AP=P\Lambda$ 检验特征向量归属、列次序对齐及可逆性。
 - [2020 年第 23 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2020-23)：利用 $AP=PB$ 化为已知非对角矩阵，再由特征值互异判定可对角化。
 - [2019 年第 23 题](../../chapters/linear-algebra/05-eigenvalues-similarity.md#q2019-23)：利用相似矩阵特征值与迹求参，按列展开 $AP=PB$ 构造相似变换矩阵 $P$。

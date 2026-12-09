@@ -119,16 +119,16 @@ $$
   - [2018-14](../../chapters/linear-algebra/01-determinants.md#q2018-14)：列拼装矩阵方程与 $|AP| = |A||P|$
   - [2019-14](../../chapters/linear-algebra/01-determinants.md#q2019-14)：代数余子式线性组合逆用按行展开定理
   - [2020-14](../../chapters/linear-algebra/01-determinants.md#q2020-14)：对称分块行列式化简计算
-  - [2021-16](../../chapters/linear-algebra/01-determinants.md#q2021-16)（[sprint6](../../sprint6/2021.md)）：4 阶多项式行列式的首项系数分析
-  - [2023-16](../../chapters/linear-algebra/01-determinants.md#q2023-16)（[sprint6](../../sprint6/2023.md)）：超定方程有解条件 $|A|\!=\!0$ 与按行展开倍比关系
+  - [2021-16](../../chapters/linear-algebra/01-determinants.md#q2021-16)（[sprint10](../../sprint10/2021.md)）：4 阶多项式行列式的首项系数分析
+  - [2023-16](../../chapters/linear-algebra/01-determinants.md#q2023-16)（[sprint10](../../sprint10/2023.md)）：超定方程有解条件 $|A|\!=\!0$ 与按行展开倍比关系
 - **矩阵运算、初等变换、伴随与矩阵方程**：
   - [2011-7](../../chapters/linear-algebra/02-matrices.md#q2011-7)：左行右列初等矩阵乘积求 $A$ 与 $A^{-1}$
   - [2013-22](../../chapters/linear-algebra/02-matrices.md#q2013-22)：不可逆情形下的矩阵方程 $AC = B$ 存在性与通解
   - [2015-22](../../chapters/linear-algebra/02-matrices.md#q2015-22)：幂零矩阵 $A^3=O$ 因式分解求逆解矩阵方程
   - [2018-23](../../chapters/linear-algebra/02-matrices.md#q2018-23)：初等列变换 $AP = B$ 与可逆约束 $|P| \neq 0$
-  - [2021-10](../../chapters/linear-algebra/02-matrices.md#q2021-10)（[sprint6](../../sprint6/2021.md)）：三阶矩阵的初等矩阵左右乘分解 $PAQ$
-  - [2022-16](../../chapters/linear-algebra/02-matrices.md#q2022-16)（[sprint6](../../sprint6/2022.md)）：初等变换链倒序求逆与迹
-  - [2023-8](../../chapters/linear-algebra/02-matrices.md#q2023-8)（[sprint6](../../sprint6/2023.md)）：分块上三角矩阵的伴随矩阵公式
-  - [2024-8](../../chapters/linear-algebra/02-matrices.md#q2024-8)（[sprint6](../../sprint6/2024.md)）：初等矩阵幂与转置下的矩阵方程 $P^T A P^2 = C$
-  - [2025-9](../../chapters/linear-algebra/02-matrices.md#q2025-9)（[sprint6](../../sprint6/2025.md)）：初等变换与等价条件辨析（题面待核）
-  - [2026-8](../../chapters/linear-algebra/02-matrices.md#q2026-8)（[sprint6](../../sprint6/2026.md)）：置换矩阵的逆、正交性与伴随判定
+  - [2021-10](../../chapters/linear-algebra/02-matrices.md#q2021-10)（[sprint10](../../sprint10/2021.md)）：三阶矩阵的初等矩阵左右乘分解 $PAQ$
+  - [2022-16](../../chapters/linear-algebra/02-matrices.md#q2022-16)（[sprint10](../../sprint10/2022.md)）：初等变换链倒序求逆与迹
+  - [2023-8](../../chapters/linear-algebra/02-matrices.md#q2023-8)（[sprint10](../../sprint10/2023.md)）：分块上三角矩阵的伴随矩阵公式
+  - [2024-8](../../chapters/linear-algebra/02-matrices.md#q2024-8)（[sprint10](../../sprint10/2024.md)）：初等矩阵幂与转置下的矩阵方程 $P^T A P^2 = C$
+  - [2025-9](../../chapters/linear-algebra/02-matrices.md#q2025-9)（[sprint10](../../sprint10/2025.md)）：初等变换与等价条件辨析（题面待核）
+  - [2026-8](../../chapters/linear-algebra/02-matrices.md#q2026-8)（[sprint10](../../sprint10/2026.md)）：置换矩阵的逆、正交性与伴随判定

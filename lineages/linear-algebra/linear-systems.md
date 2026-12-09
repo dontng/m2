@@ -117,9 +117,9 @@ $$A^{\mathrm{T}}(\mathbf{b}-A\mathbf{x}) = \mathbf{0} \iff A^{\mathrm{T}}A\mathb
 
 ## 关联真题归拢
 
-- [2026 年第 9 题](../../chapters/linear-algebra/04-linear-systems.md#q2026-9)（[冲刺快解](../../sprint6/2026.md)）：矩阵方程 $AB=C$ 的存在性与行线性关系同步传递。
-- [2025 年第 16 题](../../chapters/linear-algebra/04-linear-systems.md#q2025-16)（[冲刺快解](../../sprint6/2025.md)）：由抽象列向量线性关系先定 $r(A)$ 与 $\dim\operatorname{Nul}A$，再直读特解与通解。
-- [2022 年第 9 题](../../chapters/linear-algebra/04-linear-systems.md#q2022-9)（[冲刺快解](../../sprint6/2022.md)）：含参方阵方程组以 $|A|=0$ 分界，逐一检验奇异分支是否矛盾。
+- [2026 年第 9 题](../../chapters/linear-algebra/04-linear-systems.md#q2026-9)（[冲刺快解](../../sprint10/2026.md)）：矩阵方程 $AB=C$ 的存在性与行线性关系同步传递。
+- [2025 年第 16 题](../../chapters/linear-algebra/04-linear-systems.md#q2025-16)（[冲刺快解](../../sprint10/2025.md)）：由抽象列向量线性关系先定 $r(A)$ 与 $\dim\operatorname{Nul}A$，再直读特解与通解。
+- [2022 年第 9 题](../../chapters/linear-algebra/04-linear-systems.md#q2022-9)（[冲刺快解](../../sprint10/2022.md)）：含参方阵方程组以 $|A|=0$ 分界，逐一检验奇异分支是否矛盾。
 - [2020 年第 7 题](../../chapters/linear-algebra/04-linear-systems.md#q2020-7)：$r(A)=n-1$ 时伴随方程 $A^*\mathbf{x}=\mathbf{0}$ 的维数判定与利用 $A_{12}\neq 0$ 选基。
 - [2017 年第 22 题](../../chapters/linear-algebra/04-linear-systems.md#q2017-22)：结合特征值定秩 $r(A)$ 后，由列关系直读通解。
 - [2016 年第 22 题](../../chapters/linear-algebra/04-linear-systems.md#q2016-22)：含参方程组无解判定，以及无解情形下正规方程 $A^{\mathrm{T}}A\mathbf{x}=A^{\mathrm{T}}\boldsymbol{\beta}$ 的求解。

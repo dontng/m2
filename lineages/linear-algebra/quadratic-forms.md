@@ -132,12 +132,12 @@ $$\min_{\mathbf{x} \neq \mathbf{0}} \frac{\mathbf{x}^{\mathrm{T}}A\mathbf{x}}{\m
 
 ## 关联真题归拢
 
-- [2026 年第 16 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2026-16)（[近 6 年快解](../../sprint6/2026.md)）：$AA^{\mathrm{T}}$ 半正定性与 $r(AA^{\mathrm{T}}) = r(A)$ 定参数
-- [2025 年第 22 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2025-22)（[近 6 年快解](../../sprint6/2025.md)）：实对称矩阵合同（惯性指数）与正交相似（特征值与 $Q$）辨析
-- [2024 年第 22 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2024-22)（[近 6 年快解](../../sprint6/2024.md)）：解空间包含关系与秩 $1$ 实对称矩阵正交对角化
-- [2023 年第 9 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2023-9)（[近 6 年快解](../../sprint6/2023.md)）：平方和线性相关性检验与降维求规范形
-- [2022 年第 22 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2022-22)（[近 6 年快解](../../sprint6/2022.md)）：主轴定理化标准形与瑞利商最小值完整证明
-- [2021 年第 8 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2021-8)（[近 6 年快解](../../sprint6/2021.md)）：平方和线性相关陷阱与正负惯性指数
+- [2026 年第 16 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2026-16)（[近 6 年快解](../../sprint10/2026.md)）：$AA^{\mathrm{T}}$ 半正定性与 $r(AA^{\mathrm{T}}) = r(A)$ 定参数
+- [2025 年第 22 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2025-22)（[近 6 年快解](../../sprint10/2025.md)）：实对称矩阵合同（惯性指数）与正交相似（特征值与 $Q$）辨析
+- [2024 年第 22 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2024-22)（[近 6 年快解](../../sprint10/2024.md)）：解空间包含关系与秩 $1$ 实对称矩阵正交对角化
+- [2023 年第 9 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2023-9)（[近 6 年快解](../../sprint10/2023.md)）：平方和线性相关性检验与降维求规范形
+- [2022 年第 22 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2022-22)（[近 6 年快解](../../sprint10/2022.md)）：主轴定理化标准形与瑞利商最小值完整证明
+- [2021 年第 8 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2021-8)（[近 6 年快解](../../sprint10/2021.md)）：平方和线性相关陷阱与正负惯性指数
 - [2020 年第 22 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2020-22)：可逆线性变换与矩阵合同（惯性指数定参与配方法对齐）
 - [2019 年第 8 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2019-8)：矩阵多项式方程结合 $|A|$ 确定特征值重数与规范形
 - [2018 年第 22 题](../../chapters/linear-algebra/06-quadratic-forms.md#q2018-22)：平方和二次型 $C^{\mathrm{T}}C$ 的零解空间与规范形
