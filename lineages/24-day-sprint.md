@@ -22,48 +22,48 @@
 > **排序逻辑**：先打穿**高数计算四大金刚**（极限泰勒、多元微分极值、二重积分、微分方程）与**线代全 5 篇（34 分，24 天性价比最高）**，再补定积分应用、单调零点，最后抓数列与中值定理基本入口。
 
 - [ ] **Day 1｜极限、无穷小与连续间断**
-  - 精读并手算：[函数极限、无穷小与连续间断](calculus/limits-and-infinitesimals.md)（4 精讲 + 2 回练）
+  - 精读并手算：[函数极限、无穷小与连续间断](calculus/01-limits-and-infinitesimals.md)（4 精讲 + 2 回练）
   - 今日目标：遇到极限能先判型（$\frac{0}{0}$ / $1^\infty$ / $\infty-\infty$），明确何时等价替换、何时必须泰勒展开。
 - [ ] **Day 2｜泰勒公式与导数定义**
-  - 精读并手算：[泰勒公式与高阶导数](calculus/taylor-and-higher-derivatives.md)（4 精讲 + 2 回练）
-  - 启动：[导数定义、可导性与求导法则](calculus/derivatives-and-differentials.md)前半（完成例 1 `2011-2`、例 2 `2021-2`）
+  - 精读并手算：[泰勒公式与高阶导数](calculus/07-taylor-and-higher-derivatives.md)（4 精讲 + 2 回练）
+  - 启动：[导数定义、可导性与求导法则](calculus/03-derivatives-and-differentials.md)前半（完成例 1 `2011-2`、例 2 `2021-2`）
   - 今日目标：背熟 6 个常用麦克劳林展开到 $x^3$/$x^4$，会用定义判一点可导而不误用洛必达。
 - [ ] **Day 3｜求导法则 + 多元微分入门**
-  - 收尾：[导数定义、可导性与求导法则](calculus/derivatives-and-differentials.md)后半（例 3 `2017-10`、例 4 `2022-12` + 2 回练）
-  - 启动：[多元微分、复合隐函数求导与极值](calculus/multivariable-calculus.md)前半（一、二节：`2016-6`、`2024-5`、`2012-11`、`2017-16`）
+  - 收尾：[导数定义、可导性与求导法则](calculus/03-derivatives-and-differentials.md)后半（例 3 `2017-10`、例 4 `2022-12` + 2 回练）
+  - 启动：[多元微分、复合隐函数求导与极值](calculus/11-multivariable-calculus.md)前半（一、二节：`2016-6`、`2024-5`、`2012-11`、`2017-16`）
   - 今日目标：画树状图写复合偏导与隐函数偏导不漏项。
 - [ ] **Day 4｜多元极值与条件极值**
-  - 收尾：[多元微分、复合隐函数求导与极值](calculus/multivariable-calculus.md)后半（三节极值 `2020-17`、`2026-19` + 3 回练）
+  - 收尾：[多元微分、复合隐函数求导与极值](calculus/11-multivariable-calculus.md)后半（三节极值 `2020-17`、`2026-19` + 3 回练）
   - 今日目标：无条件极值（$AC-B^2$ 判别）与拉格朗日乘数法形成肌肉记忆。
 - [ ] **Day 5｜二重积分全套路（高数必拿大题）**
-  - 精读并手算：[二重积分的换序、对称性与极坐标](calculus/double-integrals.md)（5 精讲 + 2 回练）
+  - 精读并手算：[二重积分的换序、对称性与极坐标](calculus/12-double-integrals.md)（5 精讲 + 2 回练）
   - 今日目标：先画图、再看对称性（先区域对称再被积函数奇偶）、最后选直角换序或极坐标（不漏雅可比因子 $r$）。
 - [ ] **Day 6｜微分方程全套路（高数必拿大题）**
-  - 精读并手算：[一阶与高阶微分方程](calculus/differential-equations.md)（5 精讲 + 2 回练）
+  - 精读并手算：[一阶与高阶微分方程](calculus/10-differential-equations.md)（5 精讲 + 2 回练）
   - 今日目标：一眼辨认一阶线性/可分离/齐次/伯努利，熟写二阶常系数齐次通解与非齐次特解形式。
 - [ ] **Day 7｜前半程复盘 + 线代启动（行列式与矩阵）**
   - 上午（1h）：重做 Day 1–6 标记卡壳的 4–6 道母题（只写关键第一步与易错算式）
-  - 下午：[行列式计算与矩阵运算变换](linear-algebra/determinants-and-matrices.md)（5 精讲 + 2 回练）
+  - 下午：[行列式计算与矩阵运算变换](linear-algebra/01-determinants-and-matrices.md)（5 精讲 + 2 回练）
   - 今日目标：掌握分块行列式符号陷阱（如 `2014-7`）、初等变换“左行右列”与 $AP=B$ 不可逆时的列方程组解法。
 - [ ] **Day 8｜向量组、秩与线性方程组（上）**
-  - 精读并手算：[向量组线性相关性与矩阵的秩](linear-algebra/vectors-and-rank.md)（4 精讲 + 2 回练）
-  - 启动：[线性方程组解的结构与公共解同解](linear-algebra/linear-systems.md)前半（完成 `2022-9`、`2010-22`）
+  - 精读并手算：[向量组线性相关性与矩阵的秩](linear-algebra/02-vectors-and-rank.md)（4 精讲 + 2 回练）
+  - 启动：[线性方程组解的结构与公共解同解](linear-algebra/03-linear-systems.md)前半（完成 `2022-9`、`2010-22`）
   - 今日目标：看到线性表示立刻写 $A=BC$ 并连出秩不等式；抽象秩命题会举 2 阶 0-1 反例。
 - [ ] **Day 9｜线性方程组（下）+ 特征值与相似对角化**
-  - 收尾：[线性方程组解的结构与公共解同解](linear-algebra/linear-systems.md)后半（`2014-22`、`2025-16` + 2 回练）
-  - 精读并手算：[特征值、特征向量与相似对角化](linear-algebra/eigenvalues-and-similarity.md)（4 精讲 + 2 回练）
+  - 收尾：[线性方程组解的结构与公共解同解](linear-algebra/03-linear-systems.md)后半（`2014-22`、`2025-16` + 2 回练）
+  - 精读并手算：[特征值、特征向量与相似对角化](linear-algebra/04-eigenvalues-and-similarity.md)（4 精讲 + 2 回练）
   - 今日目标：熟练用迹与行列式定特征值、重根判可对角化（$n-r(\lambda E-A)=k$）、实对称阵正交对角化。
 - [ ] **Day 10｜二次型（线代 34 分全线收官！）**
-  - 精读并手算：[二次型标准形、规范形、合同与正定](linear-algebra/quadratic-forms.md)（4 精讲 + 2 回练）
+  - 精读并手算：[二次型标准形、规范形、合同与正定](linear-algebra/05-quadratic-forms.md)（4 精讲 + 2 回练）
   - 今日目标：配方法与正交变换法双路打通，熟练区分合同（正负惯性指数）与相似（特征值），会用顺序主子式/特征值判正定。
 - [ ] **Day 11｜积分计算、反常积分与常规几何应用**
-  - 精读并手算：[不定积分、定积分性质与反常积分](calculus/integrals-and-improper.md)（5 精讲 + 3 回练）
-  - 精读并手算：[定积分几何与物理应用](calculus/integral-applications.md)（4 精讲；2 道物理回练只看微元法建模入口，不死磕繁算）
+  - 精读并手算：[不定积分、定积分性质与反常积分](calculus/08-integrals-and-improper.md)（5 精讲 + 3 回练）
+  - 精读并手算：[定积分几何与物理应用](calculus/09-integral-applications.md)（4 精讲；2 道物理回练只看微元法建模入口，不死磕繁算）
   - 今日目标：变上限积分求导、对称区间奇偶性、反常积分 $p$-积分比较判别、常规面积与旋转体体积稳拿。
 - [ ] **Day 12｜单调零点、凹凸渐近线 + 证明题保底入口**
-  - 精读并手算：[零点的存在性与个数](calculus/roots-existence-and-count.md)（2 精讲 + 1 回练 + 1 变式）
-  - 精读并手算：[单调极值、凹凸拐点与曲线几何](calculus/extrema-convexity-and-geometry.md)（5 精讲 + 2 回练，曲率只记公式）
-  - 保底速览：[数列极限、递推收敛与和式极限](calculus/sequences-and-sums.md) + [中值定理与不等式证明](calculus/mean-value-and-inequalities.md)（重点掌握单调有界、夹逼/定积分定义、罗尔/拉格朗日第一问入口，压轴第二问战略放过）
+  - 精读并手算：[零点的存在性与个数](calculus/04-roots-existence-and-count.md)（2 精讲 + 1 回练 + 1 变式）
+  - 精读并手算：[单调极值、凹凸拐点与曲线几何](calculus/06-extrema-convexity-and-geometry.md)（5 精讲 + 2 回练，曲率只记公式）
+  - 保底速览：[数列极限、递推收敛与和式极限](calculus/02-sequences-and-sums.md) + [中值定理与不等式证明](calculus/05-mean-value-and-inequalities.md)（重点掌握单调有界、夹逼/定积分定义、罗尔/拉格朗日第一问入口，压轴第二问战略放过）
 
 ---
 

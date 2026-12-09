@@ -23,7 +23,7 @@
 
 > *轮换对称性选择题。区域 $D$ 关于 $y=x$ 对称且 $f(x,y)=f(y,x)$，直接用轮换对称性将积分拆半，结合积分定义秒定选项。*
 
-<img src="../bank/2026/q07.png" alt="01 (2026)" width="696" style="display: block; width: 43.52em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q07.png?v=71757b5771ca" alt="01 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -50,7 +50,7 @@
 
 > *二重积分计算大题。区域含 $|x|$ 且被积函数含 $\sqrt{x^2+y^2}$，画出图形明显是环形扇区，果断换极坐标，角度和半径范围切忌写错。*
 
-<img src="../bank/2026/q17.png" alt="02 (2026)" width="346" style="display: block; width: 21.62em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q17.png?v=b84d5275294c" alt="02 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -90,7 +90,7 @@
 
 ### 03 · 2025年
 
-<img src="../bank/2025/q05.png" alt="03 (2025)" width="409" style="display: block; width: 25.55em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q05.png?v=7e3b29c4648b" alt="03 (2025)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -119,7 +119,7 @@
 
 > *双圆相交二重积分。被积函数含 $x,y$，区域关于 $y=x$ 对称，先用轮换对称性将被积函数化简，再换极坐标分段定限。*
 
-<img src="../bank/2025/q20.png" alt="04 (2025)" width="657" style="display: block; width: 41.07em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q20.png?v=6516a6d6dcad" alt="04 (2025)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -152,7 +152,7 @@
 
 ### 05 · 2024年
 
-<img src="../bank/2024/q06.png" alt="05 (2024)" width="633" style="display: block; width: 39.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2024/q06.png?v=9c1cf5f7340f" alt="05 (2024)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -189,7 +189,7 @@
 
 ### 06 · 2024年
 
-<img src="../bank/2024/q17.png" alt="06 (2024)" width="770" style="display: block; width: 48.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2024/q17.png?v=c33459bdca36" alt="06 (2024)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -216,7 +216,7 @@
 
 > *斜椭圆环状区域积分。曲线方程含 $x^2+y^2-xy$，换极坐标后把 $1 - \sin\theta\cos\theta$ 提到分母，先积 $r$ 再积 $\theta$ 会非常丝滑。*
 
-<img src="../bank/2023/q20.png" alt="07 (2023)" width="711" style="display: block; width: 44.41em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2023/q20.png?v=5dfbfde5d9fd" alt="07 (2023)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -248,7 +248,7 @@
 
 ### 08 · 2022年
 
-<img src="../bank/2022/q02.png" alt="08 (2022)" width="643" style="display: block; width: 40.17em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q02.png?v=d62ce2e4a4e1" alt="08 (2022)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -273,7 +273,7 @@
 
 ### 09 · 2022年
 
-<img src="../bank/2022/q19.png" alt="09 (2022)" width="669" style="display: block; width: 41.79em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q19.png?v=7193dfe1e497" alt="09 (2022)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -303,7 +303,7 @@
 
 > *双纽线区域二重积分。方程 $\left(x^2+y^2\right)^2 = x^2-y^2$ 是标准双纽线，直接换极坐标 $r^2 = \cos 2\theta$，半径积分一眼出结果。*
 
-<img src="../bank/2021/q21.png" alt="10 (2021)" width="676" style="display: block; width: 42.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2021/q21.png?v=d4a67d69cf60" alt="10 (2021)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -331,7 +331,7 @@
 
 ### 11 · 2020年
 
-<img src="../bank/2020/q10.png" alt="11 (2020)" width="338" style="display: block; width: 21.1em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2020/q10.png?v=3ceda6e8fb90" alt="11 (2020)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -355,7 +355,7 @@
 
 ### 12 · 2020年
 
-<img src="../bank/2020/q19.png" alt="12 (2020)" width="638" style="display: block; width: 39.86em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2020/q19.png?v=9290b0859640" alt="12 (2020)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -383,7 +383,7 @@
 
 ### 13 · 2019年
 
-<img src="../bank/2019/q05.png" alt="13 (2019)" width="762" style="display: block; width: 47.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q05.png?v=f289d085dbb4" alt="13 (2019)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -407,7 +407,7 @@
 
 ### 14 · 2019年
 
-<img src="../bank/2019/q18.png" alt="14 (2019)" width="575" style="display: block; width: 35.93em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q18.png?v=dde7a42742fe" alt="14 (2019)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -435,7 +435,7 @@
 
 ### 15 · 2018年
 
-<img src="../bank/2018/q06.png" alt="15 (2018)" width="646" style="display: block; width: 40.34em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q06.png?v=1b2faca3878a" alt="15 (2018)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -473,7 +473,7 @@
 
 ### 16 · 2018年
 
-<img src="../bank/2018/q17.png" alt="16 (2018)" width="756" style="display: block; width: 47.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q17.png?v=7c54be8b9e48" alt="16 (2018)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -502,7 +502,7 @@
 
 ### 17 · 2017年
 
-<img src="../bank/2017/q13.png" alt="17 (2017)" width="319" style="display: block; width: 19.93em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q13.png?v=43ad207b9681" alt="17 (2017)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -534,7 +534,7 @@
 
 ### 18 · 2017年
 
-<img src="../bank/2017/q20.png" alt="18 (2017)" width="577" style="display: block; width: 36.03em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q20.png?v=e55aa609b26e" alt="18 (2017)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -558,7 +558,7 @@
 
 ### 19 · 2016年
 
-<img src="../bank/2016/q18.png" alt="19 (2016)" width="720" style="display: block; width: 45.0em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q18.png?v=ff374c938468" alt="19 (2016)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -586,7 +586,7 @@
 
 ### 20 · 2015年
 
-<img src="../bank/2015/q06.png" alt="20 (2015)" width="770" style="display: block; width: 48.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2015/q06.png?v=18e52af9b0ea" alt="20 (2015)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -611,7 +611,7 @@
 
 ### 21 · 2015年
 
-<img src="../bank/2015/q18.png" alt="21 (2015)" width="574" style="display: block; width: 35.86em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2015/q18.png?v=8a6f4f3e0326" alt="21 (2015)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -643,7 +643,7 @@
 
 ### 22 · 2014年
 
-<img src="../bank/2014/q17.png" alt="22 (2014)" width="658" style="display: block; width: 41.1em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q17.png?v=24d39a2456fb" alt="22 (2014)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -664,7 +664,7 @@
 
 ### 23 · 2013年
 
-<img src="../bank/2013/q06.png" alt="23 (2013)" width="759" style="display: block; width: 47.41em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2013/q06.png?v=2a6531254cd1" alt="23 (2013)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -687,7 +687,7 @@
 
 ### 24 · 2013年
 
-<img src="../bank/2013/q17.png" alt="24 (2013)" width="599" style="display: block; width: 37.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2013/q17.png?v=385f08bc8365" alt="24 (2013)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -722,7 +722,7 @@
 
 ### 25 · 2012年
 
-<img src="../bank/2012/q06.png" alt="25 (2012)" width="658" style="display: block; width: 41.1em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q06.png?v=c8cb08276bfe" alt="25 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -748,7 +748,7 @@
 
 ### 26 · 2012年
 
-<img src="../bank/2012/q18.png" alt="26 (2012)" width="627" style="display: block; width: 39.21em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q18.png?v=2b5bf4ac4506" alt="26 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -778,7 +778,7 @@
 
 ### 27 · 2011年
 
-<img src="../bank/2011/q13.png" alt="27 (2011)" width="753" style="display: block; width: 47.03em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2011/q13.png?v=988108a7d9e8" alt="27 (2011)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -802,7 +802,7 @@
 
 ### 28 · 2011年
 
-<img src="../bank/2011/q21.png" alt="28 (2011)" width="743" style="display: block; width: 46.41em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2011/q21.png?v=874fdf97f3b4" alt="28 (2011)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -836,7 +836,7 @@
 
 ### 29 · 2010年
 
-<img src="../bank/2010/q20.png" alt="29 (2010)" width="728" style="display: block; width: 45.52em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q20.png?v=64eaaf77ecc0" alt="29 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

@@ -22,7 +22,7 @@
 
 > *矩阵方程解的存在性。$AB=C$ 相当于 $C$ 的每一列都能由 $A$ 的列向量线性表出，即 $r(A)=r(A, C)$，把增广矩阵做初等行变换定参数。*
 
-<img src="../bank/2026/q09.png" alt="01 (2026)" width="611" style="display: block; width: 38.17em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q09.png?v=939af8c1670e" alt="01 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -48,7 +48,7 @@
 
 ### 02 · 2025年
 
-<img src="../bank/2025/q16.png" alt="02 (2025)" width="738" style="display: block; width: 46.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q16.png?v=cce5829b2e8a" alt="02 (2025)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -78,7 +78,7 @@
 
 ### 03 · 2022年
 
-<img src="../bank/2022/q09.png" alt="03 (2022)" width="746" style="display: block; width: 46.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q09.png?v=e2b73f9c97d8" alt="03 (2022)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -116,7 +116,7 @@
 
 > *伴随矩阵方程基础解系。$A$ 不可逆且有非零代数余子式，故 $r(A)=3, r(A^*)=1$。方程组 $A^* x=0$ 的基础解系有 3 个向量，直接由 $A$ 的列向量构成。*
 
-<img src="../bank/2020/q07.png" alt="04 (2020)" width="776" style="display: block; width: 48.48em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2020/q07.png?v=65d0f9dfd2f2" alt="04 (2020)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -136,7 +136,7 @@
 
 > *特征值与方程组求解大题。结合矩阵乘以向量的条件求出特征值和特征向量，确定矩阵 $A$；第二问求 $Ax=b$ 的通解按标准初等行变换走。*
 
-<img src="../bank/2017/q22.png" alt="05 (2017)" width="715" style="display: block; width: 44.69em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q22.png?v=d4eb19d9d632" alt="05 (2017)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -172,7 +172,7 @@
 
 ### 06 · 2016年
 
-<img src="../bank/2016/q22.png" alt="06 (2016)" width="615" style="display: block; width: 38.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q22.png?v=a728061e346f" alt="06 (2016)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -194,7 +194,7 @@
 
 ### 07 · 2015年
 
-<img src="../bank/2015/q07.png" alt="07 (2015)" width="773" style="display: block; width: 48.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2015/q07.png?v=39c34c4ea492" alt="07 (2015)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -217,7 +217,7 @@
 
 ### 08 · 2014年
 
-<img src="../bank/2014/q22.png" alt="08 (2014)" width="410" style="display: block; width: 25.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q22.png?v=c1a8ac7b0bd9" alt="08 (2014)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -251,7 +251,7 @@ $$\xrightarrow{r_1+2r_2} \left(\begin{array}{cccc|ccc} 1 & 0 & 0 & -5 & 2 & 6 & 
 
 ### 09 · 2012年
 
-<img src="../bank/2012/q22.png" alt="09 (2012)" width="673" style="display: block; width: 42.07em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q22.png?v=2a2823201960" alt="09 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -281,7 +281,7 @@ $$\xrightarrow{r_1+2r_2} \left(\begin{array}{cccc|ccc} 1 & 0 & 0 & -5 & 2 & 6 & 
 
 ### 10 · 2011年
 
-<img src="../bank/2011/q08.png" alt="10 (2011)" width="767" style="display: block; width: 47.93em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2011/q08.png?v=aeccb178d49f" alt="10 (2011)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -307,7 +307,7 @@ $$\xrightarrow{r_1+2r_2} \left(\begin{array}{cccc|ccc} 1 & 0 & 0 & -5 & 2 & 6 & 
 
 ### 11 · 2010年
 
-<img src="../bank/2010/q22.png" alt="11 (2010)" width="629" style="display: block; width: 39.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q22.png?v=e4145ce8039c" alt="11 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

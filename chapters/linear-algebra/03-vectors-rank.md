@@ -22,7 +22,7 @@
 
 > *最新线代解答题。第一问行变换化阶梯形证极大无关组；第二问列出分解 $A=GH$（满秩分解），利用结合律 $A^{10} = G(HG)^9 H$ 降成 2 阶矩阵的幂。*
 
-<img src="../bank/2026/q22.png" alt="01 (2026)" width="769" style="display: block; width: 48.07em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q22.png?v=529f69b0ea6e" alt="01 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -55,7 +55,7 @@
 
 ### 02 · 2025年
 
-<img src="../bank/2025/q10.png" alt="02 (2025)" width="473" style="display: block; width: 29.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q10.png?v=49a6cb71758b" alt="02 (2025)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -80,7 +80,7 @@
 
 ### 03 · 2024年
 
-<img src="../bank/2024/q09.png" alt="03 (2024)" width="734" style="display: block; width: 45.9em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2024/q09.png?v=5bcf66b030b9" alt="03 (2024)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -105,7 +105,7 @@
 
 ### 04 · 2024年
 
-<img src="../bank/2024/q16.png" alt="04 (2024)" width="768" style="display: block; width: 48.0em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2024/q16.png?v=7e7e593a82de" alt="04 (2024)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -143,7 +143,7 @@ $$\begin{cases} c_1 a + c_3 = 1 & (1) \\ c_1 + c_3 a = 1 & (2) \\ -c_1 - c_3 = b
 
 ### 05 · 2023年
 
-<img src="../bank/2023/q10.png" alt="05 (2023)" width="781" style="display: block; width: 48.83em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2023/q10.png?v=8e8f9088b34f" alt="05 (2023)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -163,7 +163,7 @@ $$\begin{cases} c_1 a + c_3 = 1 & (1) \\ c_1 + c_3 a = 1 & (2) \\ -c_1 - c_3 = b
 
 ### 06 · 2022年
 
-<img src="../bank/2022/q10.png" alt="06 (2022)" width="760" style="display: block; width: 47.52em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q10.png?v=6a40c90f54a4" alt="06 (2022)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -192,7 +192,7 @@ $$\begin{cases} c_1 a + c_3 = 1 & (1) \\ c_1 + c_3 a = 1 & (2) \\ -c_1 - c_3 = b
 
 > *向量表出与方程解空间选择题。向量组 $A$ 能被 $B$ 线性表出意味着 $A=BC$。转置后 $A^T = C^T B^T$，从而 $B^T x=0$ 的解必定是 $A^T x=0$ 的解。*
 
-<img src="../bank/2021/q09.png" alt="07 (2021)" width="769" style="display: block; width: 48.03em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2021/q09.png?v=e639b9824dbc" alt="07 (2021)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -227,7 +227,7 @@ $$\begin{cases} c_1 a + c_3 = 1 & (1) \\ c_1 + c_3 a = 1 & (2) \\ -c_1 - c_3 = b
 
 ### 08 · 2019年
 
-<img src="../bank/2019/q07.png" alt="08 (2019)" width="782" style="display: block; width: 48.9em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q07.png?v=84a17529853f" alt="08 (2019)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -252,7 +252,7 @@ $$\begin{cases} c_1 a + c_3 = 1 & (1) \\ c_1 + c_3 a = 1 & (2) \\ -c_1 - c_3 = b
 
 > *两向量组等价大题。两向量组等价充分必要条件是秩相等且可互相线性表出，联立大矩阵做行初等变换同时解决秩与表出系数。*
 
-<img src="../bank/2019/q22.png" alt="09 (2019)" width="777" style="display: block; width: 48.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q22.png?v=c460114a56ef" alt="09 (2019)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -282,7 +282,7 @@ $$\begin{cases} c_1 a + c_3 = 1 & (1) \\ c_1 + c_3 a = 1 & (2) \\ -c_1 - c_3 = b
 
 ### 10 · 2018年
 
-<img src="../bank/2018/q08.png" alt="10 (2018)" width="610" style="display: block; width: 38.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q08.png?v=49f17cf513b6" alt="10 (2018)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -317,7 +317,7 @@ $$r(A,\ AB) = r(A,\ O) = r(A).$$
 
 ### 11 · 2016年
 
-<img src="../bank/2016/q14.png" alt="11 (2016)" width="573" style="display: block; width: 35.83em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q14.png?v=3a0f11044a78" alt="11 (2016)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -342,7 +342,7 @@ $$r(A,\ AB) = r(A,\ O) = r(A).$$
 
 ### 12 · 2014年
 
-<img src="../bank/2014/q08.png" alt="12 (2014)" width="766" style="display: block; width: 47.86em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q08.png?v=b6e0ec8f0798" alt="12 (2014)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -365,7 +365,7 @@ $$r(A,\ AB) = r(A,\ O) = r(A).$$
 
 ### 13 · 2013年
 
-<img src="../bank/2013/q07.png" alt="13 (2013)" width="503" style="display: block; width: 31.41em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2013/q07.png?v=cca32c5cd078" alt="13 (2013)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -386,7 +386,7 @@ $$r(A,\ AB) = r(A,\ O) = r(A).$$
 
 ### 14 · 2012年
 
-<img src="../bank/2012/q07.png" alt="14 (2012)" width="777" style="display: block; width: 48.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q07.png?v=2a25333bd01a" alt="14 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -407,7 +407,7 @@ $$r(A,\ AB) = r(A,\ O) = r(A).$$
 
 ### 15 · 2011年
 
-<img src="../bank/2011/q22.png" alt="15 (2011)" width="733" style="display: block; width: 45.79em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2011/q22.png?v=d1b5c71a36fd" alt="15 (2011)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -436,7 +436,7 @@ $$r(A,\ AB) = r(A,\ O) = r(A).$$
 
 ### 16 · 2010年
 
-<img src="../bank/2010/q07.png" alt="16 (2010)" width="694" style="display: block; width: 43.34em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q07.png?v=bb6a12322929" alt="16 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

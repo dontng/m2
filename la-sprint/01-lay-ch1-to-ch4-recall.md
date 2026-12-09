@@ -41,7 +41,7 @@
 
 > **建议先自己把“线性表出”写成矩阵乘积，再判断转置与包含方向**。
 
-<img src="../chapters/bank/2021/q09.png" alt="2021 第 9 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2021/q09.png?v=e639b9824dbc" alt="2021 第 9 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 
@@ -72,7 +72,7 @@
 
 > **建议别急着设 6 个未知数硬解 $AB=C$，先盯 $A$ 的四行之间有没有肉眼可见的线性关系**。
 
-<img src="../chapters/bank/2026/q09.png" alt="2026 第 9 题" width="561" style="display: block; width: 35.06em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2026/q09.png?v=939af8c1670e" alt="2026 第 9 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 
@@ -123,7 +123,7 @@
 
 > **建议先自己算 $|A|$ 与 $|B|$ 锁定 $a$，并思考第（2）问为什么不能写 $P=A^{-1}B$**。
 
-<img src="../chapters/bank/2018/q23.png" alt="2018 第 23 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2018/q23.png?v=9a96f391e858" alt="2018 第 23 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 
@@ -178,7 +178,7 @@
 
 > **建议先自己把“存在两个不同的解”翻译成哪两个硬条件，再动笔算行列式**。
 
-<img src="../chapters/bank/2010/q22.png" alt="2010 第 22 题" width="580" style="display: block; width: 36.25em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2010/q22.png?v=e4145ce8039c" alt="2010 第 22 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 
@@ -214,7 +214,7 @@
 
 ### 1. 真题回练一：2022 年第 9 题（选择题）
 
-<img src="../chapters/bank/2022/q09.png" alt="2022 第 9 题" width="680" style="display: block; width: 42.53em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2022/q09.png?v=e2b73f9c97d8" alt="2022 第 9 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
@@ -230,7 +230,7 @@
 
 ### 2. 真题回练二：2016 年第 22 题（解答题，满分 11 分）
 
-<img src="../chapters/bank/2016/q22.png" alt="2016 第 22 题" width="564" style="display: block; width: 35.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2016/q22.png?v=a728061e346f" alt="2016 第 22 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>

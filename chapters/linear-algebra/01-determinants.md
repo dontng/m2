@@ -22,7 +22,7 @@
 
 > *方程组可解与行列式填空。方程组有解且方程数大于未知数数，增广矩阵行列式必为 0。利用按行展开与行列式性质建立两个行列式的倍数联系。*
 
-<img src="../bank/2023/q16.png" alt="01 (2023)" width="743" style="display: block; width: 46.41em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2023/q16.png?v=45806434edfa" alt="01 (2023)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -47,7 +47,7 @@
 
 > *4阶多项式行列式系数。求 $x^3$ 项系数，根据行列式定义，只有主对角线或次对角线包含 $x$ 的乘积项才可能贡献 $x^3$，按项分析最快。*
 
-<img src="../bank/2021/q16.png" alt="02 (2021)" width="541" style="display: block; width: 33.79em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2021/q16.png?v=6a59bddf3618" alt="02 (2021)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -73,7 +73,7 @@
 
 ### 03 · 2020年
 
-<img src="../bank/2020/q14.png" alt="03 (2020)" width="386" style="display: block; width: 24.1em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2020/q14.png?v=1dc5485d14fe" alt="03 (2020)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -97,7 +97,7 @@
 
 ### 04 · 2019年
 
-<img src="../bank/2019/q14.png" alt="04 (2019)" width="706" style="display: block; width: 44.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q14.png?v=b1a442fdba7f" alt="04 (2019)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -118,7 +118,7 @@
 
 ### 05 · 2018年
 
-<img src="../bank/2018/q14.png" alt="05 (2018)" width="706" style="display: block; width: 44.1em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q14.png?v=75e3ea471a47" alt="05 (2018)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -141,7 +141,7 @@
 
 > *特征值映射性质题。$A$ 的特征值代入多项式直接算得 $B$ 的三个特征值为 3, 7, 1，矩阵行列式等于全部特征值之积，乘起来得 21。*
 
-<img src="../bank/2015/q14.png" alt="06 (2015)" width="727" style="display: block; width: 45.41em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2015/q14.png?v=1ba46cb7c7ad" alt="06 (2015)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -165,7 +165,7 @@
 
 ### 07 · 2014年
 
-<img src="../bank/2014/q07.png" alt="07 (2014)" width="545" style="display: block; width: 34.07em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q07.png?v=8d444405b358" alt="07 (2014)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -203,7 +203,7 @@
 
 ### 08 · 2013年
 
-<img src="../bank/2013/q14.png" alt="08 (2013)" width="698" style="display: block; width: 43.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2013/q14.png?v=f27fe48ded8c" alt="08 (2013)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -230,7 +230,7 @@
 
 ### 09 · 2012年
 
-<img src="../bank/2012/q14.png" alt="09 (2012)" width="727" style="display: block; width: 45.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q14.png?v=bfc891988b9c" alt="09 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -259,7 +259,7 @@
 
 ### 10 · 2010年
 
-<img src="../bank/2010/q14.png" alt="10 (2010)" width="717" style="display: block; width: 44.83em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q14.png?v=23f526cc01c5" alt="10 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

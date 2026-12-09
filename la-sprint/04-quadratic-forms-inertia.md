@@ -81,7 +81,7 @@ $$\iff \text{各阶顺序主子式 } D_1>0,\ D_2>0,\ \dots,\ D_n>0 \iff A \simeq
 
 > **先检验三个括号里的线性形式是否线性无关**，千万不要一眼选（C）！
 
-<img src="../chapters/bank/2021/q08.png" alt="2021 第 8 题" width="660" style="display: block; width: 41.22em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2021/q08.png?v=d6e80695f5a5" alt="2021 第 8 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 - **触发条件**：题干给出三个线性形式的平方和差 $f=(x_1+x_2)^2+(x_2+x_3)^2-(x_3-x_1)^2$。
@@ -107,7 +107,7 @@ $$\iff \text{各阶顺序主子式 } D_1>0,\ D_2>0,\ \dots,\ D_n>0 \iff A \simeq
 
 > **路径三典范**：先用矩阵方程锁特征值候选集，再用行列式锁重数。
 
-<img src="../chapters/bank/2019/q08.png" alt="2019 第 8 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2019/q08.png?v=5185da8e636c" alt="2019 第 8 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 完整推演
 1. **锁候选特征值**：$A$ 满足 $A^2+A-2E=O$，故 $A$ 的任一特征值 $\lambda$ 必满足 $\lambda^2+\lambda-2=(\lambda+2)(\lambda-1)=0 \implies \lambda\in\{1,-2\}$。
@@ -126,7 +126,7 @@ $$\iff \text{各阶顺序主子式 } D_1>0,\ D_2>0,\ \dots,\ D_n>0 \iff A \simeq
 
 > **一题考透“合同定范围 vs 正交合同定值”**：第 1 问合同只锁特征值符号，第 2 问正交合同（即相似）锁死精确特征值！
 
-<img src="../chapters/bank/2025/q22.png" alt="2025 第 22 题" width="594" style="display: block; width: 37.16em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2025/q22.png?v=3a600ea32180" alt="2025 第 22 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 - **第（1）问信号**：$A$ 与 $B=\operatorname{diag}(k,6,0)$ **合同** $\implies$ 两者不仅同秩（必有 $|A|=0$ 定出 $a$），更同正负惯性指数 $(p,q)$（定出 $k$ 的符号范围）。
@@ -158,7 +158,7 @@ $$\iff \text{各阶顺序主子式 } D_1>0,\ D_2>0,\ \dots,\ D_n>0 \iff A \simeq
 
 > **可逆变换互化 $f \to g$**：先用合同（惯性指数相同）定参数 $a$，再用**规范形搭桥**（$f\to\text{规范形}\leftarrow g$）秒写可逆矩阵 $P$。
 
-<img src="../chapters/bank/2020/q22.png" alt="2020 第 22 题" width="704" style="display: block; width: 44.03em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2020/q22.png?v=595513dcf0b1" alt="2020 第 22 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 #### 第一步怎么落笔
 - **触发条件**：两个二次型 $f$ 与 $g$ 通过可逆线性变换 $\mathbf{x}=P\mathbf{y}$ 互化 $\iff P^{\mathrm{T}}AP=B$（$A,B$ 合同）。
@@ -187,7 +187,7 @@ $$\begin{cases}x_1-\frac{1}{2}x_2-\frac{1}{2}x_3 = y_1+y_2,\\ \frac{\sqrt{3}}{2}
 
 ### 1. 真题回练一：2023 年第 9 题（选择题，5 分）
 
-<img src="../chapters/bank/2023/q09.png" alt="2023 第 9 题" width="550" style="display: block; width: 34.41em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2023/q09.png?v=7e1e45980b23" alt="2023 第 9 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
@@ -202,7 +202,7 @@ $$\begin{cases}x_1-\frac{1}{2}x_2-\frac{1}{2}x_3 = y_1+y_2,\\ \frac{\sqrt{3}}{2}
 
 ### 2. 真题回练二：2026 年第 16 题（填空题，5 分）
 
-<img src="../chapters/bank/2026/q16.png" alt="2026 第 16 题" width="688" style="display: block; width: 43.00em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2026/q16.png?v=acba6d6de546" alt="2026 第 16 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>
@@ -216,7 +216,7 @@ $$\begin{cases}x_1-\frac{1}{2}x_2-\frac{1}{2}x_3 = y_1+y_2,\\ \frac{\sqrt{3}}{2}
 
 ### 3. 真题回练三：2018 年第 22 题（解答题，11 分）
 
-<img src="../chapters/bank/2018/q22.png" alt="2018 第 22 题" width="612" style="display: block; width: 38.22em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2018/q22.png?v=5cb66eaee6bf" alt="2018 第 22 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>点击核对思路与答案</summary>

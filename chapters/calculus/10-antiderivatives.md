@@ -20,7 +20,7 @@
 
 > *分段函数原函数选择题。分段求出各段的不定积分，最关键的一步是：原函数在分界点 $x=0$ 处必须连续，据此定出两段积分常数 $C_1, C_2$ 的差值。*
 
-<img src="../bank/2023/q02.png" alt="01 (2023)" width="453" style="display: block; width: 28.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2023/q02.png?v=8c1f3e98a127" alt="01 (2023)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -41,7 +41,7 @@
 
 > *复杂有理函数不定积分大题。分母含有 $(x-1)^2(x^2+x+1)$，标准待定系数裂项为 $\frac{A}{x-1}+\frac{B}{(x-1)^2}+\frac{Cx+D}{x^2+x+1}$，通分仔细算分子系数。*
 
-<img src="../bank/2019/q16.png" alt="02 (2019)" width="324" style="display: block; width: 20.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q16.png?v=e45085364db4" alt="02 (2019)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -94,7 +94,7 @@
 
 > *根式与反三角不定积分大题。含有 $\sqrt{e^x-1}$，果断做换元 $t = \sqrt{e^x-1}$，转化成有理多项式乘 $\arctan t$，再上分部积分法化简。*
 
-<img src="../bank/2018/q15.png" alt="03 (2018)" width="306" style="display: block; width: 19.1em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q15.png?v=d836eaa198e0" alt="03 (2018)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -139,7 +139,7 @@
 
 ### 04 · 2016年
 
-<img src="../bank/2016/q02.png" alt="04 (2016)" width="572" style="display: block; width: 35.72em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q02.png?v=7b4777f0e449" alt="04 (2016)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

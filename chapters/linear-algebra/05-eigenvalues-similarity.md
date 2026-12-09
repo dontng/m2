@@ -23,7 +23,7 @@
 
 > *反交换矩阵特征值性质题。由 $AB+BA=O$ 得 $AB=-BA$。利用特征值迹或行列式反号性质，或乘特征向量分析对称分布，迅速排除错误项。*
 
-<img src="../bank/2026/q10.png" alt="01 (2026)" width="716" style="display: block; width: 44.72em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q10.png?v=a1a0d466d74c" alt="01 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -52,7 +52,7 @@
 
 > *实对称矩阵相似与行列式。实对称矩阵必可正交对角化。利用特征多项式或迹与行列式性质，建立 $a, b$ 的方程直接定解。*
 
-<img src="../bank/2025/q08.png" alt="02 (2025)" width="728" style="display: block; width: 45.52em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q08.png?v=2b5fdd1c3b96" alt="02 (2025)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -72,7 +72,7 @@
 
 ### 03 · 2024年
 
-<img src="../bank/2024/q10.png" alt="03 (2024)" width="740" style="display: block; width: 46.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2024/q10.png?v=afadcc2f9033" alt="03 (2024)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -97,7 +97,7 @@
 
 > *向量外积型矩阵幂。条件是 $Ax = (a^T x) b$，说明矩阵 $A = ba^T$（秩 1 矩阵）。计算 $\mathrm{tr}(A)$ 得到非零特征值，矩阵幂直接用数乘规律搞定。*
 
-<img src="../bank/2023/q22.png" alt="04 (2023)" width="781" style="display: block; width: 48.79em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2023/q22.png?v=2c7d26a71e50" alt="04 (2023)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -144,7 +144,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 > ⚠️ **题面待核对**：原年度转写稿存在疑点，本次保留题面，作答前请核对独立原题来源。
 
-<img src="../bank/2022/q08.png" alt="05 (2022)" width="714" style="display: block; width: 44.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q08.png?v=0af463338883" alt="05 (2022)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -169,7 +169,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 > *相似对角化大题。矩阵有重特征值时，可对角化的充要条件是重特征值对应的特征矩阵满足 $n - r(\lambda E - A) = \text{重数}$，列出秩方程定参数。*
 
-<img src="../bank/2021/q22.png" alt="06 (2021)" width="765" style="display: block; width: 47.83em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2021/q22.png?v=f7e88c9df166" alt="06 (2021)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -214,7 +214,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 07 · 2020年
 
-<img src="../bank/2020/q08.png" alt="07 (2020)" width="773" style="display: block; width: 48.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2020/q08.png?v=13a61927c9b5" alt="07 (2020)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -250,7 +250,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 08 · 2020年
 
-<img src="../bank/2020/q23.png" alt="08 (2020)" width="742" style="display: block; width: 46.38em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2020/q23.png?v=bfa5e7eb2cc6" alt="08 (2020)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -283,7 +283,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 09 · 2019年
 
-<img src="../bank/2019/q23.png" alt="09 (2019)" width="502" style="display: block; width: 31.34em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q23.png?v=fa37c669a71c" alt="09 (2019)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -316,7 +316,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 10 · 2018年
 
-<img src="../bank/2018/q07.png" alt="10 (2018)" width="364" style="display: block; width: 22.72em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q07.png?v=d99379c463d0" alt="10 (2018)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -339,7 +339,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 11 · 2017年
 
-<img src="../bank/2017/q07.png" alt="11 (2017)" width="741" style="display: block; width: 46.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q07.png?v=0e10152de68e" alt="11 (2017)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -363,7 +363,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 12 · 2017年
 
-<img src="../bank/2017/q08.png" alt="12 (2017)" width="681" style="display: block; width: 42.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q08.png?v=7fa0d509c2dc" alt="12 (2017)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -389,7 +389,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 13 · 2017年
 
-<img src="../bank/2017/q14.png" alt="13 (2017)" width="582" style="display: block; width: 36.38em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q14.png?v=cf07059b2f32" alt="13 (2017)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -414,7 +414,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 14 · 2016年
 
-<img src="../bank/2016/q07.png" alt="14 (2016)" width="652" style="display: block; width: 40.76em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q07.png?v=c57b25078316" alt="14 (2016)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -442,7 +442,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 15 · 2016年
 
-<img src="../bank/2016/q23.png" alt="15 (2016)" width="774" style="display: block; width: 48.38em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q23.png?v=31b1c357f7f4" alt="15 (2016)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -481,7 +481,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 16 · 2015年
 
-<img src="../bank/2015/q23.png" alt="16 (2015)" width="455" style="display: block; width: 28.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2015/q23.png?v=c0d55a86b0ef" alt="16 (2015)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -510,7 +510,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 17 · 2014年
 
-<img src="../bank/2014/q23.png" alt="17 (2014)" width="472" style="display: block; width: 29.52em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q23.png?v=180e24a16ba1" alt="17 (2014)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -540,7 +540,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 18 · 2013年
 
-<img src="../bank/2013/q08.png" alt="18 (2013)" width="592" style="display: block; width: 37.0em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2013/q08.png?v=de818ebe3a24" alt="18 (2013)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -567,7 +567,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 19 · 2012年
 
-<img src="../bank/2012/q08.png" alt="19 (2012)" width="701" style="display: block; width: 43.79em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q08.png?v=48914a3f6f01" alt="19 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -591,7 +591,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 20 · 2011年
 
-<img src="../bank/2011/q23.png" alt="20 (2011)" width="625" style="display: block; width: 39.07em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2011/q23.png?v=67e820b8e5ce" alt="20 (2011)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -623,7 +623,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 21 · 2010年
 
-<img src="../bank/2010/q08.png" alt="21 (2010)" width="582" style="display: block; width: 36.34em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q08.png?v=77a55190baee" alt="21 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -646,7 +646,7 @@ $$A = \begin{pmatrix}1&1&1\\2&-1&1\\0&1&-1\end{pmatrix}.$$
 
 ### 22 · 2010年
 
-<img src="../bank/2010/q23.png" alt="22 (2010)" width="748" style="display: block; width: 46.72em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q23.png?v=7defb53b486a" alt="22 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

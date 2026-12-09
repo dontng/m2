@@ -19,7 +19,7 @@
 
 ### 真题推演：2026 年第 10 题
 
-<img src="../chapters/bank/2026/q10.png" alt="2026 第 10 题" width="655" style="display: block; width: 40.94em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2026/q10.png?v=a1a0d466d74c" alt="2026 第 10 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>完整推演与选项拆解</summary>
@@ -64,7 +64,7 @@
 
 ### 真题推演：2018 年第 8 题
 
-<img src="../chapters/bank/2018/q08.png" alt="2018 第 8 题" width="552" style="display: block; width: 34.53em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2018/q08.png?v=49f17cf513b6" alt="2018 第 8 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>完整推演与选项拆解</summary>
@@ -92,7 +92,7 @@
 
 ### 真题推演 1：2019 年第 7 题
 
-<img src="../chapters/bank/2019/q07.png" alt="2019 第 7 题" width="707" style="display: block; width: 44.19em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2019/q07.png?v=84a17529853f" alt="2019 第 7 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>完整推演</summary>
@@ -106,7 +106,7 @@
 
 ### 真题推演 2：2020 年第 7 题
 
-<img src="../chapters/bank/2020/q07.png" alt="2020 第 7 题" width="708" style="display: block; width: 44.22em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2020/q07.png?v=65d0f9dfd2f2" alt="2020 第 7 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>完整推演</summary>
@@ -121,7 +121,7 @@
 
 ### 真题推演 3：2024 年第 9 题
 
-<img src="../chapters/bank/2024/q09.png" alt="2024 第 9 题" width="681" style="display: block; width: 42.56em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2024/q09.png?v=5bcf66b030b9" alt="2024 第 9 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>完整推演与构造验证</summary>
@@ -180,7 +180,7 @@
 
 ### 真题推演 1：2019 年第 8 题
 
-<img src="../chapters/bank/2019/q08.png" alt="2019 第 8 题" width="708" style="display: block; width: 44.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2019/q08.png?v=5185da8e636c" alt="2019 第 8 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>完整推演</summary>
@@ -195,7 +195,7 @@
 
 ### 真题推演 2：2024 年第 10 题
 
-<img src="../chapters/bank/2024/q10.png" alt="2024 第 10 题" width="688" style="display: block; width: 43.00em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2024/q10.png?v=afadcc2f9033" alt="2024 第 10 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>完整推演与反例验证</summary>
@@ -222,7 +222,7 @@
 
 ### 真题推演：2025 年第 10 题
 
-<img src="../chapters/bank/2025/q10.png" alt="2025 第 10 题" width="436" style="display: block; width: 27.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../chapters/bank/2025/q10.png?v=49a6cb71758b" alt="2025 第 10 题" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>完整推演（几何特例排错 + 严谨 3 行证明）</summary>

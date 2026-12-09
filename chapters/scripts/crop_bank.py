@@ -36,12 +36,12 @@ async def main():
         raise RuntimeError('需要 Chromium；请安装或设置 CHROME')
     profile = tempfile.TemporaryDirectory(prefix='m2-capture-')
     manifest_path = os.path.join(ROOT, 'chapters/data/image-display.json')
-    previous = json.load(open(manifest_path)) if os.path.exists(manifest_path) else {}
+    previous = json.load(open(manifest_path, encoding='utf-8')) if os.path.exists(manifest_path) else {}
     manifest = previous.get('images', {})
     sources = previous.get('sources', {})
     def checkpoint():
         data = dict(canvas_width=1440, display_width=720, source_scale=2, viewport=[900,1200], sources=sources, images=manifest)
-        with open(manifest_path + '.tmp', 'w') as f:
+        with open(manifest_path + '.tmp', 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=2); f.write('\n')
         os.replace(manifest_path + '.tmp', manifest_path)
     proc = subprocess.Popen([

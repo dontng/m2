@@ -8,24 +8,31 @@ from pathlib import Path
 from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parents[1]
+# 题图按 2 倍图截取，正文 16px 时 1:1 显示：1440 / 29 * 16 = 794px
+DISPLAY_DIVISOR = 29.0
 
 
 def main():
-    manifest = json.loads((ROOT / 'data/image-display.json').read_text())
+    manifest = json.loads((ROOT / 'data/image-display.json').read_text(encoding='utf-8'))
     images = manifest['images']
     assert len(images) == 385
     refs = {}
     files = sorted([*ROOT.glob('calculus/*.md'), *ROOT.glob('linear-algebra/*.md')])
     for md in files:
-        for tag in re.findall(r'<img\b[^>]*>', md.read_text()):
+        for tag in re.findall(r'<img\b[^>]*>', md.read_text(encoding='utf-8')):
             if 'src="../bank/' not in tag:
                 continue
-            key = re.search(r'alt="(\d{4}-\d{2})"', tag)[1]
             src = re.search(r'src="([^"]+)"', tag)[1]
             parts = urlsplit(src)
-            assert parse_qs(parts.query).get('v') == [images[key]['sha256'][:12]], (md, key, 'stale image version')
-            assert (md.parent / parts.path).resolve() == (ROOT / images[key]['path']).resolve()
-            assert 'width="720"' in tag and 'width: 45.0em;' in tag, (md, key)
+            match = re.fullmatch(r'\.\./bank/(\d{4})/q(\d{2})\.png', parts.path)
+            assert match, (md, src)
+            key = f'{match[1]}-{match[2]}'
+            item = images[key]
+            assert parse_qs(parts.query).get('v') == [item['sha256'][:12]], (md, key, 'stale image version')
+            assert (md.parent / parts.path).resolve() == (ROOT / item['path']).resolve()
+            width_px = round(item['canvas_width'] * 16 / DISPLAY_DIVISOR)
+            width_em = round(item['canvas_width'] / DISPLAY_DIVISOR, 2)
+            assert f'width="{width_px}"' in tag and f'width: {width_em:g}em;' in tag, (md, key, tag)
             refs[key] = refs.get(key, 0) + 1
     assert len(files) == 25 and set(refs) == set(images)
     assert all(n == 1 for n in refs.values())

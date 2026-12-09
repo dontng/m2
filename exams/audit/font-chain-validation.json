@@ -199,8 +199,7 @@
     "scripts/font_assets.py": "78f141f6c38922845be38bb4a95b99507e8dcc05bfb054ce54d04c561125679a",
     "scripts/pdf-guards.cjs": "5977799ca20308c39382623bea099399021ac05e33df85161cf9a766e1d49b43",
     "scripts/pdf_glyphs.py": "213a48d65aff283ab494c87a0b20000fa0845b1ad6d477bcc2e9385d4a6a3504",
-    "scripts/export-pdf.cjs": "ad234d021c7ab04b4d4eb2521fddf57efc300c84c8621d813a55eb17e1b4c371",
-    "scripts/export-preview.cjs": "aad2a9643f18c3d0a8f9d4a278d359cf6c336a3d77033eb968acc5830ed2f344"
+    "scripts/export-pdf.cjs": "ad234d021c7ab04b4d4eb2521fddf57efc300c84c8621d813a55eb17e1b4c371"
   },
   "systemFontsAvailable": [
     "DejaVu Sans"

@@ -23,7 +23,7 @@
 
 > *和式极限填空题。提一个公因子 $\frac{1}{n}$ 出来，里面凑成 $\frac{k}{n}\ln\frac{k}{n}$，直接化成 $\int_0^1 x\ln x\,dx$ 计算。*
 
-<img src="../bank/2025/q13.png" alt="01 (2025)" width="498" style="display: block; width: 31.14em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q13.png?v=d69b4e435a27" alt="01 (2025)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -48,7 +48,7 @@
 
 > *数列发散性命题。拿最简单的振荡发散数列 $a_n = (-1)^n$ 或极限趋向 0 的数列当特例代入选项，快速排除错误项。*
 
-<img src="../bank/2024/q04.png" alt="02 (2024)" width="571" style="display: block; width: 35.69em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2024/q04.png?v=096e02bdcca6" alt="02 (2024)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -74,7 +74,7 @@
 
 > *无穷小阶数比较。递推式 $x_{n+1}=\sin x_n$ 是经典的 $O(1/\sqrt{n})$ 级收敛，而平方迭代 $y_{n+1}=y_n^2$ 是双重指数级暴跌，谁快谁慢一眼看穿。*
 
-<img src="../bank/2023/q03.png" alt="03 (2023)" width="781" style="display: block; width: 48.79em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2023/q03.png?v=4035b5dbfb20" alt="03 (2023)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -98,7 +98,7 @@
 
 ### 04 · 2022年
 
-<img src="../bank/2022/q06.png" alt="04 (2022)" width="559" style="display: block; width: 34.93em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q06.png?v=3495178843af" alt="04 (2022)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -120,7 +120,7 @@
 
 > *递推数列攻坚大题。证单调有界：利用 $e^x-1>x$ 容易得出递减且有下界 0；求极限时两端取极限解不动点，别漏掉 $x\ge 0$ 的区间讨论。*
 
-<img src="../bank/2018/q21.png" alt="05 (2018)" width="736" style="display: block; width: 46.0em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q21.png?v=e0ffe62da24d" alt="05 (2018)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -147,7 +147,7 @@
 
 ### 06 · 2017年
 
-<img src="../bank/2017/q03.png" alt="06 (2017)" width="364" style="display: block; width: 22.72em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q03.png?v=ea39cd2cf5fc" alt="06 (2017)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -171,7 +171,7 @@
 
 > *经典求和极限大题。提 $\frac{1}{n}$ 之后里面全写成 $\frac{k}{n}$ 的函数，转化为定积分 $\int_0^1 x\ln(1+x)\,dx$，分部积分直接拿满分。*
 
-<img src="../bank/2017/q17.png" alt="07 (2017)" width="239" style="display: block; width: 14.97em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q17.png?v=07b1f12da946" alt="07 (2017)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -201,7 +201,7 @@
 
 ### 08 · 2016年
 
-<img src="../bank/2016/q10.png" alt="08 (2016)" width="523" style="display: block; width: 32.69em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q10.png?v=b435b19a417d" alt="08 (2016)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -226,7 +226,7 @@
 
 > *迭代函数列与面积极限。先由递推式求出通项 $f_n(x) = \frac{x}{1+nx}$，算定积分求出面积 $S_n$，最后算 $nS_n$ 的极限，本质是考通项化简。*
 
-<img src="../bank/2014/q20.png" alt="09 (2014)" width="750" style="display: block; width: 46.86em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q20.png?v=f014725839d2" alt="09 (2014)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -257,7 +257,7 @@
 
 > ⚠️ **题面待核对**：原年度转写稿存在疑点，本次保留题面，作答前请核对独立原题来源。
 
-<img src="../bank/2013/q20.png" alt="10 (2013)" width="559" style="display: block; width: 34.93em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2013/q20.png?v=4194f84d8154" alt="10 (2013)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -282,7 +282,7 @@
 
 ### 11 · 2012年
 
-<img src="../bank/2012/q03.png" alt="11 (2012)" width="698" style="display: block; width: 43.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q03.png?v=52d868af5bbf" alt="11 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -314,7 +314,7 @@
 
 ### 12 · 2012年
 
-<img src="../bank/2012/q10.png" alt="12 (2012)" width="471" style="display: block; width: 29.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q10.png?v=2c3b3bc551a4" alt="12 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -337,7 +337,7 @@
 
 > *多项式方程唯一实根与极限。第一问连续函数零点定理结合单调性证唯一；第二问利用方程化简 $x_n = 1 - x_n^n$，分析单调有界证收敛。*
 
-<img src="../bank/2012/q21.png" alt="13 (2012)" width="687" style="display: block; width: 42.93em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q21.png?v=a2189ccd0360" alt="13 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -371,7 +371,7 @@
 
 > *调和级数与欧拉常数证明。第一问对 $\ln(1+1/n)$ 用拉格朗日；第二问利用第一问不等式直接证明数列递减且有下界，是单调有界的标准样板。*
 
-<img src="../bank/2011/q19.png" alt="14 (2011)" width="599" style="display: block; width: 37.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2011/q19.png?v=1ad4ad89a116" alt="14 (2011)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -408,7 +408,7 @@
 
 ### 15 · 2010年
 
-<img src="../bank/2010/q06.png" alt="15 (2010)" width="236" style="display: block; width: 14.76em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q06.png?v=11ad63bb6eda" alt="15 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

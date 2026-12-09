@@ -36,10 +36,10 @@ class PageText(HTMLParser):
 def required():
     # Include annual headers/section headings, navigation and generated CSS footers.
     text = '数学二试题第页共科目代码'
-    css_text = (ASSETS / 'exam.css').read_text()
+    css_text = (ASSETS / 'exam.css').read_text(encoding='utf-8')
     for path in sorted(ROOT.rglob('*.html')):
         if 'vendor' in path.parts: continue
-        p = PageText(); p.feed(path.read_text()); text += ''.join(p.parts)
+        p = PageText(); p.feed(path.read_text(encoding='utf-8')); text += ''.join(p.parts)
         css_text += ''.join(p.styles)
     text += ''.join(re.findall(r'(?:content|--footer-text)\s*:\s*([^;}]+)', css_text))
     codes = set(range(32, 127))
@@ -57,7 +57,7 @@ def check():
         if missing:
             raise ValueError(f'{name}: missing ' + ', '.join(f'U+{c:04X} {chr(c)}' for c in missing))
         result[kind] = dict(file=name, sha256=digest(path), mappedCharacters=len(cmap), missing=[])
-    css = (ASSETS / 'exam.css').read_text()
+    css = (ASSETS / 'exam.css').read_text(encoding='utf-8')
     for token in ['--font-serif: "ExamSong"', '--font-hei: "ExamHei"', 'font-family: var(--font-serif);']:
         if token not in css: raise ValueError('Local font routing missing: ' + token)
     footer = re.search(r'@bottom-center\s*\{([^}]+)', css)

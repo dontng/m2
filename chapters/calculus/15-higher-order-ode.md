@@ -22,7 +22,7 @@
 
 > *非齐次线性方程解的性质。非齐次特解做线性组合，组合系数和为 1 依然是非齐次特解，组合系数和为 0 则是齐次方程的特解，秒列方程解 $\lambda, \mu$。*
 
-<img src="../bank/2026/q02.png" alt="01 (2026)" width="767" style="display: block; width: 47.93em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q02.png?v=b930ca3a69ab" alt="01 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -47,7 +47,7 @@
 
 > *最新真题大题。方程不显含 $y$，令 $p=y'$ 降为关于 $p$ 的一阶方程，先分离变量求出 $y'$ 再积分求 $y$。步步为营，核心在别算错负号。*
 
-<img src="../bank/2026/q21.png" alt="02 (2026)" width="694" style="display: block; width: 43.34em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q21.png?v=922dfc292850" alt="02 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -80,7 +80,7 @@
 
 ### 03 · 2025年
 
-<img src="../bank/2025/q03.png" alt="03 (2025)" width="772" style="display: block; width: 48.24em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q03.png?v=f9799a6788fe" alt="03 (2025)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -109,7 +109,7 @@
 
 > *欧拉方程经典大题。作变换 $x=e^t$ 把自变量换为 $t$，降为常系数线性方程，求出齐次通解再求特解；第二问直接代入三角代换做定积分。*
 
-<img src="../bank/2024/q18.png" alt="04 (2024)" width="764" style="display: block; width: 47.72em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2024/q18.png?v=8bfcd286e11a" alt="04 (2024)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -153,7 +153,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 05 · 2023年
 
-<img src="../bank/2023/q04.png" alt="05 (2023)" width="724" style="display: block; width: 45.24em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2023/q04.png?v=edb70f54bcff" alt="05 (2023)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -176,7 +176,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 06 · 2022年
 
-<img src="../bank/2022/q14.png" alt="06 (2022)" width="498" style="display: block; width: 31.1em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q14.png?v=f1bf0632928f" alt="06 (2022)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -199,7 +199,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 07 · 2021年
 
-<img src="../bank/2021/q15.png" alt="07 (2021)" width="398" style="display: block; width: 24.9em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2021/q15.png?v=b1baf88fefb9" alt="07 (2021)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -222,7 +222,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 08 · 2020年
 
-<img src="../bank/2020/q13.png" alt="08 (2020)" width="746" style="display: block; width: 46.62em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2020/q13.png?v=12471e099b56" alt="08 (2020)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -245,7 +245,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 09 · 2019年
 
-<img src="../bank/2019/q04.png" alt="09 (2019)" width="675" style="display: block; width: 42.17em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q04.png?v=91788614918c" alt="09 (2019)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -268,7 +268,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 10 · 2017年
 
-<img src="../bank/2017/q04.png" alt="10 (2017)" width="698" style="display: block; width: 43.62em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2017/q04.png?v=00170d945236" alt="10 (2017)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -307,7 +307,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 > *已知特解求高阶方程未知系数。已知 $y_1=e^x$ 是解，代入方程定出系数关系；再用刘维尔公式或设 $y_2=u(x)e^x$ 降阶求出第二个特解。*
 
-<img src="../bank/2016/q19.png" alt="11 (2016)" width="739" style="display: block; width: 46.17em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q19.png?v=551f38652d6e" alt="11 (2016)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -346,7 +346,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 12 · 2015年
 
-<img src="../bank/2015/q12.png" alt="12 (2015)" width="727" style="display: block; width: 45.41em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2015/q12.png?v=911189eb0dc9" alt="12 (2015)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -369,7 +369,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 13 · 2013年
 
-<img src="../bank/2013/q13.png" alt="13 (2013)" width="767" style="display: block; width: 47.97em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2013/q13.png?v=603a12f9127a" alt="13 (2013)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -395,7 +395,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 14 · 2012年
 
-<img src="../bank/2012/q19.png" alt="14 (2012)" width="590" style="display: block; width: 36.86em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q19.png?v=7f8b51f1bcbb" alt="14 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -432,7 +432,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 15 · 2011年
 
-<img src="../bank/2011/q04.png" alt="15 (2011)" width="576" style="display: block; width: 36.0em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2011/q04.png?v=feae8982aee9" alt="15 (2011)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -457,7 +457,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 ### 16 · 2010年
 
-<img src="../bank/2010/q09.png" alt="16 (2010)" width="639" style="display: block; width: 39.97em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q09.png?v=1fc703520740" alt="16 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -481,7 +481,7 @@ $$= 2\left[\frac{4}{3}u^3 - \frac{1}{5}u^5\right]_0^{\sqrt{3}} = 2\left(\frac{4}
 
 > *参数方程二阶导与高阶方程。用参数方程二阶导公式求出 $\frac{d^2y}{dx^2}$，与右端相等化为关于 $\psi'(t)$ 的一阶线性微分方程。*
 
-<img src="../bank/2010/q17.png" alt="17 (2010)" width="745" style="display: block; width: 46.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q17.png?v=414cfcdc2647" alt="17 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>

@@ -20,7 +20,7 @@
 
 ### 01 · 2026年
 
-<img src="../bank/2026/q15.png" alt="01 (2026)" width="515" style="display: block; width: 32.17em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q15.png?v=abca0ab7ae51" alt="01 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -43,7 +43,7 @@
 
 > *开篇变限积分大题。被积函数含复合项 $xt$，先换元 $u=xt$ 把变量 $x$ 提出来剥离干净再求导；第二问连续性注意在 $x=0$ 处必须用极限定义验证。*
 
-<img src="../bank/2026/q18.png" alt="02 (2026)" width="739" style="display: block; width: 46.17em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2026/q18.png?v=b9555cb73a15" alt="02 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -75,7 +75,7 @@
 
 ### 03 · 2025年
 
-<img src="../bank/2025/q17.png" alt="03 (2025)" width="221" style="display: block; width: 13.83em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2025/q17.png?v=1dacbf86bb25" alt="03 (2025)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -107,7 +107,7 @@
 
 ### 04 · 2024年
 
-<img src="../bank/2024/q03.png" alt="04 (2024)" width="670" style="display: block; width: 41.86em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2024/q03.png?v=5b18f7b11e1f" alt="04 (2024)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -148,7 +148,7 @@
 
 ### 05 · 2023年
 
-<img src="../bank/2023/q15.png" alt="05 (2023)" width="751" style="display: block; width: 46.93em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2023/q15.png?v=f475e3add276" alt="05 (2023)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -169,7 +169,7 @@
 
 ### 06 · 2022年
 
-<img src="../bank/2022/q07.png" alt="06 (2022)" width="721" style="display: block; width: 45.03em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q07.png?v=7e1ed18e63de" alt="06 (2022)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -196,7 +196,7 @@
 
 ### 07 · 2022年
 
-<img src="../bank/2022/q13.png" alt="07 (2022)" width="276" style="display: block; width: 17.28em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2022/q13.png?v=230a80f5c040" alt="07 (2022)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -219,7 +219,7 @@
 
 ### 08 · 2021年
 
-<img src="../bank/2021/q07.png" alt="08 (2021)" width="613" style="display: block; width: 38.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2021/q07.png?v=dcc9e3139955" alt="08 (2021)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -253,7 +253,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 09 · 2021年
 
-<img src="../bank/2021/q14.png" alt="09 (2021)" width="520" style="display: block; width: 32.48em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2021/q14.png?v=c9467fa0b44b" alt="09 (2021)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -274,7 +274,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 10 · 2020年
 
-<img src="../bank/2020/q03.png" alt="10 (2020)" width="647" style="display: block; width: 40.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2020/q03.png?v=65df9a0b739c" alt="10 (2020)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -298,7 +298,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 > *抽象连续函数极值大题。利用极限条件把 $f(x)$ 在 0 点的局部性质看作 $f(x) \sim x$，变上限积分求导找驻点，利用二阶导正负判断极值。*
 
-<img src="../bank/2020/q16.png" alt="11 (2020)" width="761" style="display: block; width: 47.59em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2020/q16.png?v=ebffc6b29f1e" alt="11 (2020)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -329,7 +329,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 12 · 2019年
 
-<img src="../bank/2019/q13.png" alt="12 (2019)" width="517" style="display: block; width: 32.31em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2019/q13.png?v=8672b61eb927" alt="12 (2019)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -358,7 +358,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 13 · 2018年
 
-<img src="../bank/2018/q05.png" alt="13 (2018)" width="728" style="display: block; width: 45.52em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2018/q05.png?v=ba9a7173afd6" alt="13 (2018)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -389,7 +389,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 > *定积分不等式与中值大题。利用积分均值定理与导数单调性，构造辅助函数将定积分与端点值联系起来，两小问层层递进。*
 
-<img src="../bank/2016/q21.png" alt="14 (2016)" width="682" style="display: block; width: 42.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2016/q21.png?v=7b3f2e0c1f0c" alt="14 (2016)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -423,7 +423,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 15 · 2015年
 
-<img src="../bank/2015/q11.png" alt="15 (2015)" width="695" style="display: block; width: 43.45em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2015/q11.png?v=a6431c41bcd0" alt="15 (2015)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -444,7 +444,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 16 · 2014年
 
-<img src="../bank/2014/q10.png" alt="16 (2014)" width="730" style="display: block; width: 45.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q10.png?v=b3e7333b0b19" alt="16 (2014)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -467,7 +467,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 17 · 2014年
 
-<img src="../bank/2014/q19.png" alt="17 (2014)" width="622" style="display: block; width: 38.9em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2014/q19.png?v=31cfd4392d65" alt="17 (2014)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -505,7 +505,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 18 · 2013年
 
-<img src="../bank/2013/q03.png" alt="18 (2013)" width="689" style="display: block; width: 43.07em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2013/q03.png?v=c15ba2cb17a4" alt="18 (2013)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -530,7 +530,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 19 · 2012年
 
-<img src="../bank/2012/q04.png" alt="19 (2012)" width="721" style="display: block; width: 45.07em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2012/q04.png?v=6b982b86e0a5" alt="19 (2012)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -554,7 +554,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 ### 20 · 2011年
 
-<img src="../bank/2011/q06.png" alt="20 (2011)" width="714" style="display: block; width: 44.66em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2011/q06.png?v=cfa40c647e6e" alt="20 (2011)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
@@ -579,7 +579,7 @@ $$\int_0^1 f(x)\,\mathrm{d}x = \lim_{n\to\infty} \sum_{k=1}^{n} f\left(\frac{2k-
 
 > *对数幂次积分比较与极限。第一问比较大小直接在被积区间 $[0,1]$ 上比被积函数大小；第二问通过分部积分找到递推关系式，用夹逼定理求极限。*
 
-<img src="../bank/2010/q16.png" alt="21 (2010)" width="648" style="display: block; width: 40.52em; max-width: 100%; height: auto; margin: 14px 0;">
+<img src="../bank/2010/q16.png?v=7e0199140864" alt="21 (2010)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
 <details>
 <summary>答案与解析</summary>
