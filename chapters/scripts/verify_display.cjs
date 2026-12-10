@@ -5,23 +5,26 @@ const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { chromium } = require('playwright');
 const root = path.resolve(__dirname, '..');
+const repo = path.resolve(root, '..');
+const groups = ['chapters/calculus', 'chapters/linear-algebra', 'lineages/calculus', 'la-sprint', 'sprint10'];
 
 (async () => {
   const tags = [];
-  for (const group of ['calculus', 'linear-algebra']) {
-    for (const file of fs.readdirSync(path.join(root, group)).filter(n => n.endsWith('.md'))) {
-      const md = fs.readFileSync(path.join(root, group, file), 'utf8');
+  for (const group of groups) {
+    const dir = path.join(repo, group);
+    for (const file of fs.readdirSync(dir).filter(n => n.endsWith('.md')).sort()) {
+      const md = fs.readFileSync(path.join(dir, file), 'utf8');
       for (const tag of md.match(/<img\b[^>]*>/g) || []) {
         const src = tag.match(/src="([^"]+)"/)[1];
         if (!src.includes('/bank/')) continue;
         const [plain, query] = src.split('?');
-        const url = pathToFileURL(path.resolve(root, group, plain));
+        const url = pathToFileURL(path.resolve(dir, plain));
         if (query) url.search = query;
         tags.push(tag.replace(src, url.href));
       }
     }
   }
-  if (tags.length !== 385) throw Error(`题图数量错误：${tags.length}`);
+  if (tags.length !== 725) throw Error(`题图数量错误：${tags.length}`);
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'm2-display-'));
   let browser;
   try {
@@ -42,13 +45,13 @@ const root = path.resolve(__dirname, '..');
             const ratios = es.map(e => e.getBoundingClientRect().width / e.naturalWidth);
             return { count: es.length, min: Math.min(...ratios), max: Math.max(...ratios) };
           });
-          if (result.count !== 385 || result.max - result.min > 1e-6) throw Error(JSON.stringify(result));
+          if (result.count !== tags.length || result.max - result.min > 1e-6) throw Error(JSON.stringify(result));
           rows.push({ mode, width, fontSize, ...result });
         }
       }
     }
     fs.writeFileSync(path.join(root, 'audit/browser-scaling-results.json'), JSON.stringify(rows, null, 2) + '\n');
-    console.log('PASS: 12种浏览器场景，每种场景385张题图的缩放比例一致。');
+    console.log(`PASS: 12种浏览器场景，每种场景${tags.length}张题图的缩放比例一致。`);
   } finally {
     if (browser) await browser.close();
     fs.rmSync(temp, { recursive: true, force: true });

@@ -16,9 +16,12 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 BANK_DIR = os.path.join(ROOT, 'chapters', 'bank')
 os.makedirs(BANK_DIR, exist_ok=True)
 
-def file_digest(path):
+def file_digest(path, text=False):
     with open(path, 'rb') as f:
-        return hashlib.sha256(f.read()).hexdigest()
+        data = f.read()
+    if text:
+        data = data.replace(b'\r\n', b'\n')
+    return hashlib.sha256(data).hexdigest()
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--start', type=int, default=2010)
@@ -40,7 +43,7 @@ async def main():
     manifest = previous.get('images', {})
     sources = previous.get('sources', {})
     def checkpoint():
-        data = dict(canvas_width=1440, display_width=720, source_scale=2, viewport=[900,1200], sources=sources, images=manifest)
+        data = dict(canvas_width=1440, display_width=794, source_scale=2, viewport=[900,1200], sources=sources, images=manifest)
         with open(manifest_path + '.tmp', 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=2); f.write('\n')
         os.replace(manifest_path + '.tmp', manifest_path)
@@ -207,10 +210,16 @@ async def main():
                         os.replace(temporary, out_path)
                         with open(out_path, 'rb') as saved:
                             digest = hashlib.sha256(saved.read()).hexdigest()
-                        manifest[f"{year}-{q['num']:02d}"] = dict(path=f"bank/{year}/q{q['num']:02d}.png", original_size=original_size, original_sha256=hashlib.sha256(original.getvalue()).hexdigest(), sha256=digest, canvas_width=1440, display_width=720)
+                        manifest[f"{year}-{q['num']:02d}"] = dict(path=f"bank/{year}/q{q['num']:02d}.png", original_size=original_size, original_sha256=hashlib.sha256(original.getvalue()).hexdigest(), sha256=digest, canvas_width=1440, display_width=794)
                         total_saved += 1
 
-                    sources[str(year)] = dict(html=file_digest(os.path.join(ROOT, f'exams/years/{year}.html')), css=file_digest(os.path.join(ROOT, 'exams/assets/exam.css')), js=file_digest(os.path.join(ROOT, 'exams/assets/exam.js')), serif=file_digest(os.path.join(ROOT, 'exams/assets/exam-song.otf')), sans=file_digest(os.path.join(ROOT, 'exams/assets/exam-hei.otf')))
+                    sources[str(year)] = dict(
+                        html=file_digest(os.path.join(ROOT, f'exams/years/{year}.html'), text=True),
+                        css=file_digest(os.path.join(ROOT, 'exams/assets/exam.css'), text=True),
+                        js=file_digest(os.path.join(ROOT, 'exams/assets/exam.js'), text=True),
+                        serif=file_digest(os.path.join(ROOT, 'exams/assets/exam-song.otf')),
+                        sans=file_digest(os.path.join(ROOT, 'exams/assets/exam-hei.otf')),
+                    )
                     checkpoint()
                     print(f'{year}: 成功截取 {len(q_list)} 道HTML题目，清单已保存。', flush=True)
 

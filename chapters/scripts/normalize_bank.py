@@ -1,6 +1,6 @@
 """统一题图画布；只补右侧白边，不缩放、不重排、不裁去原图内容。
 
-固定1440px源画布以720 CSS px显示，所有题共用1/2缩放比例。
+固定1440px源画布以794 CSS px（49.66em，1440/29*16）显示，所有题共用统一缩放比例。
 相同画布保证阅读器max-width缩放时不会只缩小宽题。
 执行：python3 chapters/scripts/normalize_bank.py [--check]
 """
@@ -46,14 +46,14 @@ def main():
         canvas.save(path)
         images[key] = dict(path=path.relative_to(ROOT).as_posix(),
                            original_size=original_size, original_sha256=original_sha,
-                           sha256=sha(path), canvas_width=CANVAS, display_width=720)
+                           sha256=sha(path), canvas_width=CANVAS, display_width=794)
     if len(images) != 385:
         raise ValueError(f'期望385张题图，实际{len(images)}')
     if not args.check:
-        MANIFEST.write_text(json.dumps(dict(canvas_width=CANVAS, display_width=720,
+        MANIFEST.write_text(json.dumps(dict(canvas_width=CANVAS, display_width=794,
                                            source_scale=2, images=images),
                                        ensure_ascii=False, indent=2) + '\n')
-    print(f'{len(images)}题：统一1440px画布、720px显示；原始内容像素保留。')
+    print(f'{len(images)}题：统一1440px画布、794px显示；原始内容像素保留。')
 
 
 if __name__ == '__main__':

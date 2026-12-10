@@ -308,7 +308,8 @@ for c in TAXONOMY:
         w, _ = im.size
         if w != 1440:
             raise ValueError(f"题图未统一画布，请先运行 normalize_bank.py: {im_file}")
-        w_em = w / 2 / 16
+        w_px = round(w * 16 / 29.0)
+        w_em = round(w / 29.0, 2)
         version = hashlib.sha256(im_file.read_bytes()).hexdigest()[:12]
         img_rel = f"../bank/{r['year']}/q{r['number']:02d}.png?v={version}"
 
@@ -321,7 +322,7 @@ for c in TAXONOMY:
         if r['id'] in SOURCE_REVIEW:
             md_content.append(f"> ⚠️ **题面待核对**：原年度转写稿存在疑点，本次保留题面，作答前请核对独立原题来源。\n")
         
-        md_content.append(f'<img src="{img_rel}" alt="{r["year"]}-{r["number"]:02d}" width="720" style="display: block; width: {w_em}em; max-width: 100%; height: auto; margin: 12px 0;">\n')
+        md_content.append(f'<img src="{img_rel}" alt="{r["year"]}-{r["number"]:02d}" width="{w_px}" style="display: block; width: {w_em:g}em; max-width: 100%; height: auto; margin: 14px 0;">\n')
         if r['id'] in solutions:
             md_content.append(solutions[r['id']] + '\n')
         
