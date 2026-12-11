@@ -115,17 +115,29 @@ $$a + b = 1 + 1 = 2.$$
 <details>
 <summary>答案与解析</summary>
 
-- **第 1 问（串联方程组同解与秩）**：
-  - $A = \begin{pmatrix}0&1&a\\1&0&1\end{pmatrix}$ 的前两列线性无关，故 $r(A)=2$，$A\boldsymbol{x}=\boldsymbol{0}$ 的解空间维数为 $3-2=1$，基础解系为 $\boldsymbol{\xi}=(-1, -a, 1)^T$。
-  - 已知“$A\boldsymbol{x}=\boldsymbol{0}$ 的解均为 $B^T\boldsymbol{x}=\boldsymbol{0}$ 的解，但不同解”，说明 $B^T\boldsymbol{x}=\boldsymbol{0}$ 的解空间严格大于 $1$ 维 $\implies 3 - r(B^T) > 1 \implies r(B^T) = 1$。
-  - 看 $B^T = \begin{pmatrix}1&1&b\\1&1&2\end{pmatrix}$：$r(B^T)=1 \iff$ **$b = 2$**。
-  - 再把 $\boldsymbol{\xi}=(-1,-a,1)^T$ 代入 $B^T\boldsymbol{\xi}=\boldsymbol{0}$：$-1 - a + 2 = 0 \implies$ **$a = 1$**。
-- **第 2 问（秩 1 实对称矩阵秒杀正交对角化！）**：
-  - 代入 $a=1, b=2$，算得 $BA = \begin{pmatrix}1&1\\1&1\\2&2\end{pmatrix}\begin{pmatrix}0&1&1\\1&0&1\end{pmatrix} = \begin{pmatrix}1&1&2\\1&1&2\\2&2&4\end{pmatrix} = \begin{pmatrix}1\\1\\2\end{pmatrix}(1, 1, 2)$。
-  - 注意 $BA$ **恰好是对称矩阵**，且秩为 $1$！因此特征值直接读出：$\lambda_1 = \operatorname{tr}(BA) = 1+1+4 = 6$，$\lambda_2 = \lambda_3 = 0$。
-  - $\lambda_1=6$ 的单位特征向量：$\boldsymbol{q}_1 = \frac{1}{\sqrt{6}}(1, 1, 2)^T$；
-  - $\lambda_2=\lambda_3=0$ 解 $x_1+x_2+2x_3=0$，取正交基础解系 $(1,-1,0)^T$ 与 $(1,1,-1)^T$（验证内积全为 $0$！），单位化得 $\boldsymbol{q}_2 = \frac{1}{\sqrt{2}}(1,-1,0)^T$，$\boldsymbol{q}_3 = \frac{1}{\sqrt{3}}(1,1,-1)^T$。
-  - 拼出正交矩阵 $Q = \begin{pmatrix}\frac{1}{\sqrt{6}}&\frac{1}{\sqrt{2}}&\frac{1}{\sqrt{3}}\\\frac{1}{\sqrt{6}}&-\frac{1}{\sqrt{2}}&\frac{1}{\sqrt{3}}\\\frac{2}{\sqrt{6}}&0&-\frac{1}{\sqrt{3}}\end{pmatrix}$，在 $\boldsymbol{x}=Q\boldsymbol{y}$ 下标准形为 **$f = 6y_1^2$**。
+- **第 1 问（直接展开方程硬解，零跳跃）**：
+  - 将 $A\boldsymbol{x}=\boldsymbol{0}$ 展开成方程组：
+    $$\begin{cases} x_2 + ax_3 = 0, \\ x_1 + x_3 = 0 \end{cases} \implies \begin{cases} x_1 = -x_3, \\ x_2 = -ax_3. \end{cases}$$
+    令 $x_3 = 1$，得到基础解系 $\boldsymbol{\xi} = (-1, -a, 1)^T$。
+  - 将 $B^T\boldsymbol{x}=\boldsymbol{0}$（其中 $B^T = \begin{pmatrix} 1 & 1 & b \\ 1 & 1 & 2 \end{pmatrix}$）展开成方程组：
+    $$\begin{cases} x_1 + x_2 + bx_3 = 0, \\ x_1 + x_2 + 2x_3 = 0. \end{cases}$$
+  - 由“$A\boldsymbol{x}=\boldsymbol{0}$ 的解均是 $B^T\boldsymbol{x}=\boldsymbol{0}$ 的解”：
+    1. 把 $\boldsymbol{\xi} = (-1, -a, 1)^T$ 代入第 $2$ 个方程，得 $-1 - a + 2 = 0 \implies$ **$a = 1$**；
+    2. 两方程相减得 $(b - 2)x_3 = 0$。因 $\boldsymbol{\xi}$ 中 $x_3 = 1 \ne 0$，故必有 **$b = 2$**（此时 $B^T\boldsymbol{x}=\boldsymbol{0}$ 两个方程完全相同，只剩 $x_1+x_2+2x_3=0$，有 $2$ 个自由变量，解比 $A\boldsymbol{x}=\boldsymbol{0}$ 多，满足“不同解”）。
+- **第 2 问（对称矩阵求特征值与正交化）**：
+  1. **算出矩阵 $BA$**：代入 $a=1, b=2$，得
+     $$BA = \begin{pmatrix}1&1\\1&1\\2&2\end{pmatrix}\begin{pmatrix}0&1&1\\1&0&1\end{pmatrix} = \begin{pmatrix}1&1&2\\1&1&2\\2&2&4\end{pmatrix}.$$
+     注意 $BA$ **恰好是对称矩阵**（无需再手动对称化），记作 $M = BA$。
+  2. **求特征值**：观察 $M$ 第 $1, 2$ 行相同、第 $3$ 行是第 $1$ 行的 $2$ 倍，故 $r(M) = 1$，必有 $3 - 1 = 2$ 个零特征值；再由特征值之和等于迹 $\operatorname{tr}(M) = 1+1+4 = 6$，立即得特征值 $\lambda_1 = 6,\ \lambda_2 = \lambda_3 = 0$（亦可直接算 $|\lambda E - M| = \lambda^2(\lambda - 6) = 0$）。
+  3. **求特征向量并正交单位化**：
+     - 当 $\lambda_1 = 6$ 时：$M$ 每列均为 $(1,1,2)^T$ 的倍数，试取 $\boldsymbol{\alpha}_1 = (1, 1, 2)^T$（验证 $M\boldsymbol{\alpha}_1 = 6\boldsymbol{\alpha}_1$），单位化得 $\boldsymbol{q}_1 = \frac{1}{\sqrt{6}}(1, 1, 2)^T$。
+     - 当 $\lambda_2 = \lambda_3 = 0$ 时：解 $M\boldsymbol{x} = \boldsymbol{0}$，即解单个方程 $x_1 + x_2 + 2x_3 = 0$。直接构造两个**互相正交**的解：
+       - 先取 $x_3 = 0, x_1 = 1 \implies x_2 = -1$，得 $\boldsymbol{\alpha}_2 = (1, -1, 0)^T$；
+       - 再取与 $\boldsymbol{\alpha}_2$ 正交的解（满足 $x_1 - x_2 = 0$，即 $x_1 = x_2$），代回 $x_1+x_2+2x_3=0$ 得 $x_3 = -x_1$，令 $x_1=1$ 得 $\boldsymbol{\alpha}_3 = (1, 1, -1)^T$。
+       分别单位化得 $\boldsymbol{q}_2 = \frac{1}{\sqrt{2}}(1, -1, 0)^T$，$\boldsymbol{q}_3 = \frac{1}{\sqrt{3}}(1, 1, -1)^T$。
+  4. **拼出正交矩阵与标准形**：
+     $$Q = (\boldsymbol{q}_1, \boldsymbol{q}_2, \boldsymbol{q}_3) = \begin{pmatrix}\frac{1}{\sqrt{6}}&\frac{1}{\sqrt{2}}&\frac{1}{\sqrt{3}}\\\frac{1}{\sqrt{6}}&-\frac{1}{\sqrt{2}}&\frac{1}{\sqrt{3}}\\\frac{2}{\sqrt{6}}&0&-\frac{1}{\sqrt{3}}\end{pmatrix},$$
+     在正交变换 $\boldsymbol{x} = Q\boldsymbol{y}$ 下，标准形为 **$f = 6y_1^2$**。
 
 </details>
 
