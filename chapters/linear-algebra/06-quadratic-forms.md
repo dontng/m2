@@ -20,7 +20,7 @@
 
 ### 01 · 2026年
 
-> *规范形与惯性指数填空。规范形为 $y_1^2$ 说明正惯性指数为 1，负惯性指数为 0，即矩阵半正定且秩为 1。由所有 2 阶子式为 0 列方程定 $a, b$。*
+> *规范形与惯性指数填空。规范形为 $y_1^2$ 说明正惯性指数为 1，负惯性指数为 0，即矩阵半正定且秩为 1。由两行成比例列方程定 $a, b$。*
 
 <img src="../bank/2026/q16.png?v=acba6d6de546" alt="01 (2026)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
@@ -62,13 +62,33 @@ $$a + b = 1 + 1 = 2.$$
 **结论速览**：（1）$a = 4,\ k > 0$；（2）$k = 3$，$Q = \begin{pmatrix} \frac{1}{\sqrt{3}} & -\frac{1}{\sqrt{2}} & \frac{1}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & 0 & -\frac{2}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{6}} \end{pmatrix}$（各列可独立取负号，但列次序须与 $k, 6, 0$ 一一对应）。
 
 - **（1）求 $a$ 的值及 $k$ 的取值范围**：
-  两实对称矩阵合同的充要条件是**正、负惯性指数分别相等**（特别地，秩相等）。
-  1. **由 $|A|=0$ 定 $a$**：因 $B=\operatorname{diag}(k,6,0)$ 不可逆，故 $|A|=0$：
-     $$|A| = \begin{vmatrix} 4 & 1 & -2 \\ 1 & 1 & 1 \\ -2 & 1 & a \end{vmatrix} = 4(a-1) - (a+2) - 2(1+2) = 3a - 12 = 0 \implies a = 4.$$
-  2. **由惯性指数定 $k$ 的范围**：当 $a=4$ 时，$A$ 的一阶、二阶顺序主子式分别为
-     $$\Delta_1 = 4 > 0, \qquad \Delta_2 = \begin{vmatrix} 4 & 1 \\ 1 & 1 \end{vmatrix} = 3 > 0,$$
-     而 $|A|=0$，故 $A$ 的秩为 $2$ 且正惯性指数为 $2$、负惯性指数为 $0$（亦可通过特征值验证：$\lambda=3,6,0$）。
-     因此 $B=\operatorname{diag}(k,6,0)$ 也必须恰有 $2$ 个正特征值与 $1$ 个零特征值，故 $k > 0$。
+  两实对称矩阵合同的充要条件是**正、负惯性指数分别相等**（特别地，秩相等）。下面提供三种**无需顺序主子式**的低计算量解法：
+
+  - **方法一：配方法（推荐，无需算行列式，一步同时定出 $a$ 与 $k$）**
+    写出 $A$ 对应的二次型（优先对系数为 $1$ 的 $x_2^2$ 配方，避免分数）：
+    $$\begin{aligned}
+    f(x_1, x_2, x_3) &= 4x_1^2 + x_2^2 + ax_3^2 + 2x_1x_2 - 4x_1x_3 + 2x_2x_3 \\
+    &= (x_2^2 + 2x_1x_2 + 2x_2x_3) + 4x_1^2 - 4x_1x_3 + ax_3^2 \\
+    &= (x_1 + x_2 + x_3)^2 - (x_1 + x_3)^2 + 4x_1^2 - 4x_1x_3 + ax_3^2 \\
+    &= (x_1 + x_2 + x_3)^2 + 3x_1^2 - 6x_1x_3 + (a - 1)x_3^2 \\
+    &= (x_1 + x_2 + x_3)^2 + 3(x_1 - x_3)^2 + (a - 4)x_3^2.
+    \end{aligned}$$
+    作可逆线性变换 $y_1 = x_1 + x_2 + x_3,\ y_2 = x_1 - x_3,\ y_3 = x_3$（由下往上可唯一反解出 $x_3, x_1, x_2$），得
+    $$f = y_1^2 + 3y_2^2 + (a - 4)y_3^2, \qquad \text{即 } A \simeq \operatorname{diag}(1,\ 3,\ a - 4).$$
+    因为 $A \simeq \operatorname{diag}(1, 3, a-4)$ 的正惯性指数至少为 $2$，所以 $r(A) \ge 2$；又 $B = \operatorname{diag}(k, 6, 0)$ 至少有一个零对角元，故 $r(B) \le 2$。由合同矩阵秩相等，必有 $r(A) = r(B) = 2$：
+    - 由 $r(A) = 2$ 得 $a - 4 = 0 \implies a = 4$，此时 $A$ 的正惯性指数 $p = 2$、负惯性指数 $q = 0$；
+    - 由 $B$ 的正惯性指数也为 $2$，得 $k > 0$。
+
+  - **方法二：初等合同变换法（成对做行、列初等变换，零记忆负担）**
+    将 $A$ 通过成对的初等行、列变换化为对角阵（先把 $(2,2)$ 元的 $1$ 换到左上角）：
+    $$A = \begin{pmatrix} 4 & 1 & -2 \\ 1 & 1 & 1 \\ -2 & 1 & a \end{pmatrix} \xrightarrow[\substack{r_1 \leftrightarrow r_2 \\ c_1 \leftrightarrow c_2}]{} \begin{pmatrix} 1 & 1 & 1 \\ 1 & 4 & -2 \\ 1 & -2 & a \end{pmatrix} \xrightarrow[\substack{r_2 - r_1,\ r_3 - r_1 \\ c_2 - c_1,\ c_3 - c_1}]{} \begin{pmatrix} 1 & 0 & 0 \\ 0 & 3 & -3 \\ 0 & -3 & a-1 \end{pmatrix} \xrightarrow[\substack{r_3 + r_2 \\ c_3 + c_2}]{} \begin{pmatrix} 1 & 0 & 0 \\ 0 & 3 & 0 \\ 0 & 0 & a-4 \end{pmatrix}.$$
+    同样立刻得到 $A \simeq \operatorname{diag}(1, 3, a - 4)$，与 $B = \operatorname{diag}(k, 6, 0)$ 比较秩与惯性指数，即得 $a = 4,\ k > 0$。
+
+  - **方法三：特征值法（与第（2）问直接衔接）**
+    先由 $r(A) = r(B) \le 2$ 得 $|A| = 0$（或对 $A$ 做初等行变换令第 3 行为零行），算得 $a = 4$；再求 $A$ 的特征多项式：
+    $$|\lambda E - A| = \begin{vmatrix} \lambda-4 & -1 & 2 \\ -1 & \lambda-1 & -1 \\ 2 & -1 & \lambda-4 \end{vmatrix} \xrightarrow{c_1 - c_3} (\lambda - 6)\begin{vmatrix} 1 & -1 & 2 \\ 0 & \lambda-1 & -1 \\ -1 & -1 & \lambda-4 \end{vmatrix} = \lambda(\lambda - 3)(\lambda - 6) = 0,$$
+    特征值为 $6, 3, 0$（$2$ 正 $0$ 负 $1$ 零），故 $B$ 也恰有 $2$ 个正特征值，即 $k > 0$。
+    （注：若用顺序主子式法也可由 $\Delta_1=4>0,\ \Delta_2=3>0,\ |A|=0$ 得 $p=2,q=0$，但前三种方法无需记忆子式符号规则，实战更稳。）
 - **（2）求 $k$ 及正交矩阵 $Q$ 使 $Q^TAQ = B$**：
   因为 $Q$ 是正交矩阵，$Q^TAQ = Q^{-1}AQ = B$，即 $A$ 与 $B$ 不仅合同而且**相似**，故迹相等：
   $$\operatorname{tr}(A) = 4 + 1 + 4 = 9 = \operatorname{tr}(B) = k + 6 + 0 \implies k = 3.$$
