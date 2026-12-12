@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 306" width="392" height="306" role="img" aria-labelledby="title">
+  <title id="title">导函数 y=f′(x) 的图形</title>
+  <g fill="none" stroke="#171717" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 196H375M51 273V26"/>
+    <path d="M70 255C75 232 86 216 95 196C108 167 123 139 139 139C153 139 163 170 176 196C190 224 202 275 213 275C231 275 242 196 256 196C272 196 288 253 301 293"/>
+  </g>
+  <g fill="#171717">
+    <path d="M369 193L377 196L369 199Z M48 30L51 22L54 30Z"/>
+    <g font-family="STIX Two Text, Cambria, Times New Roman, serif" font-size="28" font-style="italic">
+      <text x="20" y="24">y</text>
+      <text x="347" y="181">x</text>
+      <text x="161" y="72">y = f′(x)</text>
+    </g>
+  </g>
+</svg>
