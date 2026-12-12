@@ -4,11 +4,11 @@
 > - **[武忠祥风格审核与 `chapters/` 升级评估报告](CHAPTER_UPGRADE_PROPOSAL.md)**：全库 23 份 PDF（910 页）与 GPT 进度审核、高数/线代 7 组实景 Before/After 对比，以及决策菜单（方案 A / B / C）。
 > - **[武忠祥高数考研实战风格与解题军规手册](WU_STYLE_PLAYBOOK.md)**：武氏 6 大硬核特征、数二全模块第一眼路由表、`→ / ↛` 概念反例速查表、板书铁律与 4 模块解析模板。
 
-课程资料用于复习题型，也为 `chapters/` 真题解析提供方法参考。当前的视频字幕原稿保存在各课程的 `resource/`，Markdown 解析保存在 `note/`。
+课程资料用于复习题型，也为 `chapters/` 真题解析提供方法参考。清洗后的 DOCX 字幕保存在各课程的 `resource/`，Markdown 解析保存在 `note/`。
 
 - [十七堂课](17/README.md) · 数二专题 01–15、18，共 16 份。
 - [选填题](xt/README.md) · 选填 01–06，共 6 份。
-- [冲刺三套模拟卷](w3/note/README.md) · 三套讲解字幕齐全。
+- [冲刺三套模拟卷](w3/README.md) · 三套讲解字幕齐全。
 - [处理与复核规范](process/README.md) · 如何把课程内容用于真题，以及如何标注复现依据。
 
 既有 PDF 板书和逐课笔记见入库前的 Git 版本。[十七堂课板书与笔记](https://github.com/dontng/m2/tree/2f4b14e5613865650b4935f50a11194fbd620531/wu/17) · [选填题板书与笔记](https://github.com/dontng/m2/tree/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt)
