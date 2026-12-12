@@ -1,3 +1,11 @@
+/* 课件标题沿用字体自带的中英文和数字间距。 */
+.exam-header .exam-header-subject {
+  letter-spacing: normal;
+  font-kerning: normal;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
 /* 武忠祥课件题目版的题干、分问和选项对齐。 */
 .exam-container .question-stem.sub-stem,
 .exam-container .question-subjective-content p {
@@ -16,7 +24,6 @@
 @media screen and (max-width: 720px) {
   .toolbar { padding-inline: 16px; }
   .exam-container { margin: 0 auto; padding: 24px 16px; }
-  .exam-header-subject { letter-spacing: 0.08em; }
 
   .math-wide {
     display: inline-block;
