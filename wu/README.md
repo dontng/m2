@@ -6,9 +6,9 @@
 
 课程资料用于复习题型，也为 `chapters/` 真题解析提供方法参考。当前的视频字幕原稿保存在各课程的 `resource/`，Markdown 解析保存在 `note/`。
 
-- [十七堂课](17/README.md) · 专题 04–11，共 8 份。
-- [选填题](xt/README.md) · 选填 05–06，共 2 份。
-- [冲刺三套模拟卷](w3/note/README.md) · 等待字幕稿。
+- [十七堂课](17/README.md) · 专题 01–11，共 11 份。
+- [选填题](xt/README.md) · 选填 01–06，共 6 份。
+- [冲刺三套模拟卷](w3/note/README.md) · 三套讲解字幕齐全。
 - [处理与复核规范](process/README.md) · 如何把课程内容用于真题，以及如何标注复现依据。
 
 既有 PDF 板书和逐课笔记见入库前的 Git 版本。[十七堂课板书与笔记](https://github.com/dontng/m2/tree/2f4b14e5613865650b4935f50a11194fbd620531/wu/17) · [选填题板书与笔记](https://github.com/dontng/m2/tree/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt)
