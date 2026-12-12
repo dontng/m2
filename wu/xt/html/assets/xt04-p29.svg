@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" width="360" height="210" role="img" aria-labelledby="title">
+  <title id="title">函数由四段交替向上和向下的半圆组成</title>
+  <g fill="none" stroke="#171717" stroke-width="1.8" stroke-linecap="round">
+    <path d="M15 117H345M178 196V12"/>
+    <path d="M42 117a22.5 22.5 0 0 1 45 0a45 45 0 0 0 90 0a45 45 0 0 1 90 0a22.5 22.5 0 0 0 45 0"/>
+  </g>
+  <g fill="#171717">
+    <path d="M337 114L346 117L337 120Z M175 19L178 10L181 19Z"/>
+    <g font-family="STIX Two Text, Cambria, Times New Roman, serif" font-size="17">
+      <text x="166" y="15" font-style="italic">y</text>
+      <text x="333" y="134" font-style="italic">x</text>
+      <text x="32" y="133">−3</text>
+      <text x="69" y="133">−2</text>
+      <text x="124" y="133">−1</text>
+      <text x="164" y="132" font-style="italic">O</text>
+      <text x="218" y="133">1</text>
+      <text x="257" y="133">2</text>
+      <text x="312" y="133">3</text>
+    </g>
+  </g>
+</svg>
