@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 481 460" width="481" height="460" role="img" aria-label="半圆轨迹和变力方向">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 7" refX="9" refY="3.5" markerWidth="10" markerHeight="7" orient="auto">
+      <path d="M0 0 10 3.5 0 7Z"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="black" stroke-width="2.8" stroke-linecap="round">
+    <path d="M14 413h454M65 447V23" marker-end="none"/>
+    <path d="M443 413h25M65 48V23" marker-end="url(#arrow)"/>
+    <path d="M141 280A147 147 0 0 0 321 47" stroke-width="4"/>
+    <path d="M141 280l180-233" stroke-dasharray="67 8 4 8"/>
+    <path d="M65 413l172-105m0 0-94-143" marker-end="url(#arrow)"/>
+    <path d="M65 413l172-105" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="STIX Two Text, Times New Roman, serif" font-size="28" font-style="italic">
+    <text x="37" y="443">O</text><text x="443" y="441">x</text><text x="34" y="41">y</text>
+    <text x="134" y="153" font-size="32" font-weight="bold">F</text>
+    <text x="283" y="39">B(3,4)</text>
+    <text transform="translate(132 330) rotate(-90)">A(1,2)</text>
+    <text x="244" y="341">P(x,y)</text><text x="151" y="389">r</text>
+  </g>
+</svg>

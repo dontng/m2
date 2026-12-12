@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 703 157" width="703" height="157" role="img" aria-label="细杆与质点的位置">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 6" refX="9" refY="3" markerWidth="8" markerHeight="4" orient="auto-start-reverse">
+      <path d="M0 0 10 3 0 6Z"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="black" stroke-width="3">
+    <path d="M9 119 693 116" marker-end="url(#arrow)"/>
+    <path d="M71 15v103m291-104v103m217-104v103"/>
+    <path d="M73 68h120m37 0h130m4 0h90m46 0h77" marker-start="none"/>
+    <path d="M193 68H73m157 0h130m96 0h-92m136 0h77" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="STIX Two Text, Times New Roman, serif" font-style="italic" font-size="31" text-anchor="middle">
+    <text x="211" y="78">l</text><text x="476" y="77">a</text>
+    <text x="363" y="149">O</text><text x="581" y="141">m</text><text x="677" y="149">x</text>
+  </g>
+</svg>

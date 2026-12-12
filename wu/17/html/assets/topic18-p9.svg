@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 465 448" width="465" height="448" role="img" aria-label="容器母线的两段圆弧">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 6" refX="9" refY="3" markerWidth="13" markerHeight="7" orient="auto">
+      <path d="M0 0 10 3 0 6Z"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="black">
+    <path d="M8 295H454m-286 142V9" stroke-width="1.6"/>
+    <path d="M425 295h29M168 37V9" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <path d="M81.4 245 A100 100 0 1 1 254.6 245 M254.6 245 A100 100 0 1 1 81.4 245" stroke-width="3.2"/>
+    <path d="M81.4 245 A100 100 0 0 1 254.6 245 M81.4 245 A100 100 0 0 0 254.6 245" stroke-width="2.7" stroke-dasharray="15 8"/>
+    <path d="M169 245h85" stroke-width="1.7" stroke-dasharray="12 6"/>
+    <path d="M162 196h12m-12-99h12m-12 297h12m94-106v13m-132-58h25" stroke-width="1.5"/>
+  </g>
+  <g font-family="STIX Two Text, Times New Roman, serif" font-size="29">
+    <text x="143" y="94">2</text><text x="143" y="189">1</text>
+    <text x="141" y="234">1</text><text x="141" y="271">2</text>
+    <text x="124" y="424">−1</text><text x="273" y="330">1</text>
+    <text x="140" y="325" font-style="italic">O</text>
+    <text x="431" y="326" font-style="italic">x</text><text x="138" y="27" font-style="italic">y</text>
+    <text x="264" y="155" font-style="italic">x²+y²=2y</text>
+    <text x="243" y="387" font-style="italic">x²+y²=1</text>
+  </g>
+</svg>

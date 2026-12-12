@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 429" width="420" height="429" role="img" aria-label="井、抓斗和缆绳">
+  <defs>
+    <pattern id="earth" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+      <path d="M0 0V8" stroke="black" stroke-width="3"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 7" refX="9" refY="3.5" markerWidth="10" markerHeight="6" orient="auto">
+      <path d="M0 0 10 3.5 0 7Z"/>
+    </marker>
+  </defs>
+  <path d="M9 110H142V410H250V110H298V121H266V424H128V121H9Z" fill="url(#earth)"/>
+  <g fill="none" stroke="black" stroke-width="2.7" stroke-linejoin="round">
+    <path d="M9 110h133v300h108V110h48"/>
+    <ellipse cx="60" cy="44" rx="43" ry="35"/><ellipse cx="168" cy="31" rx="28" ry="21"/>
+    <path d="M59 9h111c16 0 25 10 25 23v241M51 110l9-66 10 66m50 0 48-79-26 79"/>
+    <path d="M170 295l11-23h26l11 23Z"/>
+    <path d="M180 295v42m11-42v42m10-42v42m10-42v42" stroke-dasharray="9 7"/>
+    <path d="M293 411h80m-45 0 2-387" marker-end="none"/>
+    <path d="M328 411 330 24" marker-end="url(#arrow)"/>
+  </g>
+  <g>
+    <circle cx="329" cy="110" r="4"/><circle cx="328" cy="274" r="3.5"/><circle cx="328" cy="293" r="3.5"/>
+  </g>
+  <g font-family="STIX Two Text, Times New Roman, serif" font-size="22">
+    <text x="342" y="38" font-style="italic">x</text>
+    <text x="343" y="117">30</text>
+    <text x="342" y="278" font-style="italic">x+dx</text>
+    <text x="342" y="301" font-style="italic">x</text>
+    <text x="337" y="404" font-style="italic">O</text>
+  </g>
+</svg>
