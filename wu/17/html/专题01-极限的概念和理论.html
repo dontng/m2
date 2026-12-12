@@ -6,16 +6,10 @@
   <title>专题01 极限的概念和理论｜武忠祥十七堂课</title>
   <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
   <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <link rel="stylesheet" href="../../assets/questions.css">
   <style>
     :root {
       --footer-text: '专题01 极限的概念和理论';
-    }
-    @media screen and (max-width: 720px) {
-      .toolbar { padding-inline: 16px; }
-      .exam-container { margin: 0 auto; padding: 24px 16px; }
-      .exam-header-subject { letter-spacing: 0.08em; }
-      .options { margin-left: 1em; }
-      .options-1col .option { white-space: normal; }
     }
   </style>
   <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
@@ -57,10 +51,10 @@
         </li>
         <li class="question question-objective" id="example-3" data-source-page="22">
           <p class="question-stem"><span class="question-num">【例3】</span>设有以下四个命题：</p>
-          <p class="question-stem sub-stem">① 若 <span class="math-source">$\lim_{x\to+\infty}f(x)=a$</span>，且 <span class="math-source">$\lim_{n\to\infty}x_n=+\infty$</span>，则 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>；</p>
-          <p class="question-stem sub-stem">② 若 <span class="math-source">$\lim_{n\to\infty}x_n=+\infty$</span>，且 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>，则 <span class="math-source">$\lim_{x\to+\infty}f(x)=a$</span>；</p>
-          <p class="question-stem sub-stem">③ 若 <span class="math-source">$\lim_{x\to x_0}f(x)=a$</span>，且 <span class="math-source">$\lim_{n\to\infty}x_n=x_0$</span>，则 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>；</p>
-          <p class="question-stem sub-stem">④ 若 <span class="math-source">$\lim_{n\to\infty}x_n=x_0$</span>，且 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>，则 <span class="math-source">$\lim_{x\to x_0}f(x)=a$</span>。</p>
+          <p class="question-stem sub-stem sub-item">① 若 <span class="math-source">$\lim_{x\to+\infty}f(x)=a$</span>，且 <span class="math-source">$\lim_{n\to\infty}x_n=+\infty$</span>，则 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>；</p>
+          <p class="question-stem sub-stem sub-item">② 若 <span class="math-source">$\lim_{n\to\infty}x_n=+\infty$</span>，且 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>，则 <span class="math-source">$\lim_{x\to+\infty}f(x)=a$</span>；</p>
+          <p class="question-stem sub-stem sub-item">③ 若 <span class="math-source">$\lim_{x\to x_0}f(x)=a$</span>，且 <span class="math-source">$\lim_{n\to\infty}x_n=x_0$</span>，则 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>；</p>
+          <p class="question-stem sub-stem sub-item">④ 若 <span class="math-source">$\lim_{n\to\infty}x_n=x_0$</span>，且 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>，则 <span class="math-source">$\lim_{x\to x_0}f(x)=a$</span>。</p>
           <p class="question-stem sub-stem">其中真命题的个数为（　）。</p>
           <ul class="options options-4col" data-layout="4col" aria-label="选项">
             <li class="option"><span class="option-label">(A)</span><span class="option-text">0</span></li>
@@ -71,10 +65,10 @@
         </li>
         <li class="question question-objective" id="example-4" data-source-page="26">
           <p class="question-stem"><span class="question-num">【例4】</span>给出以下 4 个命题：</p>
-          <p class="question-stem sub-stem">① 若 <span class="math-source">$\lim_{x\to 0}f(x)=a$</span>，且 <span class="math-source">$\lim_{x\to 0}g(x)=0$</span>，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=a$</span>；</p>
-          <p class="question-stem sub-stem">② 若 <span class="math-source">$\lim_{x\to 0}f(x)=a$</span>，且 <span class="math-source">$\lim_{x\to 0}\frac{g(x)}{\sin x}=1$</span>，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=a$</span>；</p>
-          <p class="question-stem sub-stem">③ 若 <span class="math-source">$\lim_{x\to 0}f(x)=a$</span>，且极限 <span class="math-source">$\lim_{x\to 0}\frac{g(x)}{\sin x}$</span> 存在，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=a$</span>；</p>
-          <p class="question-stem sub-stem">④ 若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x=0$</span> 处连续，且 <span class="math-source">$\lim_{x\to 0}g(x)=0$</span>，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=f(0)$</span>。</p>
+          <p class="question-stem sub-stem sub-item">① 若 <span class="math-source">$\lim_{x\to 0}f(x)=a$</span>，且 <span class="math-source">$\lim_{x\to 0}g(x)=0$</span>，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=a$</span>；</p>
+          <p class="question-stem sub-stem sub-item">② 若 <span class="math-source">$\lim_{x\to 0}f(x)=a$</span>，且 <span class="math-source">$\lim_{x\to 0}\frac{g(x)}{\sin x}=1$</span>，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=a$</span>；</p>
+          <p class="question-stem sub-stem sub-item">③ 若 <span class="math-source">$\lim_{x\to 0}f(x)=a$</span>，且极限 <span class="math-source">$\lim_{x\to 0}\frac{g(x)}{\sin x}$</span> 存在，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=a$</span>；</p>
+          <p class="question-stem sub-stem sub-item">④ 若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x=0$</span> 处连续，且 <span class="math-source">$\lim_{x\to 0}g(x)=0$</span>，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=f(0)$</span>。</p>
           <p class="question-stem sub-stem">其中真命题个数为（　）。</p>
           <ul class="options options-4col" data-layout="4col" aria-label="选项">
             <li class="option"><span class="option-label">(A)</span><span class="option-text">0</span></li>
@@ -85,10 +79,10 @@
         </li>
         <li class="question question-objective" id="example-equivalence" data-source-page="28">
           <p class="question-stem"><span class="question-num">【例】</span>给出以下 4 个命题：</p>
-          <p class="question-stem sub-stem">① 当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin x^2\sim x^2$</span>；</p>
-          <p class="question-stem sub-stem">② 若 <span class="math-source">$\lim_{x\to 0}\varphi(x)=0$</span>，则当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin\varphi(x)\sim\varphi(x)$</span>；</p>
-          <p class="question-stem sub-stem">③ 当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin[x-\ln(1+x)]\sim x-\ln(1+x)$</span>；</p>
-          <p class="question-stem sub-stem">④ 当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin\!\left(x\sin\frac{1}{x}\right)\sim x\sin\frac{1}{x}$</span>；</p>
+          <p class="question-stem sub-stem sub-item">① 当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin x^2\sim x^2$</span>；</p>
+          <p class="question-stem sub-stem sub-item">② 若 <span class="math-source">$\lim_{x\to 0}\varphi(x)=0$</span>，则当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin\varphi(x)\sim\varphi(x)$</span>；</p>
+          <p class="question-stem sub-stem sub-item">③ 当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin[x-\ln(1+x)]\sim x-\ln(1+x)$</span>；</p>
+          <p class="question-stem sub-stem sub-item">④ 当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin\!\left(x\sin\frac{1}{x}\right)\sim x\sin\frac{1}{x}$</span>；</p>
           <p class="question-stem sub-stem">其中真命题的个数为（　）。</p>
           <ul class="options options-4col" data-layout="4col" aria-label="选项">
             <li class="option"><span class="option-label">(A)</span><span class="option-text">0</span></li>

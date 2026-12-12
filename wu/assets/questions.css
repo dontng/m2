@@ -1,0 +1,27 @@
+/* 武忠祥课件题目版的题干、分问和选项对齐。 */
+.exam-container .question-stem.sub-stem,
+.exam-container .question-subjective-content p {
+  text-indent: 0;
+}
+
+.exam-container .question .sub-item,
+.exam-container .options {
+  margin-inline-start: 1em;
+}
+
+.exam-container .options-1col .option {
+  white-space: normal;
+}
+
+@media screen and (max-width: 720px) {
+  .toolbar { padding-inline: 16px; }
+  .exam-container { margin: 0 auto; padding: 24px 16px; }
+  .exam-header-subject { letter-spacing: 0.08em; }
+
+  .math-wide {
+    display: inline-block;
+    max-width: calc(100% - 2em);
+    overflow-x: auto;
+    vertical-align: middle;
+  }
+}

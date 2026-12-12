@@ -6,17 +6,10 @@
   <title>2027高数模考03｜武忠祥高等数学冲刺三套卷</title>
   <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
   <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <link rel="stylesheet" href="../../assets/questions.css">
   <style>
     :root {
       --footer-text: '2027高数模考03';
-    }
-    @media screen and (max-width: 720px) {
-      .toolbar { padding-inline: 16px; }
-      .exam-container { margin: 0 auto; padding: 24px 16px; }
-      .exam-header-subject { letter-spacing: 0.08em; }
-      .options { margin-left: 1em; }
-      .options-1col .option { white-space: normal; }
-      .math-wide { display: inline-block; max-width: calc(100% - 2em); overflow-x: auto; vertical-align: middle; text-indent: 0; }
     }
   </style>
   <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
@@ -49,10 +42,10 @@
         </li>
         <li class="question question-objective" id="q02" data-source-page="1">
           <p class="question-stem"><span class="question-num">【2】</span>已知在 <span class="math-source">$(-\infty,+\infty)$</span> 上恒有 <span class="math-source">$f(x)&lt;g(x)$</span>，给出下列 4 个命题：</p>
-          <p class="question-stem sub-stem">（1）若 <span class="math-source">$\lim_{x\to x_0}f(x)$</span> 和 <span class="math-source">$\lim_{x\to x_0}g(x)$</span> 都存在，则 <span class="math-source">$\lim_{x\to x_0}f(x)&lt;\lim_{x\to x_0}g(x)$</span>。</p>
-          <p class="question-stem sub-stem">（2）若 <span class="math-source">$f(x)$</span> 和 <span class="math-source">$g(x)$</span> 在 <span class="math-source">$(-\infty,+\infty)$</span> 上可导，则在 <span class="math-source">$(-\infty,+\infty)$</span> 上 <span class="math-source">$f&#x27;(x)&lt;g&#x27;(x)$</span>。</p>
-          <p class="question-stem sub-stem">（3）若 <span class="math-source">$f(x)$</span> 和 <span class="math-source">$g(x)$</span> 在 <span class="math-source">$(-\infty,+\infty)$</span> 上连续，则 <span class="math-source">$\int_0^x f(t)\,\mathrm{d}t&lt;\int_0^x g(t)\,\mathrm{d}t$</span>。</p>
-          <p class="question-stem sub-stem">（4）若 <span class="math-source">$f(x)$</span> 和 <span class="math-source">$g(x)$</span> 在 <span class="math-source">$(-\infty,+\infty)$</span> 上连续，且 <span class="math-source">$x\ne y$</span>，则 <span class="math-source math-wide">$\frac{\int_x^y f(t)\,\mathrm{d}t}{y-x}&lt;\frac{\int_x^y g(t)\,\mathrm{d}t}{y-x}$</span>。</p>
+          <p class="question-stem sub-stem sub-item">（1）若 <span class="math-source">$\lim_{x\to x_0}f(x)$</span> 和 <span class="math-source">$\lim_{x\to x_0}g(x)$</span> 都存在，则 <span class="math-source">$\lim_{x\to x_0}f(x)&lt;\lim_{x\to x_0}g(x)$</span>。</p>
+          <p class="question-stem sub-stem sub-item">（2）若 <span class="math-source">$f(x)$</span> 和 <span class="math-source">$g(x)$</span> 在 <span class="math-source">$(-\infty,+\infty)$</span> 上可导，则在 <span class="math-source">$(-\infty,+\infty)$</span> 上 <span class="math-source">$f&#x27;(x)&lt;g&#x27;(x)$</span>。</p>
+          <p class="question-stem sub-stem sub-item">（3）若 <span class="math-source">$f(x)$</span> 和 <span class="math-source">$g(x)$</span> 在 <span class="math-source">$(-\infty,+\infty)$</span> 上连续，则 <span class="math-source">$\int_0^x f(t)\,\mathrm{d}t&lt;\int_0^x g(t)\,\mathrm{d}t$</span>。</p>
+          <p class="question-stem sub-stem sub-item">（4）若 <span class="math-source">$f(x)$</span> 和 <span class="math-source">$g(x)$</span> 在 <span class="math-source">$(-\infty,+\infty)$</span> 上连续，且 <span class="math-source">$x\ne y$</span>，则 <span class="math-source math-wide">$\frac{\int_x^y f(t)\,\mathrm{d}t}{y-x}&lt;\frac{\int_x^y g(t)\,\mathrm{d}t}{y-x}$</span>。</p>
           <p class="question-stem sub-stem">其中正确命题的个数为（　）。</p>
           <ul class="options options-2col" data-layout="2col" aria-label="2选项">
             <li class="option"><span class="option-label">(A)</span><span class="option-text">0</span></li>
@@ -117,10 +110,10 @@
         </li>
         <li class="question question-objective" id="q09" data-source-page="2">
           <p class="question-stem"><span class="question-num">【9】</span>设 <span class="math-source">$f(x,y)=\begin{cases}xy,&amp;xy\ne0,\\1,&amp;xy=0.\end{cases}$</span>，则下列命题成立的个数为（　）。</p>
-          <p class="question-stem sub-stem">① <span class="math-source">$f(x,y)$</span> 在 <span class="math-source">$(0,0)$</span> 点两个偏导数都存在；</p>
-          <p class="question-stem sub-stem">② <span class="math-source">$\lim_{x\to0}f&#x27;_x(x,0)=f&#x27;_x(0,0)$</span>，且 <span class="math-source">$\lim_{y\to0}f&#x27;_y(0,y)=f&#x27;_y(0,0)$</span>；</p>
-          <p class="question-stem sub-stem">③ <span class="math-source">$f(x,y)$</span> 在 <span class="math-source">$(0,0)$</span> 点两个偏导数都连续；</p>
-          <p class="question-stem sub-stem">④ <span class="math-source">$f(x,y)$</span> 在 <span class="math-source">$(0,0)$</span> 点可微。</p>
+          <p class="question-stem sub-stem sub-item">① <span class="math-source">$f(x,y)$</span> 在 <span class="math-source">$(0,0)$</span> 点两个偏导数都存在；</p>
+          <p class="question-stem sub-stem sub-item">② <span class="math-source">$\lim_{x\to0}f&#x27;_x(x,0)=f&#x27;_x(0,0)$</span>，且 <span class="math-source">$\lim_{y\to0}f&#x27;_y(0,y)=f&#x27;_y(0,0)$</span>；</p>
+          <p class="question-stem sub-stem sub-item">③ <span class="math-source">$f(x,y)$</span> 在 <span class="math-source">$(0,0)$</span> 点两个偏导数都连续；</p>
+          <p class="question-stem sub-stem sub-item">④ <span class="math-source">$f(x,y)$</span> 在 <span class="math-source">$(0,0)$</span> 点可微。</p>
           <ul class="options options-4col" data-layout="4col" aria-label="9选项">
             <li class="option"><span class="option-label">(A)</span><span class="option-text">1</span></li>
             <li class="option"><span class="option-label">(B)</span><span class="option-text">2</span></li>
@@ -187,17 +180,17 @@
         <li class="question question-subjective" id="q20" data-source-page="4">
           <div class="question-subjective-content">
             <p><span class="question-num">【20】</span>（本题满分 12 分）设 <span class="math-source">$f(x)$</span> 有连续一阶导数，且 <span class="math-source">$(xy-yf(x))\,\mathrm{d}x+(f(x)+y^2)\,\mathrm{d}y=\mathrm{d}u(x,y)$</span>，<span class="math-source">$f(0)=-1$</span>，<span class="math-source">$u(0,0)=0$</span>。</p>
-            <p>（1）求函数 <span class="math-source">$f(x)$</span> 及 <span class="math-source">$u(x,y)$</span>；</p>
-            <p>（2）求函数 <span class="math-source">$u(x,y)$</span> 在条件 <span class="math-source">$x^2+y^2=2$</span> 下的最小值和最大值。</p>
+            <p class="sub-item">（1）求函数 <span class="math-source">$f(x)$</span> 及 <span class="math-source">$u(x,y)$</span>；</p>
+            <p class="sub-item">（2）求函数 <span class="math-source">$u(x,y)$</span> 在条件 <span class="math-source">$x^2+y^2=2$</span> 下的最小值和最大值。</p>
           </div>
           <div class="answer-space"></div>
         </li>
         <li class="question question-subjective" id="q21" data-source-page="4">
           <div class="question-subjective-content">
             <p><span class="question-num">【21】</span>（本题满分 12 分）设 <span class="math-source">$f(x)=\int_{-1}^1|x-t|e^{-t^2}\,\mathrm{d}t-\frac12(1+e^{-1})$</span>，</p>
-            <p>（1）求 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$[-1,1]$</span> 上的极值；</p>
-            <p>（2）确定曲线 <span class="math-source">$y=f(x)$</span> 在 <span class="math-source">$[-1,1]$</span> 上的凹凸性；</p>
-            <p>（3）确定函数 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$[-1,1]$</span> 上零点的个数。</p>
+            <p class="sub-item">（1）求 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$[-1,1]$</span> 上的极值；</p>
+            <p class="sub-item">（2）确定曲线 <span class="math-source">$y=f(x)$</span> 在 <span class="math-source">$[-1,1]$</span> 上的凹凸性；</p>
+            <p class="sub-item">（3）确定函数 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$[-1,1]$</span> 上零点的个数。</p>
           </div>
           <div class="answer-space"></div>
         </li>
@@ -205,8 +198,8 @@
           <div class="question-subjective-content">
             <p><span class="question-num">【22】</span>（本题满分 12 分）设 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$[a,b]$</span> 上有连续的二阶导数，<span class="math-source math-wide">$\lim_{x\to a^+}\frac{f(x)}{x-a}=\lim_{x\to b^-}\frac{f(x)}{x-b}=\int_a^b e^{f(x)}\,\mathrm{d}x$</span>。</p>
             <p>试证：</p>
-            <p>（Ⅰ）方程 <span class="math-source">$f&#x27;(x)=0$</span> 在 <span class="math-source">$(a,b)$</span> 内至少有两个实根；</p>
-            <p>（Ⅱ）存在 <span class="math-source">$\alpha,\beta,\xi\in(0,1)$</span>，且 <span class="math-source">$\alpha&lt;\xi&lt;\beta$</span>，使</p>
+            <p class="sub-item">（Ⅰ）方程 <span class="math-source">$f&#x27;(x)=0$</span> 在 <span class="math-source">$(a,b)$</span> 内至少有两个实根；</p>
+            <p class="sub-item">（Ⅱ）存在 <span class="math-source">$\alpha,\beta,\xi\in(0,1)$</span>，且 <span class="math-source">$\alpha&lt;\xi&lt;\beta$</span>，使</p>
             <p><span class="math-source math-wide">$\int_\alpha^\beta f(x)\,\mathrm{d}x=(\beta-\alpha)\frac{f(\alpha)+f(\beta)}2+\frac16(\beta-\alpha)^3 f&#x27;&#x27;(\xi)$</span>。</p>
           </div>
           <div class="answer-space"></div>

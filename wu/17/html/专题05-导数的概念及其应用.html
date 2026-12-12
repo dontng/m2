@@ -6,17 +6,10 @@
   <title>专题05 导数的概念及其应用｜武忠祥高等数学十七堂课</title>
   <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
   <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <link rel="stylesheet" href="../../assets/questions.css">
   <style>
     :root {
       --footer-text: '专题05 导数的概念及其应用';
-    }
-    @media screen and (max-width: 720px) {
-      .toolbar { padding-inline: 16px; }
-      .exam-container { margin: 0 auto; padding: 24px 16px; }
-      .exam-header-subject { letter-spacing: 0.08em; }
-      .options { margin-left: 1em; }
-      .options-1col .option { white-space: normal; }
-      .math-wide { display: inline-block; max-width: calc(100% - 2em); overflow-x: auto; vertical-align: middle; text-indent: 0; }
     }
   </style>
   <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
@@ -98,8 +91,8 @@
         <li class="question question-subjective" id="q09" data-source-page="17">
           <div class="question-subjective-content">
             <p><span class="question-num">【利用导数定义求导数·例3】</span>设函数 <span class="math-source">$\varphi(x)=\int_0^{\sin x} f(tx^2)\,\mathrm{d}t$</span>，其中 <span class="math-source">$f(x)$</span> 是连续函数，且 <span class="math-source">$f(0)=2$</span>。</p>
-            <p>（1）求 <span class="math-source">$\varphi&#x27;(x)$</span>；</p>
-            <p>（2）讨论 <span class="math-source">$\varphi&#x27;(x)$</span> 的连续性。</p>
+            <p class="sub-item">（1）求 <span class="math-source">$\varphi&#x27;(x)$</span>；</p>
+            <p class="sub-item">（2）讨论 <span class="math-source">$\varphi&#x27;(x)$</span> 的连续性。</p>
           </div>
           <div class="answer-space"></div>
         </li>
@@ -135,10 +128,10 @@
         </li>
         <li class="question question-objective" id="q14" data-source-page="24">
           <p class="question-stem"><span class="question-num">【判断可导性·例4】</span>设有命题：</p>
-          <p class="question-stem sub-stem">（1）若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处可导，则 <span class="math-source">$|f(x)|$</span> 在 <span class="math-source">$x_0$</span> 处可导；</p>
-          <p class="question-stem sub-stem">（2）若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处连续，且 <span class="math-source">$|f(x)|$</span> 在 <span class="math-source">$x_0$</span> 处可导，则 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处可导；</p>
-          <p class="question-stem sub-stem">（3）若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处的左、右导数都存在，则 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处连续；</p>
-          <p class="question-stem sub-stem">（4）若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处导函数的极限 <span class="math-source">$\lim_{x\to x_0}f&#x27;(x)$</span> 存在，则 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处连续。</p>
+          <p class="question-stem sub-stem sub-item">（1）若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处可导，则 <span class="math-source">$|f(x)|$</span> 在 <span class="math-source">$x_0$</span> 处可导；</p>
+          <p class="question-stem sub-stem sub-item">（2）若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处连续，且 <span class="math-source">$|f(x)|$</span> 在 <span class="math-source">$x_0$</span> 处可导，则 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处可导；</p>
+          <p class="question-stem sub-stem sub-item">（3）若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处的左、右导数都存在，则 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处连续；</p>
+          <p class="question-stem sub-stem sub-item">（4）若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处导函数的极限 <span class="math-source">$\lim_{x\to x_0}f&#x27;(x)$</span> 存在，则 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x_0$</span> 处连续。</p>
           <p class="question-stem sub-stem">则上述命题中正确的个数为（　）。</p>
           <ul class="options options-4col" data-layout="4col" aria-label="判断可导性·例4选项">
             <li class="option"><span class="option-label">(A)</span><span class="option-text">0</span></li>

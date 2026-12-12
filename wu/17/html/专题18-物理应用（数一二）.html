@@ -6,17 +6,10 @@
   <title>专题18 物理应用（数一二）｜武忠祥高等数学十七堂课</title>
   <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
   <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <link rel="stylesheet" href="../../assets/questions.css">
   <style>
     :root {
       --footer-text: '专题18 物理应用（数一二）';
-    }
-    @media screen and (max-width: 720px) {
-      .toolbar { padding-inline: 16px; }
-      .exam-container { margin: 0 auto; padding: 24px 16px; }
-      .exam-header-subject { letter-spacing: 0.08em; }
-      .options { margin-left: 1em; }
-      .options-1col .option { white-space: normal; }
-      .math-wide { display: inline-block; max-width: calc(100% - 2em); overflow-x: auto; vertical-align: middle; text-indent: 0; }
     }
     .question-figure img { max-height: 224px; }
     @media print { .question-figure img { max-height: 45mm; } }
@@ -67,16 +60,16 @@
         <li class="question question-subjective" id="q05" data-source-page="7">
           <div class="question-subjective-content">
             <p><span class="question-num">【定积分的物理应用·例5】</span>（2003 年数一）某建筑工程打地基时，需用汽锤将桩打进土层。汽锤每次击打，都将克服土层对桩的阻力而作功。设土层对桩的阻力的大小与桩被打进地下的深度成正比（比例系数为 <span class="math-source">$k$</span>，<span class="math-source">$k&gt;0$</span>）。汽锤第一次击打将桩打进地下 <span class="math-source">$a\,\mathrm{m}$</span>。根据设计方案，要求汽锤每次击打桩时所作的功与前一次击打时所作的功之比为常数 <span class="math-source">$r\;(0&lt;r&lt;1)$</span>。</p>
-            <p>（1）汽锤击打桩 3 次后，可将桩打进地下多深？</p>
-            <p>（2）若击打次数不限，汽锤至多能将桩打进地下多深？</p>
+            <p class="sub-item">（1）汽锤击打桩 3 次后，可将桩打进地下多深？</p>
+            <p class="sub-item">（2）若击打次数不限，汽锤至多能将桩打进地下多深？</p>
           </div>
           <div class="answer-space"></div>
         </li>
         <li class="question question-subjective" id="q06" data-source-page="9">
           <div class="question-subjective-content">
             <p><span class="question-num">【定积分的物理应用·例6】</span>（2011 年数二）一容器的内侧是由图中曲线绕 <span class="math-source">$y$</span> 轴旋转一周而成的曲面，该曲线由 <span class="math-source">$x^2+y^2=2y\;(y\ge\frac12)$</span> 与 <span class="math-source">$x^2+y^2=1\;(y\le\frac12)$</span> 连接而成。</p>
-            <p>（Ⅰ）求容器的容积；</p>
-            <p>（Ⅱ）若将容器内盛满的水从容器顶部全部抽出，至少需要做多少功？</p>
+            <p class="sub-item">（Ⅰ）求容器的容积；</p>
+            <p class="sub-item">（Ⅱ）若将容器内盛满的水从容器顶部全部抽出，至少需要做多少功？</p>
             <p>（长度单位：<span class="math-source">$\mathrm{m}$</span>，重力加速度为 <span class="math-source">$g\,\mathrm{m/s^2}$</span>，水的密度为 <span class="math-source">$10^3\,\mathrm{kg/m^3}$</span>。）</p>
           </div>
           <figure class="question-figure"><img src="assets/topic18-p9.svg" alt="组成容器内侧的两段圆弧"></figure>
@@ -109,8 +102,8 @@
         <li class="question question-subjective" id="q11" data-source-page="18">
           <div class="question-subjective-content">
             <p><span class="question-num">【多元积分的物理应用·例1】</span>（2017 年）设薄片型物体 <span class="math-source">$S$</span> 是圆锥面 <span class="math-source">$z=\sqrt{x^2+y^2}$</span> 被柱面 <span class="math-source">$z^2=2x$</span> 割下的有限部分，其上任一点的密度为 <span class="math-source">$\mu(x,y,z)=9\sqrt{x^2+y^2+z^2}$</span>。记圆锥面与柱面的交线为 <span class="math-source">$C$</span>。</p>
-            <p>（Ⅰ）求 <span class="math-source">$C$</span> 在 <span class="math-source">$xOy$</span> 平面上的投影曲线的方程；</p>
-            <p>（Ⅱ）求 <span class="math-source">$S$</span> 的质量 <span class="math-source">$M$</span>。</p>
+            <p class="sub-item">（Ⅰ）求 <span class="math-source">$C$</span> 在 <span class="math-source">$xOy$</span> 平面上的投影曲线的方程；</p>
+            <p class="sub-item">（Ⅱ）求 <span class="math-source">$S$</span> 的质量 <span class="math-source">$M$</span>。</p>
           </div>
           <div class="answer-space"></div>
         </li>
@@ -123,8 +116,8 @@
         <li class="question question-subjective" id="q13" data-source-page="20">
           <div class="question-subjective-content">
             <p><span class="question-num">【多元积分的物理应用·例3】</span>（2013 年）设直线 <span class="math-source">$L$</span> 过点 <span class="math-source">$A(1,0,0),B(0,1,1)$</span> 两点，将 <span class="math-source">$L$</span> 绕 <span class="math-source">$z$</span> 轴旋转一周得到曲面 <span class="math-source">$\Sigma$</span>，<span class="math-source">$\Sigma$</span> 与平面 <span class="math-source">$z=0,z=2$</span> 所围成的立体为 <span class="math-source">$\Omega$</span>。</p>
-            <p>（1）求曲面 <span class="math-source">$\Sigma$</span> 的方程；</p>
-            <p>（2）求 <span class="math-source">$\Omega$</span> 的形心坐标。</p>
+            <p class="sub-item">（1）求曲面 <span class="math-source">$\Sigma$</span> 的方程；</p>
+            <p class="sub-item">（2）求 <span class="math-source">$\Omega$</span> 的形心坐标。</p>
           </div>
           <div class="answer-space"></div>
         </li>
