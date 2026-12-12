@@ -1,7 +1,7 @@
 # 数列极限、递推收敛与和式极限
 
 > 本章专题：聚焦[数列极限与递推收敛](../../chapters/calculus/02-sequences.md)
-> 课程参考：[武忠祥 26 选填第 1 课已读笔记](../../wu/xt/notes/01-functions-limits.md)（第 18—31 页、第 41—46 页）、[武忠祥 26 选填第 2 课已读笔记](../../wu/xt/notes/02-orders-continuity.md)（第 19 页）
+> 课程参考：[武忠祥 26 选填第 1 课已读笔记](https://github.com/dontng/m2/blob/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt/notes/01-functions-limits.md)（第 18—31 页、第 41—46 页）、[武忠祥 26 选填第 2 课已读笔记](https://github.com/dontng/m2/blob/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt/notes/02-orders-continuity.md)（第 19 页）
 
 数列极限题型分化明显：概念选择题容易死在“把发散默认成趋于无穷”或“漏看条件到底落在原数列还是部分和上”；和式极限容易在“化定积分”与“夹逼”之间选错；解答题则常常要求用单调有界准则收口。
 
@@ -31,7 +31,7 @@
 
 ### 例 1：[2012 年第 3 题](../../chapters/calculus/02-sequences.md#q2012-3)（选择题）
 
-> **来源对照**：与[武忠祥选填第 1 课第 27 页例 8](../../wu/xt/notes/01-functions-limits.md#第27页例8正项条件先作用在部分和上)为**同题复现**；以下按原卷截图独立核对充分性与必要性。
+> **来源对照**：与[武忠祥选填第 1 课第 27 页例 8](https://github.com/dontng/m2/blob/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt/notes/01-functions-limits.md#第27页例8正项条件先作用在部分和上)为**同题复现**；以下按原卷截图独立核对充分性与必要性。
 > **建议先自己判断两个方向**，再往下核对。
 
 **原题**（[在章节题单中查看](../../chapters/calculus/02-sequences.md#q2012-3)）：
@@ -70,7 +70,7 @@
 
 ### 判断链
 
-1. **先确认能否精确化简**：若通项可裂项相消（如 $\frac{1}{k(k+1)}$），先直接求和（参考[选填第 1 课第 42 页例 22](../../wu/xt/notes/01-functions-limits.md#第42页例22可精确消去时不必硬凑黎曼和)）。
+1. **先确认能否精确化简**：若通项可裂项相消（如 $\frac{1}{k(k+1)}$），先直接求和（参考[选填第 1 课第 42 页例 22](https://github.com/dontng/m2/blob/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt/notes/01-functions-limits.md#第42页例22可精确消去时不必硬凑黎曼和)）。
 2. **标准黎曼和三要素**：若不能裂项，把原式改写成
    $$\frac{1}{n}\sum_{k=1}^{n} f\!\left(\frac{k}{n}\right),$$
    必须同时确认三点：① 步长 $\Delta x = \frac{1}{n}$；② 采样点 $x_k = \frac{k}{n}$ 覆盖固定区间 $[0,1]$；③ 被积函数 $f(x)$ 在 $[0,1]$ 上连续（保证可积）。
@@ -80,7 +80,7 @@
 
 ### 例 2：[2016 年第 10 题](../../chapters/calculus/02-sequences.md#q2016-10)（填空题）
 
-> **来源对照**：与[武忠祥选填第 1 课第 41 页例 21](../../wu/xt/notes/01-functions-limits.md#第41页例21把求和改成同一个函数的取样)同属标准黎曼和化定积分结构，属于**同法迁移**。
+> **来源对照**：与[武忠祥选填第 1 课第 41 页例 21](https://github.com/dontng/m2/blob/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt/notes/01-functions-limits.md#第41页例21把求和改成同一个函数的取样)同属标准黎曼和化定积分结构，属于**同法迁移**。
 
 **原题**（[在章节题单中查看](../../chapters/calculus/02-sequences.md#q2016-10)）：
 
@@ -107,7 +107,7 @@
 
 ### 例 3：[2017 年第 17 题](../../chapters/calculus/02-sequences.md#q2017-17)（解答题，满分 10 分）
 
-> **来源对照**：与[武忠祥选填第 1 课第 41 页例 21](../../wu/xt/notes/01-functions-limits.md#第41页例21把求和改成同一个函数的取样)同属定积分定义求极限，属于**同法迁移**；作为 10 分解答题，需要把“连续可积 $\to$ 定积分 $\to$ 分部积分”的每一步书写完整。
+> **来源对照**：与[武忠祥选填第 1 课第 41 页例 21](https://github.com/dontng/m2/blob/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt/notes/01-functions-limits.md#第41页例21把求和改成同一个函数的取样)同属定积分定义求极限，属于**同法迁移**；作为 10 分解答题，需要把“连续可积 $\to$ 定积分 $\to$ 分部积分”的每一步书写完整。
 
 **原题**（[在章节题单中查看](../../chapters/calculus/02-sequences.md#q2017-17)）：
 
@@ -152,7 +152,7 @@
 
 ### 例 4：[2011 年第 19 题](../../chapters/calculus/02-sequences.md#q2011-19)（解答题，满分 10 分）
 
-> **来源对照**：经典欧拉常数收敛性证明真题；其第（II）问“先证单调、再找界来源”的核查框架与[武忠祥选填第 1 课第 18、22 页](../../wu/xt/notes/01-functions-limits.md#第22页例3两列差趋0先替缺少的有界性找来源)完全相通。
+> **来源对照**：经典欧拉常数收敛性证明真题；其第（II）问“先证单调、再找界来源”的核查框架与[武忠祥选填第 1 课第 18、22 页](https://github.com/dontng/m2/blob/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt/notes/01-functions-limits.md#第22页例3两列差趋0先替缺少的有界性找来源)完全相通。
 
 **原题**（[在章节题单中查看](../../chapters/calculus/02-sequences.md#q2011-19)）：
 
@@ -195,7 +195,7 @@
 
 ### 1. 真题回练一：[2024 年第 4 题](../../chapters/calculus/02-sequences.md#q2024-4)（选择题）
 
-> 与[武忠祥选填第 1 课第 25 页例 6](../../wu/xt/notes/01-functions-limits.md#第25页例6发散也可能振荡反函数还要在有限极限处可用)为**同题复现**。
+> 与[武忠祥选填第 1 课第 25 页例 6](https://github.com/dontng/m2/blob/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt/notes/01-functions-limits.md#第25页例6发散也可能振荡反函数还要在有限极限处可用)为**同题复现**。
 
 <img src="../../chapters/bank/2024/q04.png?v=096e02bdcca6" alt="02 (2024)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 
@@ -213,7 +213,7 @@
 
 ### 2. 真题回练二：[2023 年第 3 题](../../chapters/calculus/02-sequences.md#q2023-3)（选择题）
 
-> 与[武忠祥选填第 2 课第 19 页例 16](../../wu/xt/notes/02-orders-continuity.md#例16第19页递推无穷小比较应构造商数列)为**同题复现**。
+> 与[武忠祥选填第 2 课第 19 页例 16](https://github.com/dontng/m2/blob/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt/notes/02-orders-continuity.md#例16第19页递推无穷小比较应构造商数列)为**同题复现**。
 
 <img src="../../chapters/bank/2023/q03.png?v=4035b5dbfb20" alt="03 (2023)" width="794" style="display: block; width: 49.66em; max-width: 100%; height: auto; margin: 14px 0;">
 

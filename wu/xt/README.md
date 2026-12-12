@@ -1,13 +1,10 @@
-# 武忠祥：26 考研选填题速成（Gemini 实战版）
+# 武忠祥选填题
 
-> **核心定位**：专攻考研数学二选填题（80 分主战场）的“**直接法（推演/几何/验证）× 排除法（特例/赋值/反例）**”双轨战法。第 1–5 册（289 页，177 处真题标注）已完成全页 `fitz` 实证提炼；第 6 册（58 页）已做数一/三考纲隔离。
+本批覆盖选填 05–06，共 2 份。数二复习可先看 05，06 为数二范围外内容。原稿在 `resource/`，可读的字幕正文和做题导读在 `note/`。
 
-- **实战总纲**：[武忠祥高数考研实战风格与解题军规手册](../WU_STYLE_PLAYBOOK.md)
-- **分册讲义入口**：[notes/README.md](notes/README.md)
-  - [01 · 函数性质与极限](notes/01-functions-limits.md)（47 页）
-  - [02 · 无穷小阶、间断点与可导性起步](notes/02-orders-continuity.md)（36 页）
-  - [03 · 可导性、求导与函数性态](notes/03-derivatives-shape.md)（67 页）
-  - [04 · 积分性质、反常积分与几何物理应用](notes/04-integrals.md)（60 页）
-  - [05 · 微分方程、多元微分与二重积分](notes/05-ode-multivariable-double.md)（79 页）
-  - [06 · 数一/三内容隔离说明](notes/06-series-higher-integrals.md)（58 页 · 数二跳过）
-- **原始语料与过程索引**：`pdf/`（6 份原板书 PDF）、[process/sources.json](process/sources.json)、[process/page-index.json](process/page-index.json)
+| 编号 | Markdown | 原稿 | 字幕段落 |
+| --- | --- | --- | ---: |
+| 05 | [选填05](note/05-%E9%80%89%E5%A1%AB05.md) | [DOCX](resource/05.%E9%80%89%E5%A1%AB05%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 1140 |
+| 06 | [选填06](note/06-%E9%80%89%E5%A1%AB06.md) | [DOCX](resource/06.%E9%80%89%E5%A1%AB06%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 836 |
+
+[上一版板书与笔记](https://github.com/dontng/m2/tree/2f4b14e5613865650b4935f50a11194fbd620531/wu/xt)

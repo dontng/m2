@@ -1,27 +1,16 @@
-# 武忠祥 · 高数 17 堂课（Gemini 实战版）
+# 武忠祥高等数学十七堂课
 
-> **总战法军规**：[武忠祥高数考研实战风格与解题军规手册](../WU_STYLE_PLAYBOOK.md) · **升级评估**：[风格审核与 `chapters/` 升级报告](../CHAPTER_UPGRADE_PROPOSAL.md)  
-> **逐课实战笔记总表**：[notes/README.md](notes/README.md)（17 份 PDF / 563 页已全部直读原板书升级为 Gemini 实战版）
+本批覆盖专题 04–11，共 8 份。原稿在 `resource/`，可读的字幕正文和做题导读在 `note/`。
 
----
+| 编号 | Markdown | 原稿 | 字幕段落 |
+| --- | --- | --- | ---: |
+| 04 | [专题四 无穷小量阶的比较](note/04-%E4%B8%93%E9%A2%98%E5%9B%9B%20%E6%97%A0%E7%A9%B7%E5%B0%8F%E9%87%8F%E9%98%B6%E7%9A%84%E6%AF%94%E8%BE%83.md) | [DOCX](resource/04.%E4%B8%93%E9%A2%98%E5%9B%9B%20%E6%97%A0%E7%A9%B7%E5%B0%8F%E9%87%8F%E9%98%B6%E7%9A%84%E6%AF%94%E8%BE%83%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 641 |
+| 05 | [专题五 导数的概念及其应用](note/05-%E4%B8%93%E9%A2%98%E4%BA%94%20%E5%AF%BC%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.md) | [DOCX](resource/05.%E4%B8%93%E9%A2%98%E4%BA%94%20%E5%AF%BC%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 638 |
+| 06 | [专题六 微分中值定理及其应用](note/06-%E4%B8%93%E9%A2%98%E5%85%AD%20%E5%BE%AE%E5%88%86%E4%B8%AD%E5%80%BC%E5%AE%9A%E7%90%86%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.md) | [DOCX](resource/06.%E4%B8%93%E9%A2%98%E5%85%AD%20%E5%BE%AE%E5%88%86%E4%B8%AD%E5%80%BC%E5%AE%9A%E7%90%86%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 709 |
+| 07 | [专题七 泰勒公式及其应用](note/07-%E4%B8%93%E9%A2%98%E4%B8%83%20%E6%B3%B0%E5%8B%92%E5%85%AC%E5%BC%8F%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.md) | [DOCX](resource/07.%E4%B8%93%E9%A2%98%E4%B8%83%20%E6%B3%B0%E5%8B%92%E5%85%AC%E5%BC%8F%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 660 |
+| 08 | [专题八 不等式问题](note/08-%E4%B8%93%E9%A2%98%E5%85%AB%20%E4%B8%8D%E7%AD%89%E5%BC%8F%E9%97%AE%E9%A2%98.md) | [DOCX](resource/08.%E4%B8%93%E9%A2%98%E5%85%AB%20%E4%B8%8D%E7%AD%89%E5%BC%8F%E9%97%AE%E9%A2%98%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 591 |
+| 09 | [专题九 方程根的存在性及个数](note/09-%E4%B8%93%E9%A2%98%E4%B9%9D%20%E6%96%B9%E7%A8%8B%E6%A0%B9%E7%9A%84%E5%AD%98%E5%9C%A8%E6%80%A7%E5%8F%8A%E4%B8%AA%E6%95%B0.md) | [DOCX](resource/09.%E4%B8%93%E9%A2%98%E4%B9%9D%20%E6%96%B9%E7%A8%8B%E6%A0%B9%E7%9A%84%E5%AD%98%E5%9C%A8%E6%80%A7%E5%8F%8A%E4%B8%AA%E6%95%B0%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 434 |
+| 10 | [专题十 不定积分与定积分的计算](note/10-%E4%B8%93%E9%A2%98%E5%8D%81%20%E4%B8%8D%E5%AE%9A%E7%A7%AF%E5%88%86%E4%B8%8E%E5%AE%9A%E7%A7%AF%E5%88%86%E7%9A%84%E8%AE%A1%E7%AE%97.md) | [DOCX](resource/10.%E4%B8%93%E9%A2%98%E5%8D%81%20%E4%B8%8D%E5%AE%9A%E7%A7%AF%E5%88%86%E4%B8%8E%E5%AE%9A%E7%A7%AF%E5%88%86%E7%9A%84%E8%AE%A1%E7%AE%97%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 489 |
+| 11 | [专题十一 平面域的面积与旋转体的体积](note/11-%E4%B8%93%E9%A2%98%E5%8D%81%E4%B8%80%20%E5%B9%B3%E9%9D%A2%E5%9F%9F%E7%9A%84%E9%9D%A2%E7%A7%AF%E4%B8%8E%E6%97%8B%E8%BD%AC%E4%BD%93%E7%9A%84%E4%BD%93%E7%A7%AF.md) | [DOCX](resource/11.%E4%B8%93%E9%A2%98%E5%8D%81%E4%B8%80%20%E5%B9%B3%E9%9D%A2%E5%9F%9F%E7%9A%84%E9%9D%A2%E7%A7%AF%E4%B8%8E%E6%97%8B%E8%BD%AC%E4%BD%93%E7%9A%84%E4%BD%93%E7%A7%AF%E3%80%8C%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E7%8C%B4%E5%AD%90%E8%80%83%E7%A0%94%E3%80%8D%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB.docx) | 454 |
 
-## 目录导航
-
-- **[notes/](notes/README.md)**：17 份专题实战笔记（含第一眼路由表、`→ / ↛` 概念红线、高频母题双轨拆解、`0` 分错法警示与 `chapters/` 真题直通入口）。
-- **[pdf/](pdf/)**：17 份原始课程 PDF（含 26 版专题 1-1/1-2/1-3、27 版专题 2–5/8–15/18 及专题 16 讲义，共 563 页）。
-- **[process/](process/sources.json)**：来源清单 [sources.json](process/sources.json) 与页码定位索引 [page-index.json](process/page-index.json)（早期处理存档）。
-
----
-
-## 核心模块速查（手机端直达）
-
-| 复习模块 | 对应专题笔记 | 核心抓手 |
-| :--- | :--- | :--- |
-| **极限与无穷小** | [专题1-1](notes/26-01-1-limits.md) · [1-2](notes/26-01-2-limits.md) · [1-3](notes/26-01-3-limits.md) · [专题2](notes/27-02-limit-methods.md) · [专题3](notes/27-03-limit-types.md) · [专题4](notes/27-04-infinitesimal-orders.md) | $1^\infty$ 三步法、泰勒主部、递推收敛严格边界 |
-| **导数、中值与根** | [专题5](notes/27-05-derivative-definition.md) · [专题8](notes/27-08-inequalities.md) · [专题9](notes/27-09-roots.md) | 统一差商、$|x-a|\varphi(x)$ 可导口诀、辅助函数逆推 |
-| **积分与几何物理应用** | [专题10](notes/27-10-integral-calculation.md) · [专题11](notes/27-11-area-volume.md) · [专题16讲义](notes/16-physical-handout.md) · [专题18](notes/27-18-physical-applications.md) | 跨奇点禁用 N-L、斜轴旋转体积万能式、微元法建轴 |
-| **微分方程、多元与二重积分** | [专题12](notes/27-12-ode-synthesis.md) · [专题13](notes/27-13-multivariable-differentiation.md) · [专题14](notes/27-14-multivariable-extrema.md) · [专题15](notes/27-15-double-integrals.md) | 积分转 ODE 先证后积、先代后求、极坐标平移、变量对称 |
-
----
-
-> **考纲边界提示**：本目录所有实战笔记严格按**考研数学二**考纲编排；原板书中极少数仅属数一/数三的内容（如 `专题12 p.21` 幂级数、`专题13 p.4` 方程组隐函数）均已在对应笔记中明确隔离，不混入数二训练流。
+[上一版板书与笔记](https://github.com/dontng/m2/tree/2f4b14e5613865650b4935f50a11194fbd620531/wu/17)
