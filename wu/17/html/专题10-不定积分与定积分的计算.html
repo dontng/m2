@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>专题10 不定积分与定积分的计算｜武忠祥高等数学十七堂课</title>
+  <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <style>
+    :root {
+      --footer-text: '专题10 不定积分与定积分的计算';
+    }
+    @media screen and (max-width: 720px) {
+      .toolbar { padding-inline: 16px; }
+      .exam-container { margin: 0 auto; padding: 24px 16px; }
+      .exam-header-subject { letter-spacing: 0.08em; }
+      .options { margin-left: 1em; }
+      .options-1col .option { white-space: normal; }
+      .math-wide { display: inline-block; max-width: calc(100% - 2em); overflow-x: auto; vertical-align: middle; text-indent: 0; }
+    }
+  </style>
+  <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="../../../exams/assets/vendor/katex/auto-render.min.js"></script>
+  <script defer src="../../../exams/assets/exam.js"></script>
+</head>
+<body>
+  <aside class="screen-only toolbar" aria-label="试题操作栏">
+    <div class="toolbar-brand">
+      <a href="../pdf/%E4%B8%93%E9%A2%9810-%E4%B8%8D%E5%AE%9A%E7%A7%AF%E5%88%86%E4%B8%8E%E5%AE%9A%E7%A7%AF%E5%88%86%E7%9A%84%E8%AE%A1%E7%AE%97%EF%BC%88%E6%9D%BF%E4%B9%A6%EF%BC%89.pdf">原课件 PDF</a>
+    </div>
+    <button type="button" class="toolbar-btn" onclick="window.print()">打印 / 导出 PDF</button>
+  </aside>
+  <main class="exam-container">
+    <header class="exam-header">
+      <div class="exam-header-title">武忠祥高等数学十七堂课</div>
+      <div class="exam-header-subject">专题10 不定积分与定积分的计算</div>
+    </header>
+    <section class="exam-section" aria-label="题目">
+      <h2 class="section-title">题目</h2>
+      <ol class="question-list">
+        <li class="question question-objective" id="q01" data-source-page="7">
+          <p class="question-stem"><span class="question-num">【不定积分·例1】</span>设 <span class="math-source">$\int f&#x27;(\sqrt x)\,\mathrm{d}x=x(e^{\sqrt x}+1)+C$</span>，则 <span class="math-source">$f(x)=$</span>（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="不定积分·例1选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$x^2(e^x+1)+C$</span></span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$\frac{x^2}{2}(e^x+1)+C$</span></span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$\frac{e^x}{2}(x+1)+x+C$</span></span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$e^x(x+1)+x+C$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q02" data-source-page="8">
+          <p class="question-stem"><span class="question-num">【不定积分·例2】</span><span class="math-source">$\int\frac{\ln\tan x}{\sin 2x}\,\mathrm{d}x=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q03" data-source-page="9">
+          <p class="question-stem"><span class="question-num">【不定积分·例3】</span>（2018 年数三）<span class="math-source">$\int e^x\arcsin\sqrt{1-e^{2x}}\,\mathrm{d}x=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q04" data-source-page="10">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【不定积分·例4】</span>（2018 年数一、数二）求不定积分 <span class="math-source">$\int e^{2x}\arctan\sqrt{e^x-1}\,\mathrm{d}x$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q05" data-source-page="11">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【不定积分·例5】</span>（2003 年数二）<span class="math-source">$\int\frac{xe^{\arctan x}}{(1+x^2)^{3/2}}\,\mathrm{d}x$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q06" data-source-page="13">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【不定积分·例6】</span><span class="math-source">$\int\frac{x^3+3}{x^2(1+x)}\,\mathrm{d}x$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q07" data-source-page="15">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【不定积分·例7】</span><span class="math-source">$\int\frac{x}{x^3-x^2+x-1}\,\mathrm{d}x$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q08" data-source-page="17">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【不定积分·例8】</span><span class="math-source">$\int\frac{\mathrm{d}x}{\sin x\cos 2x}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q09" data-source-page="20">
+          <p class="question-stem"><span class="question-num">【定积分·例1】</span><span class="math-source math-wide">$\int_{-\frac\pi2}^{\frac\pi2}\left[\cos^2x+\int_0^x e^{-t^2}\,\mathrm{d}t\right]\sin^2x\,\mathrm{d}x=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q10" data-source-page="21">
+          <p class="question-stem"><span class="question-num">【定积分·例2】</span>（2012 年数一）<span class="math-source">$\int_0^2 x\sqrt{2x-x^2}\,\mathrm{d}x=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q11" data-source-page="22">
+          <p class="question-stem"><span class="question-num">【定积分·例3】</span><span class="math-source">$\int_0^\pi x\sqrt{\cos^2x-\cos^4x}\,\mathrm{d}x=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q12" data-source-page="23">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【定积分·例4】</span>计算定积分 <span class="math-source">$\int_0^{2\pi}\frac{\mathrm{d}x}{1+\cos^2x}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q13" data-source-page="24">
+          <p class="question-stem"><span class="question-num">【定积分·例5】</span>已知 <span class="math-source">$f(x)=x-\int_0^\pi f(x)\cos x\,\mathrm{d}x$</span>，则 <span class="math-source">$\int_0^\pi f(x)\sin^4x\,\mathrm{d}x=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q14" data-source-page="27">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【定积分·例6】</span>（2013 年数一）计算 <span class="math-source">$\int_0^1\frac{f(x)}{\sqrt x}\,\mathrm{d}x$</span>，其中 <span class="math-source">$f(x)=\int_1^x\frac{\ln(1+t)}t\,\mathrm{d}t$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q15" data-source-page="28">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【定积分·例7】</span>计算定积分 <span class="math-source">$\int_0^2\frac{x}{e^x+e^{2-x}}\,\mathrm{d}x$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q16" data-source-page="29">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【定积分·例8】</span>计算定积分 <span class="math-source">$\int_0^1\frac{\ln(1+x)}{1+x^2}\,\mathrm{d}x$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q17" data-source-page="30">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【定积分·例9】</span>设 <span class="math-source">$f&#x27;(x)=\arctan(x-1)^2$</span>，<span class="math-source">$f(0)=0$</span>，求 <span class="math-source">$\int_0^1 f(x)\,\mathrm{d}x$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q18" data-source-page="31">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【定积分·例10】</span>设 <span class="math-source">$f(x)$</span> 为非负连续函数，且 <span class="math-source">$f(x)\int_0^x f(x-t)\,\mathrm{d}t=\cos^4x$</span>，求 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$\left[0,\frac\pi2\right]$</span> 上的平均值。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q19" data-source-page="32">
+          <p class="question-stem"><span class="question-num">【定积分·例11】</span>设 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$[0,+\infty)$</span> 连续且单调，<span class="math-source">$f(x+2)-f(x)=4(x+2)$</span>，<span class="math-source">$f(0)=1$</span>，<span class="math-source">$\int_1^9 f^{-1}(x)\,\mathrm{d}x=\frac{28}3$</span>，则 <span class="math-source">$\int_1^3 f(x)\,\mathrm{d}x=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
