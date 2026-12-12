@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>专题03 求极限常见的题型｜武忠祥高等数学十七堂课</title>
+  <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <style>
+    :root {
+      --footer-text: '专题03 求极限常见的题型';
+    }
+    @media screen and (max-width: 720px) {
+      .toolbar { padding-inline: 16px; }
+      .exam-container { margin: 0 auto; padding: 24px 16px; }
+      .exam-header-subject { letter-spacing: 0.08em; }
+      .options { margin-left: 1em; }
+      .options-1col .option { white-space: normal; }
+      .math-wide { display: inline-block; max-width: calc(100% - 2em); overflow-x: auto; vertical-align: middle; text-indent: 0; }
+    }
+  </style>
+  <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="../../../exams/assets/vendor/katex/auto-render.min.js"></script>
+  <script defer src="../../../exams/assets/exam.js"></script>
+</head>
+<body>
+  <aside class="screen-only toolbar" aria-label="试题操作栏">
+    <div class="toolbar-brand">
+      <a href="../pdf/%E4%B8%93%E9%A2%9803-%E6%B1%82%E6%9E%81%E9%99%90%E5%B8%B8%E8%A7%81%E7%9A%84%E9%A2%98%E5%9E%8B%EF%BC%88%E6%9D%BF%E4%B9%A6%EF%BC%89.pdf">原课件 PDF</a>
+    </div>
+    <button type="button" class="toolbar-btn" onclick="window.print()">打印 / 导出 PDF</button>
+  </aside>
+  <main class="exam-container">
+    <header class="exam-header">
+      <div class="exam-header-title">武忠祥高等数学十七堂课</div>
+      <div class="exam-header-subject">专题03 求极限常见的题型</div>
+    </header>
+    <section class="exam-section" aria-label="题目">
+      <h2 class="section-title">题目</h2>
+      <ol class="question-list">
+        <li class="question question-subjective" id="q01" data-source-page="4">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【0/0 型·例1】</span>（2011 年数三）求极限 <span class="math-source">$\lim_{x\to0}\frac{\sqrt{1+2\sin x}-x-1}{x\ln(1+x)}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q02" data-source-page="7">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【0/0 型·例2】</span>求极限 <span class="math-source">$\lim_{x\to0^+}\frac{x^x-(\sin x)^x}{x^2\ln(1+x)}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q03" data-source-page="8">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【0/0 型·例3】</span>求极限 <span class="math-source math-wide">$\lim_{x\to0}\frac{\tan(\sin x)-x}{e^x\tan x-\int_0^x(e^x-\sin t^3)\,\mathrm{d}t}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q04" data-source-page="9">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【0/0 型·例4】</span>求极限 <span class="math-source">$\lim_{x\to0}\frac{\int_0^{2x}(t-x)\sin t\,\mathrm{d}t}{|x|^3}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q05" data-source-page="10">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【∞/∞ 型·例1】</span>求极限 <span class="math-source">$\lim_{x\to+\infty}\frac{\ln(x^3+1)}{\ln(x^2-2)}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q06" data-source-page="12">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【∞/∞ 型·例2】</span>求极限 <span class="math-source math-wide">$\lim_{x\to+\infty}\frac{\int_1^x e^{t^2+\frac1{t^2}}\,\mathrm{d}t}{\int_1^x\left(1+\frac1{t^2}\right)^{t^4}\,\mathrm{d}t}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q07" data-source-page="14">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【∞−∞ 型·例1】</span>求极限 <span class="math-source">$\lim_{x\to0}\left(\frac1{\sin^2x}-\frac{\cos^2 x}{x^2}\right)$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q08" data-source-page="15">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【∞−∞ 型·例2】</span>求极限 <span class="math-source math-wide">$\lim_{x\to0}\left[\frac1{\ln(1+x)}-\frac1{x+\int_0^x\ln(1+t)\,\mathrm{d}t}\right]$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q09" data-source-page="16">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【∞−∞ 型·例3】</span>求极限 <span class="math-source">$\lim_{x\to+\infty}\left(x^3\ln\frac{x+1}{x-1}-2x^2\right)$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q10" data-source-page="18">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【∞·0 型·例1】</span>求极限 <span class="math-source">$\lim_{x\to0^+}\ln x\cdot\ln(x+\sqrt{1+x^2})$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q11" data-source-page="20">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【∞·0 型·例2】</span>求极限 <span class="math-source">$\lim_{x\to+\infty}x\left(\frac\pi4-\arctan\frac{x}{x+1}\right)$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q12" data-source-page="23">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【1 的无穷次幂·例1】</span>求极限 <span class="math-source">$\lim_{x\to0}\left(\frac{\ln(1+x)}x\right)^{\frac1{e^x-1}}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q13" data-source-page="24">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【1 的无穷次幂·例2】</span>求极限 <span class="math-source">$\lim_{x\to0}\left(\frac{(1+x)^{\frac1x}}e\right)^{\frac1x}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q14" data-source-page="27">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【1 的无穷次幂·例3】</span>求极限 <span class="math-source">$\lim_{n\to\infty}\left(n\tan\frac1n\right)^{n^2}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q15" data-source-page="28">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【1 的无穷次幂·例4】</span>求极限 <span class="math-source">$\lim_{n\to\infty}\tan^n\left(\frac\pi4+\frac1n\right)$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q16" data-source-page="29">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【1 的无穷次幂·例5】</span>设 <span class="math-source">$0&lt;a&lt;b$</span>，求极限 <span class="math-source">$\lim_{t\to0}\left[\int_0^1[bx+a(1-x)]^t\,\mathrm{d}x\right]^{\frac1t}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q17" data-source-page="30">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【∞ 的零次幂·例1】</span>求极限 <span class="math-source">$\lim_{x\to0^+}(\cot x)^{\sin2x}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q18" data-source-page="33">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【项和·例1】</span>求极限 <span class="math-source math-wide">$\lim_{n\to\infty}\left[\frac{e}{e^n+n}+\frac{e^2}{e^n+2n}+\cdots+\frac{e^n}{e^n+n^2}\right]$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q19" data-source-page="34">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【项和·例2】</span>求极限 <span class="math-source math-wide">$\lim_{n\to\infty}\left[\frac1{\sqrt{n^2+n+1}}+\frac1{\sqrt{n^2+n+\sqrt2}}+\cdots+\frac1{\sqrt{n^2+n+\sqrt n}}\right]^n$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q20" data-source-page="35">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【项和·例3】</span>求极限 <span class="math-source math-wide">$\lim_{n\to\infty}\frac1n\left(\frac1{\sqrt{n^2+1}}+\frac2{\sqrt{n^2+2^2}}+\cdots+\frac n{\sqrt{n^2+n^2}}\right)$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q21" data-source-page="36">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【项和·例4】</span>求极限 <span class="math-source math-wide">$\lim_{n\to\infty}\left(\frac1{n^2+1^2+1}+\frac2{n^2+2^2+2}+\cdots+\frac n{n^2+n^2+n}\right)$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q22" data-source-page="36">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【项和·例4变式】</span>求极限 <span class="math-source">$\lim_{n\to\infty}\sum_{k=1}^n\frac{n}{n^2+k^2+k}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q23" data-source-page="37">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【项积·例1】</span>求极限 <span class="math-source">$\lim_{n\to\infty}\sqrt[n^2]{(n+1)(n+2)\cdots(2n)}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q24" data-source-page="38">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【项积·例2】</span>求极限 <span class="math-source math-wide">$\lim_{n\to\infty}\sqrt[n^2]{\left(1+\frac1n\right)\left(1+\frac2n\right)^2\cdots\left(1+\frac nn\right)^n}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q25" data-source-page="39">
+          <p class="question-stem"><span class="question-num">【项积·例3】</span>设 <span class="math-source math-wide">$x_n=\left(1+\frac1{n^2}\right)\left(1+\frac2{n^2}\right)\cdots\left(1+\frac n{n^2}\right)$</span>，则 <span class="math-source">$\lim_{n\to\infty}x_n=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q26" data-source-page="42">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【递推·例1】</span>设 <span class="math-source">$x_1&gt;0$</span>，<span class="math-source">$x_{n+1}=\frac13\left(2x_n+\frac1{x_n^2}\right)$</span>，<span class="math-source">$n=1,2,\ldots$</span>，求极限 <span class="math-source">$\lim_{n\to\infty}x_n$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q27" data-source-page="43">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【递推·例2】</span>设 <span class="math-source">$x_1=\sqrt2$</span>，<span class="math-source">$x_2=\sqrt{2+\sqrt2}$</span>，…，<span class="math-source">$x_n=\sqrt{2+\sqrt{2+\sqrt{2+\cdots+\sqrt2}}}$</span>，求极限 <span class="math-source">$\lim_{n\to\infty}x_n$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q28" data-source-page="45">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【递推·例3】</span>设数列 <span class="math-source">$\{x_n\}$</span> 由 <span class="math-source">$x_1\in(-\infty,+\infty)$</span> 和 <span class="math-source math-wide">$x_{n+1}=\frac13x_n+\frac23-\frac12\int_1^{x_n}e^{-t^2}\,\mathrm{d}t\;(n=1,2,\ldots)$</span> 所确定，证明：极限 <span class="math-source">$\lim_{n\to\infty}x_n$</span> 存在并求此极限。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q29" data-source-page="47">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【递推·例4】</span>设 <span class="math-source">$x_1=1$</span>，<span class="math-source">$x_{n+1}=1+\frac1{x_n+1}\;(n=1,2,\ldots)$</span>，求极限 <span class="math-source">$\lim_{n\to\infty}x_n$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

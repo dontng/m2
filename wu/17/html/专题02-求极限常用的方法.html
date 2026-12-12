@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>专题02 求极限常用的方法｜武忠祥高等数学十七堂课</title>
+  <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <style>
+    :root {
+      --footer-text: '专题02 求极限常用的方法';
+    }
+    @media screen and (max-width: 720px) {
+      .toolbar { padding-inline: 16px; }
+      .exam-container { margin: 0 auto; padding: 24px 16px; }
+      .exam-header-subject { letter-spacing: 0.08em; }
+      .options { margin-left: 1em; }
+      .options-1col .option { white-space: normal; }
+      .math-wide { display: inline-block; max-width: calc(100% - 2em); overflow-x: auto; vertical-align: middle; text-indent: 0; }
+    }
+  </style>
+  <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="../../../exams/assets/vendor/katex/auto-render.min.js"></script>
+  <script defer src="../../../exams/assets/exam.js"></script>
+</head>
+<body>
+  <aside class="screen-only toolbar" aria-label="试题操作栏">
+    <div class="toolbar-brand">
+      <a href="../pdf/%E4%B8%93%E9%A2%9802-%E6%B1%82%E6%9E%81%E9%99%90%E5%B8%B8%E7%94%A8%E7%9A%84%E6%96%B9%E6%B3%95%EF%BC%88%E6%9D%BF%E4%B9%A6%EF%BC%89.pdf">原课件 PDF</a>
+    </div>
+    <button type="button" class="toolbar-btn" onclick="window.print()">打印 / 导出 PDF</button>
+  </aside>
+  <main class="exam-container">
+    <header class="exam-header">
+      <div class="exam-header-title">武忠祥高等数学十七堂课</div>
+      <div class="exam-header-subject">专题02 求极限常用的方法</div>
+    </header>
+    <section class="exam-section" aria-label="题目">
+      <h2 class="section-title">题目</h2>
+      <ol class="question-list">
+        <li class="question question-objective" id="q01" data-source-page="5">
+          <p class="question-stem"><span class="question-num">【基本极限·例1】</span><span class="math-source">$\lim_{n\to\infty}\frac{n^{\frac{n^2+n+1}{n}}}{(n+1)^n}(\sqrt[n]{2027}-1)$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q02" data-source-page="6">
+          <p class="question-stem"><span class="question-num">【基本极限·例2】</span>已知 <span class="math-source">$a&gt;0,b&gt;0$</span>，则 <span class="math-source math-wide">$\lim_{x\to\infty}\left(\frac{xa^{\frac1x}+(x+1)b^{\frac1x}}{2x+1}\right)^x=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q03" data-source-page="7">
+          <p class="question-stem"><span class="question-num">【基本极限·例3】</span>已知 <span class="math-source math-wide">$\lim_{x\to\infty}\frac{(x+1)(2x+1)(3x+1)(4x+1)(5x+1)}{(2x-1)^\beta}=\alpha\ne0$</span>，则（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="基本极限·例3选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\alpha=5!,\beta=5$</span>。</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$\alpha=\frac{5!}{2^5},\beta=5$</span>。</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$\alpha=\frac1{2^5},\beta=5$</span>。</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\alpha=\frac5{2^5},\beta=4$</span>。</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q04" data-source-page="8">
+          <p class="question-stem"><span class="question-num">【基本极限·例4】</span>已知 <span class="math-source">$\lim_{x\to0}\frac{(x+1)(2x+1)(3x+1)(4x+1)(5x+1)+ax+b}{x}=16$</span>，则（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="基本极限·例4选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$a=1,b=1$</span>。</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$a=2,b=-1$</span>。</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$a=5,b=1$</span>。</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$a=1,b=-1$</span>。</span></li>
+          </ul>
+        </li>
+        <li class="question question-subjective" id="q05" data-source-page="9">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【基本极限·例5】</span>设函数 <span class="math-source">$f(x)=\lim_{n\to\infty}\frac{x^{2n+1}+ax^2+bx}{x^{2n}+1}$</span>，问 <span class="math-source">$a,b$</span> 取何值时，<span class="math-source">$f(x)$</span> 在 <span class="math-source">$(-\infty,+\infty)$</span> 上连续。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q06" data-source-page="10">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【基本极限·例6】</span>设函数 <span class="math-source">$f(x)=\lim_{n\to\infty}\frac{x^2e^{n(x-1)}+ax+b}{e^{n(x-1)}+1}$</span> 连续，问常数 <span class="math-source">$a,b$</span> 必须满足什么条件？</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q07" data-source-page="13">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【有理运算·例1】</span>（2018 年数三）已知实数 <span class="math-source">$a,b$</span> 满足 <span class="math-source">$\lim_{x\to+\infty}[(ax+b)e^{\frac1x}-x]=2$</span>，求 <span class="math-source">$a,b$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q08" data-source-page="15">
+          <p class="question-stem"><span class="question-num">【有理运算·例2】</span>已知 <span class="math-source">$\lim_{x\to0}\frac{x-\sin x+f(x)}{x^4}$</span> 存在，则 <span class="math-source">$\lim_{x\to0}\frac{x^3}{f(x)}=$</span>（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="有理运算·例2选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">−36</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">36</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">6</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">−6</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q09" data-source-page="19">
+          <p class="question-stem"><span class="question-num">【等价无穷小代换·例1】</span>（2007 年数二）<span class="math-source">$\lim_{x\to0}\frac{\arctan x-\sin x}{x^3}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q10" data-source-page="20">
+          <p class="question-stem"><span class="question-num">【等价无穷小代换·例2】</span><span class="math-source">$\lim_{x\to0}\frac{\arctan x-\tan x}{\sin x-\sin(\sin x)}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q11" data-source-page="21">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【等价无穷小代换·例3】</span>计算 <span class="math-source">$\lim_{x\to1}\frac{(1-x)(1-\sqrt x)\cdots(1-\sqrt[n]x)}{(1-x)^n}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q12" data-source-page="22">
+          <p class="question-stem"><span class="question-num">【等价无穷小代换·例4】</span><span class="math-source">$\lim_{x\to0}\frac{(1+\tan x-x)^{\frac1{\sin 2x}}-1}{x^2}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q13" data-source-page="22">
+          <p class="question-stem"><span class="question-num">【等价无穷小代换·例】</span>（2024 年数一）<span class="math-source">$\lim_{x\to0}\frac{(1+ax^2)^{\sin x}-1}{x^3}=6$</span>，则 <span class="math-source">$a=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q14" data-source-page="23">
+          <p class="question-stem"><span class="question-num">【等价无穷小代换·例5】</span><span class="math-source">$\lim_{x\to0}\frac{(2+\sin x^2)^x-2^{\sin x}}{x^3}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q15" data-source-page="25">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【等价无穷小代换·例6】</span>设 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x=a$</span> 的某邻域内可导，且 <span class="math-source">$f(a)\ne0$</span>。求极限 <span class="math-source math-wide">$\lim_{x\to a}\left[\frac1{(x-a)f(a)}-\frac1{\int_a^x f(x)\,\mathrm{d}x}\right]$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q16" data-source-page="27">
+          <p class="question-stem"><span class="question-num">【等价无穷小代换·例7】</span>设函数 <span class="math-source">$f(x)$</span> 一阶连续可导，且 <span class="math-source">$f(0)=0$</span>，<span class="math-source">$f&#x27;(0)\ne0$</span>，则 <span class="math-source math-wide">$\lim_{x\to0}\frac{\int_0^{x^2}f(t)\,\mathrm{d}t}{x^2\int_0^x f(t)\,\mathrm{d}t}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q17" data-source-page="34">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【洛必达法则·例1】</span>求极限 <span class="math-source">$\lim_{x\to1}\frac{\ln\cos(x-1)}{1-\sin^2\frac\pi2x}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q18" data-source-page="35">
+          <p class="question-stem"><span class="question-num">【洛必达法则·例2】</span>极限 <span class="math-source math-wide">$\lim_{x\to0}\frac{\int_0^x(x-t)\sin t^2\,\mathrm{d}t}{(x^2+x^3)(1-\sqrt{1-x^2})}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q19" data-source-page="36">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【洛必达法则·例3】</span>求极限 <span class="math-source math-wide">$\lim_{x\to0}\left(\frac{\ln(x+\sqrt{1+x^2})}{x}\right)^{\frac1{1-\cos x}}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q20" data-source-page="37">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【洛必达法则·例4】</span>求极限 <span class="math-source">$\lim_{n\to\infty}\left(\frac\pi2-\arctan n\right)^{\frac1{\ln n}}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q21" data-source-page="38">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【洛必达法则·例5】</span>设 <span class="math-source">$f(x)$</span> 二阶可导，<span class="math-source">$f(0)=0$</span>，<span class="math-source">$f&#x27;(0)=2$</span>，<span class="math-source">$f&#x27;&#x27;(0)=1$</span>，求极限 <span class="math-source">$\lim_{x\to0}\frac{f(x)-2x}{x^2}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q22" data-source-page="43">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【泰勒公式·例1】</span>求极限 <span class="math-source">$\lim_{x\to0}\frac{1+\frac{x^2}2-\sqrt{1+x^2}}{(\cos x-e^{x^2})\sin x^2}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q23" data-source-page="45">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【泰勒公式·例2】</span><span class="math-source math-wide">$\lim_{n\to\infty}\left[\left(n^3-n^2+\frac n2\right)e^{\frac1n}-\sqrt{1+n^6}\right]$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q24" data-source-page="46">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【泰勒公式·例3】</span><span class="math-source">$\lim_{x\to0}\frac{(1+x)^{\frac1x}-e+\frac e2x}{x^2}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q25" data-source-page="48">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【夹逼准则·例1】</span>求极限 <span class="math-source math-wide">$\lim_{n\to\infty}\left(\frac1{\sqrt{n^6+1}}+\frac{2^2}{\sqrt{n^6+2}}+\cdots+\frac{n^2}{\sqrt{n^6+n}}\right)$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q26" data-source-page="49">
+          <p class="question-stem"><span class="question-num">【夹逼准则·例2】</span>已知 <span class="math-source">$a_n=\sqrt[n]n\;(n=1,2,\ldots)$</span>，则 <span class="math-source">$\lim_{n\to\infty}\sqrt[n]{(a_1)^n+(a_2)^n+\cdots+(a_n)^n}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q27" data-source-page="50">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【夹逼准则·例3】</span>（Ⅰ）比较 <span class="math-source">$\int_0^1|\ln t|[\ln(1+t)]^n\,\mathrm{d}t$</span> 与 <span class="math-source">$\int_0^1t^n|\ln t|\,\mathrm{d}t\;(n=1,2,\ldots)$</span> 的大小，说明理由；</p>
+            <p>（Ⅱ）记 <span class="math-source">$u_n=\int_0^1|\ln t|[\ln(1+t)]^n\,\mathrm{d}t\;(n=1,2,\ldots)$</span>，求极限 <span class="math-source">$\lim_{n\to\infty}u_n$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q28" data-source-page="51">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【定积分定义·例1】</span>求极限 <span class="math-source">$\lim_{n\to\infty}\left[\frac1{n+1}+\frac1{n+2}+\cdots+\frac1{n+n}\right]$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q29" data-source-page="52">
+          <p class="question-stem"><span class="question-num">【定积分定义·例2】</span>求极限 <span class="math-source math-wide">$\lim_{n\to\infty}\left(\frac1{\sqrt{n^2+1}}+\frac1{\sqrt{n^2+2^2}}+\cdots+\frac1{\sqrt{n^2+n^2}}\right)=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q30" data-source-page="54">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【单调有界准则·例1】</span>设 <span class="math-source">$x_0&gt;0$</span>，<span class="math-source">$x_{n+1}=\frac{x_n}2+\frac1{x_n}$</span>（<span class="math-source">$n=1,2,\ldots$</span>），证明数列 <span class="math-source">$\{x_n\}$</span> 极限存在并求此极限。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q31" data-source-page="55">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【中值定理·例1】</span>求极限 <span class="math-source">$\lim_{x\to0}\frac{e^{\sin x}-e^x}{\sin x-x}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q32" data-source-page="55">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【中值定理·例2】</span>求极限 <span class="math-source">$\lim_{x\to+\infty}x^2\left(a^{\frac1x}-a^{\frac1{x+1}}\right)$</span>（<span class="math-source">$a&gt;0$</span>）。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q33" data-source-page="56">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【中值定理·例3】</span>求极限 <span class="math-source">$\lim_{x\to+\infty}[\sin\sqrt{x+1}-\sin\sqrt{x}]$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q34" data-source-page="56">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【中值定理·例4】</span>求极限 <span class="math-source">$\lim_{n\to\infty}n^2\left[\arctan\frac an-\arctan\frac a{n+1}\right]$</span>（<span class="math-source">$a&gt;0$</span>）。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q35" data-source-page="57">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【中值定理·例5】</span>求极限 <span class="math-source">$\lim_{x\to0}\frac{\cos x-\cos(\sin x)}{x^4}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q36" data-source-page="58">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【中值定理·例6】</span>设 <span class="math-source">$f(x)$</span> 具有连续导数，求极限 <span class="math-source">$\lim_{a\to0^+}\frac1{a^2}\int_{-a}^a[f(t+a)-f(t-a)]\,\mathrm{d}t$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q37" data-source-page="59">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【中值定理·例7】</span>设函数 <span class="math-source">$f(x)$</span> 连续，且 <span class="math-source">$f(0)\ne0$</span>，求极限 <span class="math-source math-wide">$\lim_{x\to0}\frac{x\int_0^x f(x-t)\,\mathrm{d}t}{\int_0^x tf(x-t)\,\mathrm{d}t}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

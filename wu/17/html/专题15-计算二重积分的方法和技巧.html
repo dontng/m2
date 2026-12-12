@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>专题15 计算二重积分的方法和技巧｜武忠祥高等数学十七堂课</title>
+  <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <style>
+    :root {
+      --footer-text: '专题15 计算二重积分的方法和技巧';
+    }
+    @media screen and (max-width: 720px) {
+      .toolbar { padding-inline: 16px; }
+      .exam-container { margin: 0 auto; padding: 24px 16px; }
+      .exam-header-subject { letter-spacing: 0.08em; }
+      .options { margin-left: 1em; }
+      .options-1col .option { white-space: normal; }
+      .math-wide { display: inline-block; max-width: calc(100% - 2em); overflow-x: auto; vertical-align: middle; text-indent: 0; }
+    }
+  </style>
+  <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="../../../exams/assets/vendor/katex/auto-render.min.js"></script>
+  <script defer src="../../../exams/assets/exam.js"></script>
+</head>
+<body>
+  <aside class="screen-only toolbar" aria-label="试题操作栏">
+    <div class="toolbar-brand">
+      <a href="../pdf/%E4%B8%93%E9%A2%9815-%E8%AE%A1%E7%AE%97%E4%BA%8C%E9%87%8D%E7%A7%AF%E5%88%86%E7%9A%84%E6%96%B9%E6%B3%95%E5%92%8C%E6%8A%80%E5%B7%A7%EF%BC%88%E6%9D%BF%E4%B9%A6%EF%BC%89.pdf">原课件 PDF</a>
+    </div>
+    <button type="button" class="toolbar-btn" onclick="window.print()">打印 / 导出 PDF</button>
+  </aside>
+  <main class="exam-container">
+    <header class="exam-header">
+      <div class="exam-header-title">武忠祥高等数学十七堂课</div>
+      <div class="exam-header-subject">专题15 计算二重积分的方法和技巧</div>
+    </header>
+    <section class="exam-section" aria-label="题目">
+      <h2 class="section-title">题目</h2>
+      <ol class="question-list">
+        <li class="question question-objective" id="q01" data-source-page="5">
+          <p class="question-stem"><span class="question-num">【例1】</span>积分 <span class="math-source">$\int_0^{2\pi}\mathrm{d}x\int_x^{2\pi}\frac{x\sin^2y}{y^2}\,\mathrm{d}y=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q02" data-source-page="6">
+          <p class="question-stem"><span class="question-num">【例2】</span>二次积分 <span class="math-source math-wide">$\int_0^1\mathrm{d}y\int_y^1\left(\frac{e^{x^2}}x-e^{y^2}\right)\,\mathrm{d}x=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q03" data-source-page="7">
+          <p class="question-stem"><span class="question-num">【例3】</span>设 <span class="math-source">$D=\{(x,y)\mid x^2+y^2\le1\}$</span>，则 <span class="math-source">$\iint_D(3x+4y)^2\,\mathrm{d}x\,\mathrm{d}y=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q04" data-source-page="8">
+          <p class="question-stem"><span class="question-num">【例4】</span>设 <span class="math-source">$D=\left\{(x,y)\mid \frac{(x+1)^2}{9}+\frac{(y-2)^2}{4}\le1\right\}$</span>，则 <span class="math-source">$\iint_D(5x+3y)\,\mathrm{d}x\,\mathrm{d}y=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q05" data-source-page="9">
+          <p class="question-stem"><span class="question-num">【例5】</span><span class="math-source">$\int_0^1\mathrm{d}x\int_0^1\sqrt{x^2+y^2}\,\mathrm{d}y=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q06" data-source-page="10">
+          <p class="question-stem"><span class="question-num">【例6】</span>设区域 <span class="math-source">$D$</span> 由曲线 <span class="math-source">$y=\sin x$</span>，<span class="math-source">$x=-\frac\pi2$</span>，<span class="math-source">$y=1$</span> 围成，则 <span class="math-source">$\iint_D(xy^5-1)\,\mathrm{d}x\,\mathrm{d}y=$</span>（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="例6选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\pi$</span></span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">2</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">−2</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$-\pi$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q07" data-source-page="11">
+          <p class="question-stem"><span class="question-num">【例7】</span>积分 <span class="math-source math-wide">$\int_{-1}^0\mathrm{d}x\int_{-x}^{2-x^2}(1-xy)\,\mathrm{d}y+\int_0^1\mathrm{d}x\int_x^{2-x^2}(1-xy)\,\mathrm{d}y=$</span>（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="例7选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\frac53$</span></span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$\frac56$</span></span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$\frac73$</span></span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\frac76$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q08" data-source-page="12">
+          <p class="question-stem"><span class="question-num">【例8】</span>设 <span class="math-source">$f(x,y)$</span> 连续，且 <span class="math-source">$f(x,y)=xy+\iint_D f(u,v)\,\mathrm{d}u\,\mathrm{d}v$</span>，其中 <span class="math-source">$D$</span> 是由 <span class="math-source">$y=0$</span>，<span class="math-source">$y=x^2$</span>，<span class="math-source">$x=1$</span> 所围区域，则 <span class="math-source">$f(x,y)$</span> 等于（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="例8选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$xy$</span></span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$2xy$</span></span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$xy+\frac18$</span></span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$xy+1$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-subjective" id="q09" data-source-page="13">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例9】</span>设区域 <span class="math-source">$D$</span> 是由 <span class="math-source">$x+y\ge0$</span>、<span class="math-source">$x^2+y^2\le1$</span> 所确定的平面区域，计算积分 <span class="math-source">$\iint_D\frac{1+2x^2+xy^2}{1+x^2+y^2}\,\mathrm{d}x\,\mathrm{d}y$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q10" data-source-page="14">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例10】</span>计算二重积分 <span class="math-source math-wide">$I=\iint_D r^2\sin\theta\sqrt{1-r^2\cos2\theta}\,\mathrm{d}r\,\mathrm{d}\theta$</span>，其中 <span class="math-source math-wide">$D=\left\{(r,\theta)\mid 0\le r\le\sec\theta,0\le\theta\le\frac\pi4\right\}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q11" data-source-page="15">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例11】</span>已知平面域 <span class="math-source">$D=\{(x,y)\mid x^2+y^2\le2y\}$</span>，计算二重积分 <span class="math-source">$I=\iint_D(x+1)^2\,\mathrm{d}x\,\mathrm{d}y$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q12" data-source-page="16">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例12】</span>计算二重积分 <span class="math-source">$\iint_D(x-y)\,\mathrm{d}x\,\mathrm{d}y$</span>，其中 <span class="math-source">$D=\{(x,y)\mid (x-1)^2+(y-1)^2\le2,y\ge x\}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q13" data-source-page="18">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例13】</span>计算二重积分 <span class="math-source">$\iint_D|x^2+y^2-1|\,\mathrm{d}\sigma$</span>，其中 <span class="math-source">$D=\{(x,y)\mid 0\le x\le1,0\le y\le1\}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q14" data-source-page="20">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例14】</span>计算 <span class="math-source">$\iint_D\max\{xy,1\}\,\mathrm{d}x\,\mathrm{d}y$</span>，其中 <span class="math-source">$D=\{(x,y)\mid 0\le x\le2,0\le y\le2\}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q15" data-source-page="21">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例15】</span>设 <span class="math-source">$D=\{(x,y)\mid x^2+y^2\le\sqrt2,x\ge0,y\ge0\}$</span>，<span class="math-source">$[1+x^2+y^2]$</span> 表示不超过 <span class="math-source">$1+x^2+y^2$</span> 的最大整数，计算二重积分 <span class="math-source">$\iint_D xy[1+x^2+y^2]\,\mathrm{d}x\,\mathrm{d}y$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q16" data-source-page="23">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例16】</span>设平面域 <span class="math-source">$D=\{(x,y)\mid 1\le x^2+y^2\le4,x\ge0,y\ge0\}$</span>，计算 <span class="math-source math-wide">$\iint_D\frac{x^2y^2\sin(x-y)+x^2\ln(x^2+y^2)}{\sqrt{x^2+y^2}}\,\mathrm{d}x\,\mathrm{d}y$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q17" data-source-page="24">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例17】</span>设平面区域 <span class="math-source">$D$</span> 由曲线 <span class="math-source">$\begin{cases}x=t-\sin t,\\y=1-\cos t\end{cases}\;(0\le t\le2\pi)$</span> 与 <span class="math-source">$x$</span> 轴围成，计算二重积分 <span class="math-source">$\iint_D(x+2y)\,\mathrm{d}x\,\mathrm{d}y$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q18" data-source-page="25">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例18】</span>已知函数 <span class="math-source">$f(x,y)$</span> 具有二阶连续偏导数，且 <span class="math-source">$f(1,y)=0$</span>，<span class="math-source">$f(x,1)=0$</span>，<span class="math-source">$\iint_D f(x,y)\,\mathrm{d}x\,\mathrm{d}y=a$</span>，其中 <span class="math-source">$D=\{(x,y)\mid 0\le x\le1,0\le y\le1\}$</span>，计算积分 <span class="math-source">$I=\iint_D xyf&#x27;&#x27;_{xy}(x,y)\,\mathrm{d}x\,\mathrm{d}y$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q19" data-source-page="27">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【补充·例】</span>（2024 年数二、数三）设平面有界区域 <span class="math-source">$D$</span> 位于第一象限，由曲线 <span class="math-source">$xy=\frac13$</span>、<span class="math-source">$xy=3$</span> 与直线 <span class="math-source">$y=\frac13x$</span>、<span class="math-source">$y=3x$</span> 围成，计算 <span class="math-source">$\iint_D(1+x-y)\,\mathrm{d}x\,\mathrm{d}y$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q20" data-source-page="28">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【补充·例2】</span>（2024 年数一）已知平面区域 <span class="math-source">$D=\{(x,y)\mid\sqrt{1-y^2}\le x\le1,-1\le y\le1\}$</span>，计算 <span class="math-source">$\iint_D\frac{x}{\sqrt{x^2+y^2}}\,\mathrm{d}x\,\mathrm{d}y$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

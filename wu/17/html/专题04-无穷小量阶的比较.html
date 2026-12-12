@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>专题04 无穷小量阶的比较｜武忠祥高等数学十七堂课</title>
+  <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <style>
+    :root {
+      --footer-text: '专题04 无穷小量阶的比较';
+    }
+    @media screen and (max-width: 720px) {
+      .toolbar { padding-inline: 16px; }
+      .exam-container { margin: 0 auto; padding: 24px 16px; }
+      .exam-header-subject { letter-spacing: 0.08em; }
+      .options { margin-left: 1em; }
+      .options-1col .option { white-space: normal; }
+      .math-wide { display: inline-block; max-width: calc(100% - 2em); overflow-x: auto; vertical-align: middle; text-indent: 0; }
+    }
+  </style>
+  <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="../../../exams/assets/vendor/katex/auto-render.min.js"></script>
+  <script defer src="../../../exams/assets/exam.js"></script>
+</head>
+<body>
+  <aside class="screen-only toolbar" aria-label="试题操作栏">
+    <div class="toolbar-brand">
+      <a href="../pdf/%E4%B8%93%E9%A2%9804-%E6%97%A0%E7%A9%B7%E5%B0%8F%E9%87%8F%E9%98%B6%E7%9A%84%E6%AF%94%E8%BE%83%EF%BC%88%E6%9D%BF%E4%B9%A6%EF%BC%89.pdf">原课件 PDF</a>
+    </div>
+    <button type="button" class="toolbar-btn" onclick="window.print()">打印 / 导出 PDF</button>
+  </aside>
+  <main class="exam-container">
+    <header class="exam-header">
+      <div class="exam-header-title">武忠祥高等数学十七堂课</div>
+      <div class="exam-header-subject">专题04 无穷小量阶的比较</div>
+    </header>
+    <section class="exam-section" aria-label="题目">
+      <h2 class="section-title">题目</h2>
+      <ol class="question-list">
+        <li class="question question-objective" id="q01" data-source-page="4">
+          <p class="question-stem"><span class="question-num">【阶的比较与确定·例1】</span>（1993 年数一、数三）设 <span class="math-source">$f(x)=\int_0^{\sin x}\sin(t^2)\,\mathrm{d}t$</span>，<span class="math-source">$g(x)=x^3+x^4$</span>，则当 <span class="math-source">$x\to0$</span> 时，<span class="math-source">$f(x)$</span> 是 <span class="math-source">$g(x)$</span> 的（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="阶的比较与确定·例1选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">等价无穷小</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">同阶但非等价无穷小</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">高阶无穷小</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">低阶无穷小</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q02" data-source-page="5">
+          <p class="question-stem"><span class="question-num">【阶的比较与确定·例2】</span>设 <span class="math-source">$f(x)=\int_0^x\mathrm{d}t\int_0^t t\ln(1+u^2)\,\mathrm{d}u$</span>，<span class="math-source">$g(x)=\int_0^{\sin x^2}(1-\cos t)\,\mathrm{d}t$</span>，则当 <span class="math-source">$x\to0$</span> 时，<span class="math-source">$f(x)$</span> 是 <span class="math-source">$g(x)$</span> 的（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="阶的比较与确定·例2选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">等价无穷小</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">同阶但非等价无穷小</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">高阶无穷小</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">低阶无穷小</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q03" data-source-page="7">
+          <p class="question-stem"><span class="question-num">【阶的比较与确定·例3】</span>设 <span class="math-source">$f(x)$</span> 连续，<span class="math-source">$\lim_{x\to0}\frac{f(x)}{1-\cos x}=2$</span>，且当 <span class="math-source">$x\to0$</span> 时 <span class="math-source">$\int_0^{\sin^2x}f(t)\,\mathrm{d}t$</span> 是 <span class="math-source">$x$</span> 的 <span class="math-source">$n$</span> 阶无穷小，则 <span class="math-source">$n$</span> 等于（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="阶的比较与确定·例3选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">3</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">4</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">5</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">6</span></li>
+          </ul>
+        </li>
+        <li class="question question-subjective" id="q04" data-source-page="8">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【阶的比较与确定·例4】</span>当 <span class="math-source">$x\to0$</span> 时，<span class="math-source">$1-\cos(\sin x)+\alpha\ln(1+x^2)$</span> 是 <span class="math-source">$x$</span> 的多少阶无穷小？</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q05" data-source-page="9">
+          <p class="question-stem"><span class="question-num">【阶的比较与确定·例5】</span>已知当 <span class="math-source">$x\to0$</span> 时，<span class="math-source">$2\arctan x-\ln\frac{1+x}{1-x}$</span> 是 <span class="math-source">$x$</span> 的 <span class="math-source">$n$</span> 阶无穷小，则 <span class="math-source">$n=$</span>（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="阶的比较与确定·例5选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">1</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">2</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">3</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">4</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q06" data-source-page="10">
+          <p class="question-stem"><span class="question-num">【阶的比较与确定·例】</span>当 <span class="math-source">$x\to0$</span> 时，<span class="math-source">$x\sin(\sin x)-\sin^2x$</span> 与 <span class="math-source">$x^k$</span> 是同阶无穷小，则 <span class="math-source">$k=$</span>（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="阶的比较与确定·例选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">3</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">4</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">5</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">6</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q07" data-source-page="11">
+          <p class="question-stem"><span class="question-num">【阶的比较与确定·例6】</span>已知 <span class="math-source">$x_1&gt;0$</span>，<span class="math-source">$x_{n+1}=1-e^{-x_n}\;(n=1,2,\ldots)$</span>，<span class="math-source">$y_n=\frac{2^n n!}{n^n}$</span>，则当 <span class="math-source">$n\to\infty$</span> 时，（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="阶的比较与确定·例6选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$x_n$</span> 是 <span class="math-source">$y_n$</span> 的高阶无穷小；</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$y_n$</span> 是 <span class="math-source">$x_n$</span> 的高阶无穷小；</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$x_n$</span> 与 <span class="math-source">$y_n$</span> 是等价无穷小；</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$x_n$</span> 与 <span class="math-source">$y_n$</span> 是同阶但不等价无穷小。</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q08" data-source-page="12">
+          <p class="question-stem"><span class="question-num">【排序·例1】</span>（2016 年数二）设 <span class="math-source">$\alpha_1=x(\cos\sqrt{x}-1)$</span>，<span class="math-source">$\alpha_2=\sqrt{x}\ln(1+\sqrt[3]{x})$</span>，<span class="math-source">$\alpha_3=\sqrt[3]{x+1}-1$</span>。当 <span class="math-source">$x\to0^+$</span> 时，以上 3 个无穷小量从低阶到高阶的排序是（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="排序·例1选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\alpha_1,\alpha_2,\alpha_3$</span></span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$\alpha_2,\alpha_3,\alpha_1$</span></span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$\alpha_2,\alpha_1,\alpha_3$</span></span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\alpha_3,\alpha_2,\alpha_1$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q09" data-source-page="13">
+          <p class="question-stem"><span class="question-num">【排序·例2】</span>设 <span class="math-source">$\alpha_1=\sqrt{1+x^3}-\sqrt{1-x^4}$</span>，<span class="math-source">$\alpha_2=(1+\tan^5x)^{\frac1{\sin x}}-1$</span>，<span class="math-source">$\alpha_3=e^{x^2}-e^{\sin x}$</span>，<span class="math-source">$\alpha_4=\frac{x^6}{1-\sqrt{\cos x^2}}$</span>，则当 <span class="math-source">$x\to0$</span> 时，以上 4 个无穷小量从低阶到高阶的排序是（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="排序·例2选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\alpha_1,\alpha_2,\alpha_3,\alpha_4$</span></span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$\alpha_2,\alpha_3,\alpha_1,\alpha_4$</span></span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$\alpha_2,\alpha_1,\alpha_3,\alpha_4$</span></span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\alpha_3,\alpha_4,\alpha_1,\alpha_2$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q10" data-source-page="14">
+          <p class="question-stem"><span class="question-num">【排序·例3】</span>（2020 年数一、数二）<span class="math-source">$x\to0^+$</span> 时，下列无穷小量中最高阶的是（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="排序·例3选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\int_0^x(e^{t^2}-1)\,\mathrm{d}t$</span>。</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$\int_0^x\ln(1+\sqrt{t^3})\,\mathrm{d}t$</span>。</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$\int_0^{\sin x}\sin t^2\,\mathrm{d}t$</span>。</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\int_0^{1-\cos x}\sqrt{\sin^3t}\,\mathrm{d}t$</span>。</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q11" data-source-page="15">
+          <p class="question-stem"><span class="question-num">【排序·例4】</span>当 <span class="math-source">$x\to0$</span> 时，下列无穷小中最低阶的是（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="排序·例4选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\ln(1+x^2)-2\sqrt[3]{(e^x-1)^2}$</span></span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$x-\sin x+\int_0^x t^2e^{t^2}\,\mathrm{d}t$</span></span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$x-\sin x\cos x\cos2x$</span></span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\frac{x-\ln(x+\sqrt{1+x^2})}x$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q12" data-source-page="16">
+          <p class="question-stem"><span class="question-num">【排序·例5】</span>把 <span class="math-source">$x\to0^+$</span> 时的无穷小 <span class="math-source">$\alpha=\int_{\sin x}^{x^2}\ln(1+\sqrt t)\,\mathrm{d}t$</span>，<span class="math-source">$\beta=\int_0^x t\tan\sqrt{x^2-t^2}\,\mathrm{d}t$</span>，<span class="math-source">$\gamma=\int_0^x e^{xt}(3^{\sin t}-1)\,\mathrm{d}t$</span> 进行排序，使排在后面的是前一个的高阶无穷小，则正确的排列顺序是（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="排序·例5选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\alpha,\beta,\gamma$</span></span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$\alpha,\gamma,\beta$</span></span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$\beta,\alpha,\gamma$</span></span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\beta,\gamma,\alpha$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q13" data-source-page="17">
+          <p class="question-stem"><span class="question-num">【确定参数·例1】</span>（2011 年数二、数三）已知当 <span class="math-source">$x\to0$</span>，函数 <span class="math-source">$f(x)=3\sin x-\sin3x$</span> 与 <span class="math-source">$cx^k$</span> 是等价无穷小，则（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="确定参数·例1选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$k=1,c=4$</span>。</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$k=1,c=-4$</span>。</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$k=3,c=4$</span>。</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$k=3,c=-4$</span>。</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="q14" data-source-page="19">
+          <p class="question-stem"><span class="question-num">【确定参数·例2】</span>（1996 年数一、数二）设 <span class="math-source">$f(x)$</span> 有连续导数，<span class="math-source">$f(0)=0$</span>，<span class="math-source">$f&#x27;(0)\ne0$</span>，<span class="math-source">$F(x)=\int_0^x(x^2-t^2)f(t)\,\mathrm{d}t$</span>，且当 <span class="math-source">$x\to0$</span> 时，<span class="math-source">$F&#x27;(x)$</span> 与 <span class="math-source">$x^k$</span> 为同阶无穷小，则 <span class="math-source">$k$</span> 等于（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="确定参数·例2选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">1</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">2</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">3</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">4</span></li>
+          </ul>
+        </li>
+        <li class="question question-subjective" id="q15" data-source-page="21">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【确定参数·例3】</span>（2013 年数二、数三）当 <span class="math-source">$x\to0$</span> 时，<span class="math-source">$1-\cos x\cdot\cos2x\cdot\cos3x$</span> 与 <span class="math-source">$ax^n$</span> 为等价无穷小，求 <span class="math-source">$n$</span> 与 <span class="math-source">$a$</span> 的值。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q16" data-source-page="25">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【确定参数·例4】</span>（2015 年数一、数二、数三）设函数 <span class="math-source">$f(x)=x+a\ln(1+x)+bx\sin x$</span>，<span class="math-source">$g(x)=kx^3$</span>。若 <span class="math-source">$f(x)$</span> 与 <span class="math-source">$g(x)$</span> 在 <span class="math-source">$x\to0$</span> 时是等价无穷小，求 <span class="math-source">$a,b,k$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q17" data-source-page="27">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【确定参数·例5】</span>（2020 年数三）已知 <span class="math-source">$a,b$</span> 为常数，若 <span class="math-source">$\left(1+\frac1n\right)^n-e$</span> 与 <span class="math-source">$\frac{b}{n^a}$</span> 在 <span class="math-source">$n\to\infty$</span> 时是等价无穷小，求 <span class="math-source">$a,b$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

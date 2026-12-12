@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>专题13 多元函数微分法｜武忠祥高等数学十七堂课</title>
+  <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <style>
+    :root {
+      --footer-text: '专题13 多元函数微分法';
+    }
+    @media screen and (max-width: 720px) {
+      .toolbar { padding-inline: 16px; }
+      .exam-container { margin: 0 auto; padding: 24px 16px; }
+      .exam-header-subject { letter-spacing: 0.08em; }
+      .options { margin-left: 1em; }
+      .options-1col .option { white-space: normal; }
+      .math-wide { display: inline-block; max-width: calc(100% - 2em); overflow-x: auto; vertical-align: middle; text-indent: 0; }
+    }
+  </style>
+  <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="../../../exams/assets/vendor/katex/auto-render.min.js"></script>
+  <script defer src="../../../exams/assets/exam.js"></script>
+</head>
+<body>
+  <aside class="screen-only toolbar" aria-label="试题操作栏">
+    <div class="toolbar-brand">
+      <a href="../pdf/%E4%B8%93%E9%A2%9813-%E5%A4%9A%E5%85%83%E5%87%BD%E6%95%B0%E5%BE%AE%E5%88%86%E6%B3%95%EF%BC%88%E6%9D%BF%E4%B9%A6%EF%BC%89.pdf">原课件 PDF</a>
+    </div>
+    <button type="button" class="toolbar-btn" onclick="window.print()">打印 / 导出 PDF</button>
+  </aside>
+  <main class="exam-container">
+    <header class="exam-header">
+      <div class="exam-header-title">武忠祥高等数学十七堂课</div>
+      <div class="exam-header-subject">专题13 多元函数微分法</div>
+    </header>
+    <section class="exam-section" aria-label="题目">
+      <h2 class="section-title">题目</h2>
+      <ol class="question-list">
+        <li class="question question-objective" id="q01" data-source-page="5">
+          <p class="question-stem"><span class="question-num">【显函数·例1】</span>设 <span class="math-source">$z=\frac{x\cos(y-1)-(y-1)\cos x}{1+\sin x+\sin(y-1)}$</span>，则 <span class="math-source">$\left.\frac{\partial z}{\partial y}\right|_{(0,1)}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q02" data-source-page="6">
+          <p class="question-stem"><span class="question-num">【显函数·例2】</span>设函数 <span class="math-source">$z=\left(1+\frac xy\right)^{\frac xy}$</span>，则 <span class="math-source">$\left.\mathrm{d}z\right|_{(1,1)}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q03" data-source-page="7">
+          <p class="question-stem"><span class="question-num">【显函数·例3】</span>设函数 <span class="math-source">$F(x,y)=\int_0^{xy}\frac{\sin t}{1+t^2}\,\mathrm{d}t$</span>，则 <span class="math-source">$\left.\frac{\partial^2F}{\partial x^2}\right|_{\substack{x=0\\y=2}}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-subjective" id="q04" data-source-page="9">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【显函数·例4】</span>设 <span class="math-source">$z=(1+x^2y^2)^{xy}$</span>，求 <span class="math-source">$\frac{\partial z}{\partial x}$</span> 及 <span class="math-source">$\frac{\partial z}{\partial y}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q05" data-source-page="10">
+          <p class="question-stem"><span class="question-num">【显函数·例5】</span>设函数 <span class="math-source">$f(u,v)$</span> 满足 <span class="math-source">$f\left(x+y,\frac yx\right)=x^2-y^2$</span>，则 <span class="math-source">$\left.\frac{\partial f}{\partial u}\right|_{\substack{u=1\\v=1}}$</span> 与 <span class="math-source">$\left.\frac{\partial f}{\partial v}\right|_{\substack{u=1\\v=1}}$</span> 依次是（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="显函数·例5选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\frac12,0$</span>。</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$0,\frac12$</span>。</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$-\frac12,0$</span>。</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$0,-\frac12$</span>。</span></li>
+          </ul>
+        </li>
+        <li class="question question-subjective" id="q06" data-source-page="12">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【显函数·例6】</span>设函数 <span class="math-source">$z=f(x,y)$</span> 在点 <span class="math-source">$(1,1)$</span> 处可微，且 <span class="math-source">$f(1,1)=1$</span>，<span class="math-source">$\left.\frac{\partial f}{\partial x}\right|_{(1,1)}=2$</span>，<span class="math-source">$\left.\frac{\partial f}{\partial y}\right|_{(1,1)}=3$</span>，<span class="math-source">$\varphi(x)=f(x,f(x,x))$</span>。求 <span class="math-source">$\left.\frac{\mathrm{d}}{\mathrm{d}x}\varphi^3(x)\right|_{x=1}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q07" data-source-page="13">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【显函数·例7】</span>设 <span class="math-source">$z=x^3f\left(xy,\frac yx\right)$</span>，<span class="math-source">$f$</span> 具有连续二阶偏导数，求 <span class="math-source">$\frac{\partial z}{\partial y}$</span>，<span class="math-source">$\frac{\partial^2z}{\partial y^2}$</span> 及 <span class="math-source">$\frac{\partial^2z}{\partial x\partial y}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q08" data-source-page="14">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【显函数·例8】</span>设 <span class="math-source">$u=f(x,y,z)$</span>，<span class="math-source">$z=\int_0^{x+y}e^{-t^2}\,\mathrm{d}t$</span>。求 <span class="math-source">$\frac{\partial u}{\partial x}$</span>，<span class="math-source">$\frac{\partial^2u}{\partial x\partial y}$</span>，其中 <span class="math-source">$f$</span> 有二阶连续偏导数。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q09" data-source-page="15">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【显函数·例9】</span>设函数 <span class="math-source">$z=f(xy,yg(x))$</span>，其中函数 <span class="math-source">$f$</span> 具有二阶连续偏导数，函数 <span class="math-source">$g(x)$</span> 可导且在 <span class="math-source">$x=1$</span> 处取得极值 <span class="math-source">$g(1)=1$</span>。求 <span class="math-source math-wide">$\left.\frac{\partial^2z}{\partial x\partial y}\right|_{\substack{x=1\\y=1}}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q10" data-source-page="17">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【显函数·例10】</span>设变换 <span class="math-source">$\begin{cases}u=x-2y,\\v=x+ay\end{cases}$</span> 可把方程 <span class="math-source math-wide">$6\frac{\partial^2z}{\partial x^2}+\frac{\partial^2z}{\partial x\partial y}-\frac{\partial^2z}{\partial y^2}=0$</span> 简化为 <span class="math-source">$\frac{\partial^2z}{\partial u\partial v}=0$</span>，求常数 <span class="math-source">$a$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q11" data-source-page="19">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【显函数·例11】</span>（2024 年数二）已知 <span class="math-source">$f(u,v)$</span> 具有二阶连续偏导数，且 <span class="math-source">$g(x,y)=f(2x+y,3x-y)$</span> 满足 <span class="math-source math-wide">$\frac{\partial^2g}{\partial x^2}+\frac{\partial^2g}{\partial x\partial y}-6\frac{\partial^2g}{\partial y^2}=1$</span>。</p>
+            <p>（Ⅰ）求 <span class="math-source">$\frac{\partial^2f}{\partial u\partial v}$</span>；</p>
+            <p>（Ⅱ）若 <span class="math-source">$\frac{\partial f(u,0)}{\partial u}=ue^{-u}$</span>，<span class="math-source">$f(0,v)=\frac1{50}v^2-1$</span>，求 <span class="math-source">$f(u,v)$</span> 的表达式。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q12" data-source-page="21">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【显函数·例12】</span>已知函数 <span class="math-source">$z=z(x,y)$</span> 满足 <span class="math-source">$x^2\frac{\partial z}{\partial x}+y^2\frac{\partial z}{\partial y}=z^2$</span>。设 <span class="math-source">$u=x$</span>，<span class="math-source">$v=\frac1y-\frac1x$</span>，<span class="math-source">$\psi=\frac1z-\frac1x$</span>，对函数 <span class="math-source">$\psi=\psi(u,v)$</span>，求证 <span class="math-source">$\frac{\partial\psi}{\partial u}=0$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-objective" id="q13" data-source-page="22">
+          <p class="question-stem"><span class="question-num">【隐函数·例1】</span>若函数 <span class="math-source">$z=z(x,y)$</span> 由方程 <span class="math-source">$e^{x+2y+3z}+xyz=1$</span> 确定，则 <span class="math-source">$\left.\mathrm{d}z\right|_{(0,0)}=$</span> <span class="answer-blank"></span>。</p>
+        </li>
+        <li class="question question-objective" id="q14" data-source-page="24">
+          <p class="question-stem"><span class="question-num">【隐函数·例2】</span>设函数 <span class="math-source">$z=z(x,y)$</span> 由方程 <span class="math-source">$F\left(\frac yx,\frac zx\right)=0$</span> 确定，其中 <span class="math-source">$F$</span> 为可微函数，且 <span class="math-source">$F&#x27;_2\ne0$</span>，则 <span class="math-source">$x\frac{\partial z}{\partial x}+y\frac{\partial z}{\partial y}=$</span>（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="隐函数·例2选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$x$</span></span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$z$</span></span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$-x$</span></span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$-z$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-subjective" id="q15" data-source-page="25">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【隐函数·例3】</span>设 <span class="math-source">$u=f(x,y,z)$</span> 有连续的一阶偏导数，又函数 <span class="math-source">$y=y(x)$</span> 及 <span class="math-source">$z=z(x)$</span> 分别由下列两式确定：<span class="math-source">$e^{xy}-xy=2$</span> 和 <span class="math-source">$e^x=\int_0^{x-z}\frac{\sin t}{t}\,\mathrm{d}t$</span>，求 <span class="math-source">$\frac{\mathrm{d}u}{\mathrm{d}x}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q16" data-source-page="27">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【隐函数·例4】</span>设 <span class="math-source">$z=z(x,y)$</span> 是由方程 <span class="math-source">$x^2+y^2-z=\varphi(x+y+z)$</span> 所确定的函数，其中 <span class="math-source">$\varphi$</span> 具有二阶导数，且 <span class="math-source">$\varphi&#x27;\ne-1$</span>。</p>
+            <p>（Ⅰ）求 <span class="math-source">$\mathrm{d}z$</span>；</p>
+            <p>（Ⅱ）记 <span class="math-source math-wide">$u(x,y)=\frac1{x-y}\left(\frac{\partial z}{\partial x}-\frac{\partial z}{\partial y}\right)$</span>，求 <span class="math-source">$\frac{\partial u}{\partial x}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+        <li class="question question-subjective" id="q17" data-source-page="29">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【隐函数·例5】</span>设 <span class="math-source">$z=z(x,y)$</span> 是由方程 <span class="math-source">$f(y-x,yz)=0$</span> 所确定的隐函数，其中函数 <span class="math-source">$f$</span> 对各个变量具有连续的二阶偏导数，求 <span class="math-source">$\frac{\partial z}{\partial x}$</span> 及 <span class="math-source">$\frac{\partial^2z}{\partial x^2}$</span>。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
