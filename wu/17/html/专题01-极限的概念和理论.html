@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>专题01 极限的概念和理论｜武忠祥十七堂课</title>
+  <link rel="stylesheet" href="../../../exams/assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../../../exams/assets/exam.css">
+  <style>
+    :root {
+      --footer-text: '专题01 极限的概念和理论';
+    }
+    @media screen and (max-width: 720px) {
+      .toolbar { padding-inline: 16px; }
+      .exam-container { margin: 0 auto; padding: 24px 16px; }
+      .exam-header-subject { letter-spacing: 0.08em; }
+      .options { margin-left: 1em; }
+      .options-1col .option { white-space: normal; }
+    }
+  </style>
+  <script defer src="../../../exams/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="../../../exams/assets/vendor/katex/auto-render.min.js"></script>
+  <script defer src="../../../exams/assets/exam.js"></script>
+</head>
+<body>
+  <aside class="screen-only toolbar" aria-label="试题操作栏">
+    <div class="toolbar-brand">
+      <a href="../pdf/%E4%B8%93%E9%A2%9801-%E6%9E%81%E9%99%90%E7%9A%84%E6%A6%82%E5%BF%B5%E5%92%8C%E7%90%86%E8%AE%BA.pdf">原课件 PDF</a>
+    </div>
+    <button type="button" class="toolbar-btn" onclick="window.print()">打印 / 导出 PDF</button>
+  </aside>
+  <main class="exam-container">
+    <header class="exam-header">
+      <div class="exam-header-title">武忠祥高等数学十七堂课</div>
+      <div class="exam-header-subject">专题01 极限的概念和理论</div>
+    </header>
+    <section class="exam-section" aria-label="选择题">
+      <h2 class="section-title">选择题</h2>
+      <ol class="question-list">
+        <li class="question question-objective" id="example-1" data-source-page="51">
+          <p class="question-stem"><span class="question-num">【例1】</span>当 <span class="math-source">$n$</span> 充分大时，<span class="math-source">$a-\frac{1}{n}&lt;a_n&lt;a+\frac{1}{n}$</span> 是数列 <span class="math-source">$\{a_n\}$</span> 收敛于 <span class="math-source">$a$</span> 的（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">充分必要条件</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">必要条件但非充分条件</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">充分条件但非必要条件</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">既非必要也非充分条件</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-2" data-source-page="21">
+          <p class="question-stem"><span class="question-num">【例2】</span>已知 <span class="math-source">$a_n=\frac{n^n}{(n+1)^n}-\frac{(-1)^n}{n}\quad(n=1,2,\ldots)$</span>，则 <span class="math-source">$\{a_n\}$</span>（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">有最大值，有最小值。</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">有最大值，没有最小值。</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">没有最大值，有最小值。</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">没有最大值，没有最小值。</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-3" data-source-page="22">
+          <p class="question-stem"><span class="question-num">【例3】</span>设有以下四个命题：</p>
+          <p class="question-stem sub-stem">① 若 <span class="math-source">$\lim_{x\to+\infty}f(x)=a$</span>，且 <span class="math-source">$\lim_{n\to\infty}x_n=+\infty$</span>，则 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>；</p>
+          <p class="question-stem sub-stem">② 若 <span class="math-source">$\lim_{n\to\infty}x_n=+\infty$</span>，且 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>，则 <span class="math-source">$\lim_{x\to+\infty}f(x)=a$</span>；</p>
+          <p class="question-stem sub-stem">③ 若 <span class="math-source">$\lim_{x\to x_0}f(x)=a$</span>，且 <span class="math-source">$\lim_{n\to\infty}x_n=x_0$</span>，则 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>；</p>
+          <p class="question-stem sub-stem">④ 若 <span class="math-source">$\lim_{n\to\infty}x_n=x_0$</span>，且 <span class="math-source">$\lim_{n\to\infty}f(x_n)=a$</span>，则 <span class="math-source">$\lim_{x\to x_0}f(x)=a$</span>。</p>
+          <p class="question-stem sub-stem">其中真命题的个数为（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">0</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">1</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">2</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">3</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-4" data-source-page="26">
+          <p class="question-stem"><span class="question-num">【例4】</span>给出以下 4 个命题：</p>
+          <p class="question-stem sub-stem">① 若 <span class="math-source">$\lim_{x\to 0}f(x)=a$</span>，且 <span class="math-source">$\lim_{x\to 0}g(x)=0$</span>，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=a$</span>；</p>
+          <p class="question-stem sub-stem">② 若 <span class="math-source">$\lim_{x\to 0}f(x)=a$</span>，且 <span class="math-source">$\lim_{x\to 0}\frac{g(x)}{\sin x}=1$</span>，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=a$</span>；</p>
+          <p class="question-stem sub-stem">③ 若 <span class="math-source">$\lim_{x\to 0}f(x)=a$</span>，且极限 <span class="math-source">$\lim_{x\to 0}\frac{g(x)}{\sin x}$</span> 存在，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=a$</span>；</p>
+          <p class="question-stem sub-stem">④ 若 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$x=0$</span> 处连续，且 <span class="math-source">$\lim_{x\to 0}g(x)=0$</span>，则 <span class="math-source">$\lim_{x\to 0}f[g(x)]=f(0)$</span>。</p>
+          <p class="question-stem sub-stem">其中真命题个数为（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">0</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">1</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">2</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">3</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-equivalence" data-source-page="28">
+          <p class="question-stem"><span class="question-num">【例】</span>给出以下 4 个命题：</p>
+          <p class="question-stem sub-stem">① 当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin x^2\sim x^2$</span>；</p>
+          <p class="question-stem sub-stem">② 若 <span class="math-source">$\lim_{x\to 0}\varphi(x)=0$</span>，则当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin\varphi(x)\sim\varphi(x)$</span>；</p>
+          <p class="question-stem sub-stem">③ 当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin[x-\ln(1+x)]\sim x-\ln(1+x)$</span>；</p>
+          <p class="question-stem sub-stem">④ 当 <span class="math-source">$x\to 0$</span> 时，<span class="math-source">$\sin\!\left(x\sin\frac{1}{x}\right)\sim x\sin\frac{1}{x}$</span>；</p>
+          <p class="question-stem sub-stem">其中真命题的个数为（　）。</p>
+          <ul class="options options-4col" data-layout="4col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">0</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">1</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">2</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">3</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-5" data-source-page="29">
+          <p class="question-stem"><span class="question-num">【例5】</span>（2008年1，2）设函数 <span class="math-source">$f(x)$</span> 在 <span class="math-source">$(-\infty,+\infty)$</span> 内单调有界，<span class="math-source">$\{x_n\}$</span> 为数列，下列命题正确的是（　）。</p>
+          <ul class="options options-1col" data-layout="1col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">若 <span class="math-source">$\{x_n\}$</span> 收敛，则 <span class="math-source">$\{f(x_n)\}$</span> 收敛</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">若 <span class="math-source">$\{x_n\}$</span> 单调，则 <span class="math-source">$\{f(x_n)\}$</span> 收敛</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">若 <span class="math-source">$\{f(x_n)\}$</span> 收敛，则 <span class="math-source">$\{x_n\}$</span> 收敛</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">若 <span class="math-source">$\{f(x_n)\}$</span> 单调，则 <span class="math-source">$\{x_n\}$</span> 收敛</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-2022" data-source-page="31">
+          <p class="question-stem"><span class="question-num">【例】</span>（2022，数一、数二）设有数列 <span class="math-source">$\{x_n\}$</span>，其中 <span class="math-source">$x_n$</span> 满足 <span class="math-source">$-\frac{\pi}{2}\le x_n\le\frac{\pi}{2}$</span>，则（　）。</p>
+          <ul class="options options-1col" data-layout="1col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">若 <span class="math-source">$\lim_{n\to\infty}\cos(\sin x_n)$</span> 存在，则 <span class="math-source">$\lim_{n\to\infty}x_n$</span> 存在。</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">若 <span class="math-source">$\lim_{n\to\infty}\sin(\cos x_n)$</span> 存在，则 <span class="math-source">$\lim_{n\to\infty}x_n$</span> 存在。</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">若 <span class="math-source">$\lim_{n\to\infty}\cos(\sin x_n)$</span> 存在，则 <span class="math-source">$\lim_{n\to\infty}\sin x_n$</span> 存在，但 <span class="math-source">$\lim_{n\to\infty}x_n$</span> 不一定存在。</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">若 <span class="math-source">$\lim_{n\to\infty}\sin(\cos x_n)$</span> 存在，则 <span class="math-source">$\lim_{n\to\infty}\cos x_n$</span> 存在，但 <span class="math-source">$\lim_{n\to\infty}x_n$</span> 不一定存在。</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-6" data-source-page="32">
+          <p class="question-stem"><span class="question-num">【例6】</span>（2024年2）已知数列 <span class="math-source">$\{a_n\}\;(a_n\ne 0)$</span>，若 <span class="math-source">$\{a_n\}$</span> 发散，则（　）。</p>
+          <ul class="options options-2col" data-layout="2col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\left\{a_n+\frac{1}{a_n}\right\}$</span> 发散。</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$\left\{a_n-\frac{1}{a_n}\right\}$</span> 发散。</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$\left\{e^{a_n}+\frac{1}{e^{a_n}}\right\}$</span> 发散。</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\left\{e^{a_n}-\frac{1}{e^{a_n}}\right\}$</span> 发散。</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-7" data-source-page="33">
+          <p class="question-stem"><span class="question-num">【例7】</span>已知数列 <span class="math-source">$\{a_n\}$</span> 单调减，<span class="math-source">$\{b_n\}$</span> 单调增，且 <span class="math-source">$\lim_{n\to\infty}(a_n-b_n)=0$</span>，则（　）。</p>
+          <ul class="options options-1col" data-layout="1col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\{a_n\}$</span> 收敛，<span class="math-source">$\{b_n\}$</span> 不收敛；</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text"><span class="math-source">$\{a_n\}$</span> 不收敛，<span class="math-source">$\{b_n\}$</span> 收敛；</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text"><span class="math-source">$\{a_n\}$</span>，<span class="math-source">$\{b_n\}$</span> 都收敛，但 <span class="math-source">$\lim_{n\to\infty}a_n\ne\lim_{n\to\infty}b_n$</span></span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\{a_n\}$</span>，<span class="math-source">$\{b_n\}$</span> 都收敛，且 <span class="math-source">$\lim_{n\to\infty}a_n=\lim_{n\to\infty}b_n$</span></span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-8" data-source-page="34">
+          <p class="question-stem"><span class="question-num">【例8】</span>设 <span class="math-source">$\lim_{n\to\infty}x_n y_n=\infty$</span>，则下列结论错误的是（　）。</p>
+          <ul class="options options-1col" data-layout="1col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text"><span class="math-source">$\{x_n\}$</span> 与 <span class="math-source">$\{y_n\}$</span> 中至少有一个为无界变量；</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">若 <span class="math-source">$\{x_n\}$</span> 是无穷小量，则 <span class="math-source">$\{y_n\}$</span> 必为无界变量；</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">若 <span class="math-source">$\lim_{n\to\infty}x_n=a\ne\infty$</span>，则 <span class="math-source">$\{y_n\}$</span> 必为无穷大量；</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text"><span class="math-source">$\lim_{n\to\infty}x_n=\infty$</span> 与 <span class="math-source">$\lim_{n\to\infty}y_n=\infty$</span> 至少有一个成立。</span></li>
+          </ul>
+        </li>
+        <li class="question question-objective" id="example-9" data-source-page="35">
+          <p class="question-stem"><span class="question-num">【例9】</span>以下命题正确的是（　）。</p>
+          <ul class="options options-1col" data-layout="1col" aria-label="选项">
+            <li class="option"><span class="option-label">(A)</span><span class="option-text">若 <span class="math-source">$\lim_{x\to x_0}f(x)\ge\lim_{x\to x_0}g(x)$</span>，则存在 <span class="math-source">$\delta&gt;0$</span>，当 <span class="math-source">$0&lt;|x-x_0|&lt;\delta$</span> 时，<span class="math-source">$f(x)\ge g(x)$</span>；</span></li>
+            <li class="option"><span class="option-label">(B)</span><span class="option-text">若存在 <span class="math-source">$\delta&gt;0$</span>，当 <span class="math-source">$0&lt;|x-x_0|&lt;\delta$</span> 时，<span class="math-source">$f(x)&gt;g(x)$</span>，则 <span class="math-source">$\lim_{x\to x_0}f(x)&gt;\lim_{x\to x_0}g(x)$</span>；</span></li>
+            <li class="option"><span class="option-label">(C)</span><span class="option-text">若存在 <span class="math-source">$\delta&gt;0$</span>，当 <span class="math-source">$0&lt;|x-x_0|&lt;\delta$</span> 时，<span class="math-source">$f(x)&gt;g(x)$</span>，则 <span class="math-source">$\lim_{x\to x_0}f(x)\ge\lim_{x\to x_0}g(x)$</span>；</span></li>
+            <li class="option"><span class="option-label">(D)</span><span class="option-text">若 <span class="math-source">$\lim_{x\to x_0}f(x)&gt;\lim_{x\to x_0}g(x)$</span>，则存在 <span class="math-source">$\delta&gt;0$</span>，当 <span class="math-source">$0&lt;|x-x_0|&lt;\delta$</span> 时，<span class="math-source">$f(x)&gt;g(x)$</span>。</span></li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+    <section class="exam-section" aria-label="证明题">
+      <h2 class="section-title">证明题</h2>
+      <ol class="question-list">
+        <li class="question question-subjective" id="example-10" data-source-page="36">
+          <div class="question-subjective-content">
+            <p><span class="question-num">【例10】</span>（1999数二）设 <span class="math-source">$f(x)$</span> 是区间 <span class="math-source">$[0,+\infty)$</span> 上单调减少且非负的连续函数，</p>
+            <p><span class="math-source">$a_n=\sum_{k=1}^n f(k)-\int_1^n f(x)\,\mathrm{d}x\quad(n=1,2,\ldots)$</span>，证明数列 <span class="math-source">$\{a_n\}$</span> 的极限存在。</p>
+          </div>
+          <div class="answer-space"></div>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
